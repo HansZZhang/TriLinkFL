@@ -1,0 +1,4984 @@
+{
+  "setting": "known_fault_file_method",
+  "granularity": "method",
+  "summary": {
+    "bugs": 395,
+    "Top1": 232,
+    "Top3": 321,
+    "Top5": 346,
+    "MRR": 0.7122934104739371,
+    "MAP": 0.664861624371797
+  },
+  "per_bug": [
+    {
+      "bug_key": "Chart-1",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Chart-10",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Chart-11",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Chart-12",
+      "first_rank": 2.0,
+      "positive_ranks": [
+        2.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.5
+    },
+    {
+      "bug_key": "Chart-13",
+      "first_rank": 2.0,
+      "positive_ranks": [
+        2.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.5
+    },
+    {
+      "bug_key": "Chart-14",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0,
+        2.0,
+        7.0,
+        10.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.7071428571428571
+    },
+    {
+      "bug_key": "Chart-15",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0,
+        26.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.5384615384615384
+    },
+    {
+      "bug_key": "Chart-16",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0,
+        3.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.8333333333333333
+    },
+    {
+      "bug_key": "Chart-17",
+      "first_rank": 4.0,
+      "positive_ranks": [
+        4.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": true,
+      "RR": 0.25,
+      "AP": 0.25
+    },
+    {
+      "bug_key": "Chart-18",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0,
+        2.0,
+        3.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Chart-19",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0,
+        2.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Chart-2",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0,
+        2.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Chart-20",
+      "first_rank": 2.0,
+      "positive_ranks": [
+        2.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.5
+    },
+    {
+      "bug_key": "Chart-21",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0,
+        2.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Chart-22",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0,
+        2.0,
+        4.0,
+        5.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.8875
+    },
+    {
+      "bug_key": "Chart-23",
+      "first_rank": 5.0,
+      "positive_ranks": [
+        5.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": true,
+      "RR": 0.2,
+      "AP": 0.2
+    },
+    {
+      "bug_key": "Chart-24",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Chart-25",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0,
+        2.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Chart-26",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Chart-3",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Chart-4",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Chart-5",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Chart-6",
+      "first_rank": 6.0,
+      "positive_ranks": [
+        6.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.16666666666666666,
+      "AP": 0.16666666666666666
+    },
+    {
+      "bug_key": "Chart-7",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Chart-8",
+      "first_rank": 6.0,
+      "positive_ranks": [
+        6.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.16666666666666666,
+      "AP": 0.16666666666666666
+    },
+    {
+      "bug_key": "Chart-9",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Closure-1",
+      "first_rank": 2.0,
+      "positive_ranks": [
+        2.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.5
+    },
+    {
+      "bug_key": "Closure-10",
+      "first_rank": 9.0,
+      "positive_ranks": [
+        9.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.1111111111111111,
+      "AP": 0.1111111111111111
+    },
+    {
+      "bug_key": "Closure-100",
+      "first_rank": 2.0,
+      "positive_ranks": [
+        2.0,
+        4.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.5
+    },
+    {
+      "bug_key": "Closure-101",
+      "first_rank": 3.0,
+      "positive_ranks": [
+        3.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.3333333333333333,
+      "AP": 0.3333333333333333
+    },
+    {
+      "bug_key": "Closure-102",
+      "first_rank": 3.0,
+      "positive_ranks": [
+        3.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.3333333333333333,
+      "AP": 0.3333333333333333
+    },
+    {
+      "bug_key": "Closure-103",
+      "first_rank": 11.0,
+      "positive_ranks": [
+        11.0,
+        36.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.09090909090909091,
+      "AP": 0.07323232323232323
+    },
+    {
+      "bug_key": "Closure-104",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Closure-105",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Closure-106",
+      "first_rank": 5.0,
+      "positive_ranks": [
+        5.0,
+        25.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": true,
+      "RR": 0.2,
+      "AP": 0.14
+    },
+    {
+      "bug_key": "Closure-107",
+      "first_rank": 2.0,
+      "positive_ranks": [
+        2.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.5
+    },
+    {
+      "bug_key": "Closure-108",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0,
+        4.0,
+        12.0,
+        20.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.4875
+    },
+    {
+      "bug_key": "Closure-109",
+      "first_rank": 5.0,
+      "positive_ranks": [
+        5.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": true,
+      "RR": 0.2,
+      "AP": 0.2
+    },
+    {
+      "bug_key": "Closure-11",
+      "first_rank": 13.0,
+      "positive_ranks": [
+        13.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.07692307692307693,
+      "AP": 0.07692307692307693
+    },
+    {
+      "bug_key": "Closure-110",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0,
+        108.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.5092592592592593
+    },
+    {
+      "bug_key": "Closure-111",
+      "first_rank": 4.0,
+      "positive_ranks": [
+        4.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": true,
+      "RR": 0.25,
+      "AP": 0.25
+    },
+    {
+      "bug_key": "Closure-112",
+      "first_rank": 8.0,
+      "positive_ranks": [
+        8.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.125,
+      "AP": 0.125
+    },
+    {
+      "bug_key": "Closure-113",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Closure-114",
+      "first_rank": 22.0,
+      "positive_ranks": [
+        22.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.045454545454545456,
+      "AP": 0.045454545454545456
+    },
+    {
+      "bug_key": "Closure-115",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Closure-116",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Closure-117",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Closure-118",
+      "first_rank": 6.0,
+      "positive_ranks": [
+        6.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.16666666666666666,
+      "AP": 0.16666666666666666
+    },
+    {
+      "bug_key": "Closure-119",
+      "first_rank": 19.0,
+      "positive_ranks": [
+        19.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.05263157894736842,
+      "AP": 0.05263157894736842
+    },
+    {
+      "bug_key": "Closure-12",
+      "first_rank": 10.0,
+      "positive_ranks": [
+        10.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.1,
+      "AP": 0.1
+    },
+    {
+      "bug_key": "Closure-120",
+      "first_rank": 5.0,
+      "positive_ranks": [
+        5.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": true,
+      "RR": 0.2,
+      "AP": 0.2
+    },
+    {
+      "bug_key": "Closure-121",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Closure-122",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Closure-123",
+      "first_rank": 2.0,
+      "positive_ranks": [
+        2.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.5
+    },
+    {
+      "bug_key": "Closure-124",
+      "first_rank": 3.0,
+      "positive_ranks": [
+        3.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.3333333333333333,
+      "AP": 0.3333333333333333
+    },
+    {
+      "bug_key": "Closure-125",
+      "first_rank": 3.0,
+      "positive_ranks": [
+        3.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.3333333333333333,
+      "AP": 0.3333333333333333
+    },
+    {
+      "bug_key": "Closure-126",
+      "first_rank": 5.0,
+      "positive_ranks": [
+        5.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": true,
+      "RR": 0.2,
+      "AP": 0.2
+    },
+    {
+      "bug_key": "Closure-127",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0,
+        2.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Closure-128",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Closure-129",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Closure-13",
+      "first_rank": 2.0,
+      "positive_ranks": [
+        2.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.5
+    },
+    {
+      "bug_key": "Closure-130",
+      "first_rank": 2.0,
+      "positive_ranks": [
+        2.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.5
+    },
+    {
+      "bug_key": "Closure-131",
+      "first_rank": 2.0,
+      "positive_ranks": [
+        2.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.5
+    },
+    {
+      "bug_key": "Closure-132",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Closure-133",
+      "first_rank": 15.0,
+      "positive_ranks": [
+        15.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.06666666666666667,
+      "AP": 0.06666666666666667
+    },
+    {
+      "bug_key": "Closure-14",
+      "first_rank": 2.0,
+      "positive_ranks": [
+        2.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.5
+    },
+    {
+      "bug_key": "Closure-15",
+      "first_rank": 8.0,
+      "positive_ranks": [
+        8.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.125,
+      "AP": 0.125
+    },
+    {
+      "bug_key": "Closure-16",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0,
+        13.0,
+        14.0,
+        25.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.38203296703296696
+    },
+    {
+      "bug_key": "Closure-17",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Closure-18",
+      "first_rank": 6.0,
+      "positive_ranks": [
+        6.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.16666666666666666,
+      "AP": 0.16666666666666666
+    },
+    {
+      "bug_key": "Closure-19",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Closure-2",
+      "first_rank": 2.0,
+      "positive_ranks": [
+        2.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.5
+    },
+    {
+      "bug_key": "Closure-20",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Closure-21",
+      "first_rank": 2.0,
+      "positive_ranks": [
+        2.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.5
+    },
+    {
+      "bug_key": "Closure-22",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Closure-23",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Closure-24",
+      "first_rank": 3.0,
+      "positive_ranks": [
+        3.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.3333333333333333,
+      "AP": 0.3333333333333333
+    },
+    {
+      "bug_key": "Closure-25",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Closure-26",
+      "first_rank": 8.0,
+      "positive_ranks": [
+        8.0,
+        12.0,
+        18.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.125,
+      "AP": 0.15277777777777776
+    },
+    {
+      "bug_key": "Closure-27",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0,
+        4.0,
+        36.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.5277777777777778
+    },
+    {
+      "bug_key": "Closure-28",
+      "first_rank": 4.0,
+      "positive_ranks": [
+        4.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": true,
+      "RR": 0.25,
+      "AP": 0.25
+    },
+    {
+      "bug_key": "Closure-29",
+      "first_rank": 4.0,
+      "positive_ranks": [
+        4.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": true,
+      "RR": 0.25,
+      "AP": 0.25
+    },
+    {
+      "bug_key": "Closure-3",
+      "first_rank": 6.0,
+      "positive_ranks": [
+        6.0,
+        7.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.16666666666666666,
+      "AP": 0.22619047619047616
+    },
+    {
+      "bug_key": "Closure-30",
+      "first_rank": 13.0,
+      "positive_ranks": [
+        13.0,
+        14.0,
+        20.0,
+        22.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.07692307692307693,
+      "AP": 0.13789960039960042
+    },
+    {
+      "bug_key": "Closure-31",
+      "first_rank": 6.0,
+      "positive_ranks": [
+        6.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.16666666666666666,
+      "AP": 0.16666666666666666
+    },
+    {
+      "bug_key": "Closure-32",
+      "first_rank": 2.0,
+      "positive_ranks": [
+        2.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.5
+    },
+    {
+      "bug_key": "Closure-33",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Closure-34",
+      "first_rank": 3.0,
+      "positive_ranks": [
+        3.0,
+        45.0,
+        62.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.3333333333333333,
+      "AP": 0.14205495818399044
+    },
+    {
+      "bug_key": "Closure-35",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Closure-36",
+      "first_rank": 2.0,
+      "positive_ranks": [
+        2.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.5
+    },
+    {
+      "bug_key": "Closure-37",
+      "first_rank": 11.0,
+      "positive_ranks": [
+        11.0,
+        13.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.09090909090909091,
+      "AP": 0.12237762237762238
+    },
+    {
+      "bug_key": "Closure-38",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Closure-39",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Closure-4",
+      "first_rank": 2.0,
+      "positive_ranks": [
+        2.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.5
+    },
+    {
+      "bug_key": "Closure-40",
+      "first_rank": 3.0,
+      "positive_ranks": [
+        3.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.3333333333333333,
+      "AP": 0.3333333333333333
+    },
+    {
+      "bug_key": "Closure-41",
+      "first_rank": 2.0,
+      "positive_ranks": [
+        2.0,
+        4.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.5
+    },
+    {
+      "bug_key": "Closure-42",
+      "first_rank": 20.0,
+      "positive_ranks": [
+        20.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.05,
+      "AP": 0.05
+    },
+    {
+      "bug_key": "Closure-43",
+      "first_rank": 12.0,
+      "positive_ranks": [
+        12.0,
+        22.0,
+        67.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.08333333333333333,
+      "AP": 0.07300618121513644
+    },
+    {
+      "bug_key": "Closure-44",
+      "first_rank": 4.0,
+      "positive_ranks": [
+        4.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": true,
+      "RR": 0.25,
+      "AP": 0.25
+    },
+    {
+      "bug_key": "Closure-45",
+      "first_rank": 2.0,
+      "positive_ranks": [
+        2.0,
+        7.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.39285714285714285
+    },
+    {
+      "bug_key": "Closure-46",
+      "first_rank": 3.0,
+      "positive_ranks": [
+        3.0,
+        10.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.3333333333333333,
+      "AP": 0.26666666666666666
+    },
+    {
+      "bug_key": "Closure-47",
+      "first_rank": 5.0,
+      "positive_ranks": [
+        5.0,
+        7.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": true,
+      "RR": 0.2,
+      "AP": 0.24285714285714285
+    },
+    {
+      "bug_key": "Closure-48",
+      "first_rank": 18.0,
+      "positive_ranks": [
+        18.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.05555555555555555,
+      "AP": 0.05555555555555555
+    },
+    {
+      "bug_key": "Closure-49",
+      "first_rank": 6.0,
+      "positive_ranks": [
+        6.0,
+        10.0,
+        11.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.16666666666666666,
+      "AP": 0.21313131313131314
+    },
+    {
+      "bug_key": "Closure-5",
+      "first_rank": 3.0,
+      "positive_ranks": [
+        3.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.3333333333333333,
+      "AP": 0.3333333333333333
+    },
+    {
+      "bug_key": "Closure-50",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Closure-51",
+      "first_rank": 2.0,
+      "positive_ranks": [
+        2.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.5
+    },
+    {
+      "bug_key": "Closure-52",
+      "first_rank": 2.0,
+      "positive_ranks": [
+        2.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.5
+    },
+    {
+      "bug_key": "Closure-53",
+      "first_rank": 5.0,
+      "positive_ranks": [
+        5.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": true,
+      "RR": 0.2,
+      "AP": 0.2
+    },
+    {
+      "bug_key": "Closure-54",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0,
+        55.0,
+        79.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.35811277330264674
+    },
+    {
+      "bug_key": "Closure-55",
+      "first_rank": 13.0,
+      "positive_ranks": [
+        13.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.07692307692307693,
+      "AP": 0.07692307692307693
+    },
+    {
+      "bug_key": "Closure-56",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Closure-57",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Closure-58",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Closure-59",
+      "first_rank": 7.0,
+      "positive_ranks": [
+        7.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.14285714285714285,
+      "AP": 0.14285714285714285
+    },
+    {
+      "bug_key": "Closure-6",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0,
+        2.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Closure-60",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0,
+        58.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.5172413793103449
+    },
+    {
+      "bug_key": "Closure-61",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Closure-62",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Closure-63",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Closure-64",
+      "first_rank": 27.0,
+      "positive_ranks": [
+        27.0,
+        33.0,
+        54.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.037037037037037035,
+      "AP": 0.051066217732884396
+    },
+    {
+      "bug_key": "Closure-65",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Closure-66",
+      "first_rank": 20.0,
+      "positive_ranks": [
+        20.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.05,
+      "AP": 0.05
+    },
+    {
+      "bug_key": "Closure-67",
+      "first_rank": 5.0,
+      "positive_ranks": [
+        5.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": true,
+      "RR": 0.2,
+      "AP": 0.2
+    },
+    {
+      "bug_key": "Closure-68",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0,
+        3.0,
+        5.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.7555555555555555
+    },
+    {
+      "bug_key": "Closure-69",
+      "first_rank": 2.0,
+      "positive_ranks": [
+        2.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.5
+    },
+    {
+      "bug_key": "Closure-7",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Closure-70",
+      "first_rank": 7.0,
+      "positive_ranks": [
+        7.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.14285714285714285,
+      "AP": 0.14285714285714285
+    },
+    {
+      "bug_key": "Closure-71",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Closure-72",
+      "first_rank": 5.0,
+      "positive_ranks": [
+        5.0,
+        14.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": true,
+      "RR": 0.2,
+      "AP": 0.17142857142857143
+    },
+    {
+      "bug_key": "Closure-73",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Closure-74",
+      "first_rank": 3.0,
+      "positive_ranks": [
+        3.0,
+        14.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.3333333333333333,
+      "AP": 0.23809523809523808
+    },
+    {
+      "bug_key": "Closure-75",
+      "first_rank": 2.0,
+      "positive_ranks": [
+        2.0,
+        6.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.41666666666666663
+    },
+    {
+      "bug_key": "Closure-76",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0,
+        2.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Closure-77",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Closure-78",
+      "first_rank": 2.0,
+      "positive_ranks": [
+        2.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.5
+    },
+    {
+      "bug_key": "Closure-79",
+      "first_rank": 5.0,
+      "positive_ranks": [
+        5.0,
+        19.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": true,
+      "RR": 0.2,
+      "AP": 0.15263157894736842
+    },
+    {
+      "bug_key": "Closure-8",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0,
+        2.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Closure-80",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0,
+        4.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.75
+    },
+    {
+      "bug_key": "Closure-81",
+      "first_rank": 2.0,
+      "positive_ranks": [
+        2.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.5
+    },
+    {
+      "bug_key": "Closure-82",
+      "first_rank": 5.0,
+      "positive_ranks": [
+        5.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": true,
+      "RR": 0.2,
+      "AP": 0.2
+    },
+    {
+      "bug_key": "Closure-83",
+      "first_rank": 2.0,
+      "positive_ranks": [
+        2.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.5
+    },
+    {
+      "bug_key": "Closure-84",
+      "first_rank": 8.0,
+      "positive_ranks": [
+        8.0,
+        29.0,
+        71.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.125,
+      "AP": 0.07873967945604662
+    },
+    {
+      "bug_key": "Closure-85",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0,
+        2.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Closure-86",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Closure-87",
+      "first_rank": 3.0,
+      "positive_ranks": [
+        3.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.3333333333333333,
+      "AP": 0.3333333333333333
+    },
+    {
+      "bug_key": "Closure-88",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Closure-89",
+      "first_rank": 9.0,
+      "positive_ranks": [
+        9.0,
+        21.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.1111111111111111,
+      "AP": 0.10317460317460317
+    },
+    {
+      "bug_key": "Closure-9",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0,
+        9.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.6111111111111112
+    },
+    {
+      "bug_key": "Closure-90",
+      "first_rank": 2.0,
+      "positive_ranks": [
+        2.0,
+        16.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.3125
+    },
+    {
+      "bug_key": "Closure-91",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Closure-92",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Closure-93",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Closure-94",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Closure-95",
+      "first_rank": 7.0,
+      "positive_ranks": [
+        7.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.14285714285714285,
+      "AP": 0.14285714285714285
+    },
+    {
+      "bug_key": "Closure-96",
+      "first_rank": 5.0,
+      "positive_ranks": [
+        5.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": true,
+      "RR": 0.2,
+      "AP": 0.2
+    },
+    {
+      "bug_key": "Closure-97",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Closure-98",
+      "first_rank": 2.0,
+      "positive_ranks": [
+        2.0,
+        23.0,
+        43.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.21890798786653184
+    },
+    {
+      "bug_key": "Closure-99",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Lang-1",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Lang-10",
+      "first_rank": 2.0,
+      "positive_ranks": [
+        2.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.5
+    },
+    {
+      "bug_key": "Lang-11",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Lang-12",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Lang-13",
+      "first_rank": 2.0,
+      "positive_ranks": [
+        2.0,
+        5.0,
+        9.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.41111111111111115
+    },
+    {
+      "bug_key": "Lang-14",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Lang-15",
+      "first_rank": 4.0,
+      "positive_ranks": [
+        4.0,
+        9.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": true,
+      "RR": 0.25,
+      "AP": 0.2361111111111111
+    },
+    {
+      "bug_key": "Lang-16",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Lang-17",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Lang-18",
+      "first_rank": 11.0,
+      "positive_ranks": [
+        11.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.09090909090909091,
+      "AP": 0.09090909090909091
+    },
+    {
+      "bug_key": "Lang-19",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Lang-2",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Lang-20",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0,
+        3.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.8333333333333333
+    },
+    {
+      "bug_key": "Lang-21",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Lang-22",
+      "first_rank": 3.0,
+      "positive_ranks": [
+        3.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.3333333333333333,
+      "AP": 0.3333333333333333
+    },
+    {
+      "bug_key": "Lang-23",
+      "first_rank": 11.0,
+      "positive_ranks": [
+        11.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.09090909090909091,
+      "AP": 0.09090909090909091
+    },
+    {
+      "bug_key": "Lang-24",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Lang-25",
+      "first_rank": 3.0,
+      "positive_ranks": [
+        3.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.3333333333333333,
+      "AP": 0.3333333333333333
+    },
+    {
+      "bug_key": "Lang-26",
+      "first_rank": 5.0,
+      "positive_ranks": [
+        5.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": true,
+      "RR": 0.2,
+      "AP": 0.2
+    },
+    {
+      "bug_key": "Lang-27",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Lang-28",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Lang-29",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Lang-3",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Lang-30",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        8.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.9583333333333334
+    },
+    {
+      "bug_key": "Lang-31",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Lang-32",
+      "first_rank": 6.0,
+      "positive_ranks": [
+        6.0,
+        7.0,
+        9.0,
+        11.0,
+        13.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.16666666666666666,
+      "AP": 0.30679320679320676
+    },
+    {
+      "bug_key": "Lang-33",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Lang-34",
+      "first_rank": 17.0,
+      "positive_ranks": [
+        17.0,
+        35.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.058823529411764705,
+      "AP": 0.05798319327731093
+    },
+    {
+      "bug_key": "Lang-35",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0,
+        135.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.5074074074074074
+    },
+    {
+      "bug_key": "Lang-36",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0,
+        2.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Lang-37",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Lang-38",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Lang-39",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Lang-4",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0,
+        2.0,
+        3.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Lang-40",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Lang-41",
+      "first_rank": 3.0,
+      "positive_ranks": [
+        3.0,
+        4.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.3333333333333333,
+      "AP": 0.41666666666666663
+    },
+    {
+      "bug_key": "Lang-42",
+      "first_rank": 2.0,
+      "positive_ranks": [
+        2.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.5
+    },
+    {
+      "bug_key": "Lang-43",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Lang-44",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Lang-45",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Lang-46",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0,
+        2.0,
+        3.0,
+        20.0,
+        21.0,
+        22.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.6184704184704185
+    },
+    {
+      "bug_key": "Lang-47",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0,
+        2.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Lang-48",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Lang-49",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Lang-5",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Lang-50",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0,
+        3.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.8333333333333333
+    },
+    {
+      "bug_key": "Lang-51",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Lang-52",
+      "first_rank": 3.0,
+      "positive_ranks": [
+        3.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.3333333333333333,
+      "AP": 0.3333333333333333
+    },
+    {
+      "bug_key": "Lang-53",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Lang-54",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Lang-55",
+      "first_rank": 2.0,
+      "positive_ranks": [
+        2.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.5
+    },
+    {
+      "bug_key": "Lang-56",
+      "first_rank": 19.0,
+      "positive_ranks": [
+        19.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.05263157894736842,
+      "AP": 0.05263157894736842
+    },
+    {
+      "bug_key": "Lang-57",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Lang-58",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Lang-59",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Lang-6",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Lang-60",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0,
+        15.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.5666666666666667
+    },
+    {
+      "bug_key": "Lang-61",
+      "first_rank": 3.0,
+      "positive_ranks": [
+        3.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.3333333333333333,
+      "AP": 0.3333333333333333
+    },
+    {
+      "bug_key": "Lang-62",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0,
+        9.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.6111111111111112
+    },
+    {
+      "bug_key": "Lang-63",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0,
+        2.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Lang-64",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0,
+        5.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.7
+    },
+    {
+      "bug_key": "Lang-65",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Lang-7",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0,
+        4.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.75
+    },
+    {
+      "bug_key": "Lang-8",
+      "first_rank": 7.0,
+      "positive_ranks": [
+        7.0,
+        12.0,
+        69.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.14285714285714285,
+      "AP": 0.11766735679779157
+    },
+    {
+      "bug_key": "Lang-9",
+      "first_rank": 13.0,
+      "positive_ranks": [
+        13.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.07692307692307693,
+      "AP": 0.07692307692307693
+    },
+    {
+      "bug_key": "Math-1",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0,
+        2.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Math-10",
+      "first_rank": 2.0,
+      "positive_ranks": [
+        2.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.5
+    },
+    {
+      "bug_key": "Math-100",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0,
+        10.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.6
+    },
+    {
+      "bug_key": "Math-101",
+      "first_rank": 2.0,
+      "positive_ranks": [
+        2.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.5
+    },
+    {
+      "bug_key": "Math-102",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Math-103",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Math-104",
+      "first_rank": 6.0,
+      "positive_ranks": [
+        6.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.16666666666666666,
+      "AP": 0.16666666666666666
+    },
+    {
+      "bug_key": "Math-105",
+      "first_rank": 2.0,
+      "positive_ranks": [
+        2.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.5
+    },
+    {
+      "bug_key": "Math-106",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Math-11",
+      "first_rank": 2.0,
+      "positive_ranks": [
+        2.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.5
+    },
+    {
+      "bug_key": "Math-12",
+      "first_rank": 7.0,
+      "positive_ranks": [
+        7.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.14285714285714285,
+      "AP": 0.14285714285714285
+    },
+    {
+      "bug_key": "Math-13",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Math-14",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0,
+        5.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.7
+    },
+    {
+      "bug_key": "Math-15",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0,
+        54.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.5185185185185185
+    },
+    {
+      "bug_key": "Math-16",
+      "first_rank": 2.0,
+      "positive_ranks": [
+        2.0,
+        16.0,
+        65.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.22371794871794873
+    },
+    {
+      "bug_key": "Math-17",
+      "first_rank": 17.0,
+      "positive_ranks": [
+        17.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.058823529411764705,
+      "AP": 0.058823529411764705
+    },
+    {
+      "bug_key": "Math-18",
+      "first_rank": 3.0,
+      "positive_ranks": [
+        3.0,
+        5.0,
+        50.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.3333333333333333,
+      "AP": 0.2644444444444445
+    },
+    {
+      "bug_key": "Math-19",
+      "first_rank": 5.0,
+      "positive_ranks": [
+        5.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": true,
+      "RR": 0.2,
+      "AP": 0.2
+    },
+    {
+      "bug_key": "Math-2",
+      "first_rank": 2.0,
+      "positive_ranks": [
+        2.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.5
+    },
+    {
+      "bug_key": "Math-20",
+      "first_rank": 40.0,
+      "positive_ranks": [
+        40.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.025,
+      "AP": 0.025
+    },
+    {
+      "bug_key": "Math-21",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Math-22",
+      "first_rank": 3.0,
+      "positive_ranks": [
+        3.0,
+        4.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.3333333333333333,
+      "AP": 0.41666666666666663
+    },
+    {
+      "bug_key": "Math-23",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Math-24",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Math-25",
+      "first_rank": 2.0,
+      "positive_ranks": [
+        2.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.5
+    },
+    {
+      "bug_key": "Math-26",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Math-27",
+      "first_rank": 2.0,
+      "positive_ranks": [
+        2.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.5
+    },
+    {
+      "bug_key": "Math-28",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Math-29",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0,
+        2.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Math-3",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Math-30",
+      "first_rank": 3.0,
+      "positive_ranks": [
+        3.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.3333333333333333,
+      "AP": 0.3333333333333333
+    },
+    {
+      "bug_key": "Math-31",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Math-32",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Math-33",
+      "first_rank": 3.0,
+      "positive_ranks": [
+        3.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.3333333333333333,
+      "AP": 0.3333333333333333
+    },
+    {
+      "bug_key": "Math-34",
+      "first_rank": 3.0,
+      "positive_ranks": [
+        3.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.3333333333333333,
+      "AP": 0.3333333333333333
+    },
+    {
+      "bug_key": "Math-35",
+      "first_rank": 2.0,
+      "positive_ranks": [
+        2.0,
+        3.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.5833333333333333
+    },
+    {
+      "bug_key": "Math-36",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0,
+        3.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.8333333333333333
+    },
+    {
+      "bug_key": "Math-37",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0,
+        2.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Math-38",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Math-39",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Math-4",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0,
+        2.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Math-40",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Math-41",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Math-42",
+      "first_rank": 4.0,
+      "positive_ranks": [
+        4.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": true,
+      "RR": 0.25,
+      "AP": 0.25
+    },
+    {
+      "bug_key": "Math-43",
+      "first_rank": 4.0,
+      "positive_ranks": [
+        4.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": true,
+      "RR": 0.25,
+      "AP": 0.25
+    },
+    {
+      "bug_key": "Math-44",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Math-45",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Math-46",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0,
+        30.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.5333333333333333
+    },
+    {
+      "bug_key": "Math-47",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0,
+        10.0,
+        21.0,
+        23.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.37919254658385093
+    },
+    {
+      "bug_key": "Math-48",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Math-49",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0,
+        31.0,
+        42.0,
+        44.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.30671344784248006
+    },
+    {
+      "bug_key": "Math-5",
+      "first_rank": 3.0,
+      "positive_ranks": [
+        3.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.3333333333333333,
+      "AP": 0.3333333333333333
+    },
+    {
+      "bug_key": "Math-50",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Math-51",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Math-52",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Math-53",
+      "first_rank": 3.0,
+      "positive_ranks": [
+        3.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.3333333333333333,
+      "AP": 0.3333333333333333
+    },
+    {
+      "bug_key": "Math-54",
+      "first_rank": 7.0,
+      "positive_ranks": [
+        7.0,
+        40.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.14285714285714285,
+      "AP": 0.09642857142857142
+    },
+    {
+      "bug_key": "Math-55",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Math-56",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Math-57",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Math-58",
+      "first_rank": 7.0,
+      "positive_ranks": [
+        7.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.14285714285714285,
+      "AP": 0.14285714285714285
+    },
+    {
+      "bug_key": "Math-59",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Math-6",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0,
+        27.0,
+        39.0,
+        53.0,
+        58.0,
+        65.0,
+        70.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.2149976339956821
+    },
+    {
+      "bug_key": "Math-60",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Math-61",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Math-62",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0,
+        2.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Math-63",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Math-64",
+      "first_rank": 3.0,
+      "positive_ranks": [
+        3.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.3333333333333333,
+      "AP": 0.3333333333333333
+    },
+    {
+      "bug_key": "Math-65",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0,
+        6.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.6666666666666666
+    },
+    {
+      "bug_key": "Math-66",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0,
+        2.0,
+        3.0,
+        5.0,
+        6.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.9266666666666665
+    },
+    {
+      "bug_key": "Math-67",
+      "first_rank": 8.0,
+      "positive_ranks": [
+        8.0,
+        14.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.125,
+      "AP": 0.13392857142857142
+    },
+    {
+      "bug_key": "Math-68",
+      "first_rank": 5.0,
+      "positive_ranks": [
+        5.0,
+        10.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": true,
+      "RR": 0.2,
+      "AP": 0.2
+    },
+    {
+      "bug_key": "Math-69",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Math-7",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Math-70",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Math-71",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0,
+        2.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Math-72",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Math-73",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Math-74",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Math-75",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Math-76",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0,
+        3.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.8333333333333333
+    },
+    {
+      "bug_key": "Math-77",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0,
+        2.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Math-78",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Math-79",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Math-8",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Math-80",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Math-81",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0,
+        10.0,
+        12.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.48333333333333334
+    },
+    {
+      "bug_key": "Math-82",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Math-83",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0,
+        3.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.8333333333333333
+    },
+    {
+      "bug_key": "Math-84",
+      "first_rank": 2.0,
+      "positive_ranks": [
+        2.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.5
+    },
+    {
+      "bug_key": "Math-85",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Math-86",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Math-87",
+      "first_rank": 2.0,
+      "positive_ranks": [
+        2.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.5
+    },
+    {
+      "bug_key": "Math-88",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Math-89",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Math-9",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Math-90",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Math-91",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Math-92",
+      "first_rank": 2.0,
+      "positive_ranks": [
+        2.0,
+        3.0,
+        5.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.5888888888888889
+    },
+    {
+      "bug_key": "Math-93",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0,
+        2.0,
+        3.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Math-94",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Math-95",
+      "first_rank": 3.0,
+      "positive_ranks": [
+        3.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.3333333333333333,
+      "AP": 0.3333333333333333
+    },
+    {
+      "bug_key": "Math-96",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Math-97",
+      "first_rank": 2.0,
+      "positive_ranks": [
+        2.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.5
+    },
+    {
+      "bug_key": "Math-98",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0,
+        2.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Math-99",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0,
+        2.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Mockito-1",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Mockito-10",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0,
+        3.0,
+        5.0,
+        6.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.7333333333333333
+    },
+    {
+      "bug_key": "Mockito-11",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0,
+        10.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.6
+    },
+    {
+      "bug_key": "Mockito-12",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Mockito-13",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Mockito-14",
+      "first_rank": 3.0,
+      "positive_ranks": [
+        3.0,
+        8.0,
+        25.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.3333333333333333,
+      "AP": 0.23444444444444443
+    },
+    {
+      "bug_key": "Mockito-15",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Mockito-16",
+      "first_rank": 3.0,
+      "positive_ranks": [
+        3.0,
+        7.0,
+        8.0,
+        32.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.3333333333333333,
+      "AP": 0.27976190476190477
+    },
+    {
+      "bug_key": "Mockito-17",
+      "first_rank": 2.0,
+      "positive_ranks": [
+        2.0,
+        3.0,
+        10.0,
+        13.0,
+        19.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.40750337381916324
+    },
+    {
+      "bug_key": "Mockito-18",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Mockito-19",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        16.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.8625
+    },
+    {
+      "bug_key": "Mockito-2",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0,
+        2.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Mockito-20",
+      "first_rank": 2.0,
+      "positive_ranks": [
+        2.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.5
+    },
+    {
+      "bug_key": "Mockito-21",
+      "first_rank": 2.0,
+      "positive_ranks": [
+        2.0,
+        3.0,
+        5.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.5888888888888889
+    },
+    {
+      "bug_key": "Mockito-22",
+      "first_rank": 3.0,
+      "positive_ranks": [
+        3.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.3333333333333333,
+      "AP": 0.3333333333333333
+    },
+    {
+      "bug_key": "Mockito-23",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0,
+        2.0,
+        3.0,
+        5.0,
+        6.0,
+        8.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.8972222222222221
+    },
+    {
+      "bug_key": "Mockito-24",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Mockito-25",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0,
+        2.0,
+        3.0,
+        5.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.95
+    },
+    {
+      "bug_key": "Mockito-26",
+      "first_rank": 2.0,
+      "positive_ranks": [
+        2.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.5
+    },
+    {
+      "bug_key": "Mockito-27",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Mockito-28",
+      "first_rank": 2.0,
+      "positive_ranks": [
+        2.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.5
+    },
+    {
+      "bug_key": "Mockito-29",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Mockito-3",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0,
+        10.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.6
+    },
+    {
+      "bug_key": "Mockito-30",
+      "first_rank": 2.0,
+      "positive_ranks": [
+        2.0,
+        5.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.45
+    },
+    {
+      "bug_key": "Mockito-31",
+      "first_rank": 3.0,
+      "positive_ranks": [
+        3.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.3333333333333333,
+      "AP": 0.3333333333333333
+    },
+    {
+      "bug_key": "Mockito-32",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0,
+        4.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.75
+    },
+    {
+      "bug_key": "Mockito-33",
+      "first_rank": 3.0,
+      "positive_ranks": [
+        3.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.3333333333333333,
+      "AP": 0.3333333333333333
+    },
+    {
+      "bug_key": "Mockito-34",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Mockito-35",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0,
+        2.0,
+        3.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Mockito-36",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0,
+        18.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.5555555555555556
+    },
+    {
+      "bug_key": "Mockito-37",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0,
+        5.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.7
+    },
+    {
+      "bug_key": "Mockito-38",
+      "first_rank": 2.0,
+      "positive_ranks": [
+        2.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.5
+    },
+    {
+      "bug_key": "Mockito-4",
+      "first_rank": 2.0,
+      "positive_ranks": [
+        2.0,
+        3.0,
+        5.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.5888888888888889
+    },
+    {
+      "bug_key": "Mockito-5",
+      "first_rank": 3.0,
+      "positive_ranks": [
+        3.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.3333333333333333,
+      "AP": 0.3333333333333333
+    },
+    {
+      "bug_key": "Mockito-6",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0,
+        7.0,
+        8.0,
+        9.0,
+        10.0,
+        11.0,
+        12.0,
+        14.0,
+        15.0,
+        22.0,
+        43.0,
+        46.0,
+        48.0,
+        49.0,
+        52.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.8216375835513132
+    },
+    {
+      "bug_key": "Mockito-7",
+      "first_rank": 9.0,
+      "positive_ranks": [
+        9.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.1111111111111111,
+      "AP": 0.1111111111111111
+    },
+    {
+      "bug_key": "Mockito-8",
+      "first_rank": 2.0,
+      "positive_ranks": [
+        2.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.5
+    },
+    {
+      "bug_key": "Mockito-9",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Time-1",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0,
+        2.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Time-10",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0,
+        15.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.5666666666666667
+    },
+    {
+      "bug_key": "Time-11",
+      "first_rank": 2.0,
+      "positive_ranks": [
+        2.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.5
+    },
+    {
+      "bug_key": "Time-12",
+      "first_rank": 3.0,
+      "positive_ranks": [
+        3.0,
+        5.0,
+        9.0,
+        11.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.3333333333333333,
+      "AP": 0.35757575757575755
+    },
+    {
+      "bug_key": "Time-13",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0,
+        2.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Time-14",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Time-15",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Time-16",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Time-17",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Time-18",
+      "first_rank": 6.0,
+      "positive_ranks": [
+        6.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.16666666666666666,
+      "AP": 0.16666666666666666
+    },
+    {
+      "bug_key": "Time-19",
+      "first_rank": 3.0,
+      "positive_ranks": [
+        3.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.3333333333333333,
+      "AP": 0.3333333333333333
+    },
+    {
+      "bug_key": "Time-2",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0,
+        3.0,
+        4.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.8055555555555555
+    },
+    {
+      "bug_key": "Time-20",
+      "first_rank": 16.0,
+      "positive_ranks": [
+        16.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.0625,
+      "AP": 0.0625
+    },
+    {
+      "bug_key": "Time-21",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Time-22",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Time-23",
+      "first_rank": 12.0,
+      "positive_ranks": [
+        12.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.08333333333333333,
+      "AP": 0.08333333333333333
+    },
+    {
+      "bug_key": "Time-24",
+      "first_rank": 3.0,
+      "positive_ranks": [
+        3.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.3333333333333333,
+      "AP": 0.3333333333333333
+    },
+    {
+      "bug_key": "Time-25",
+      "first_rank": 3.0,
+      "positive_ranks": [
+        3.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.3333333333333333,
+      "AP": 0.3333333333333333
+    },
+    {
+      "bug_key": "Time-26",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0,
+        12.0,
+        17.0,
+        18.0,
+        23.0,
+        26.0,
+        27.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.3246827530714999
+    },
+    {
+      "bug_key": "Time-27",
+      "first_rank": 9.0,
+      "positive_ranks": [
+        9.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.1111111111111111,
+      "AP": 0.1111111111111111
+    },
+    {
+      "bug_key": "Time-3",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0,
+        26.0,
+        29.0,
+        34.0,
+        38.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.707295661528607
+    },
+    {
+      "bug_key": "Time-4",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Time-5",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Time-6",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0,
+        8.0,
+        32.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.4479166666666667
+    },
+    {
+      "bug_key": "Time-7",
+      "first_rank": 1.0,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Time-8",
+      "first_rank": 5.0,
+      "positive_ranks": [
+        5.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": true,
+      "RR": 0.2,
+      "AP": 0.2
+    },
+    {
+      "bug_key": "Time-9",
+      "first_rank": 5.0,
+      "positive_ranks": [
+        5.0,
+        24.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": true,
+      "RR": 0.2,
+      "AP": 0.14166666666666666
+    }
+  ]
+}

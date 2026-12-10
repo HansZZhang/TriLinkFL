@@ -1,0 +1,6777 @@
+{
+  "setting": "Without structural propagation",
+  "granularity": "method",
+  "summary": {
+    "bugs": 386,
+    "Top1": 158,
+    "Top3": 230,
+    "Top5": 253,
+    "MRR": 0.5271815724690749,
+    "MAP": 0.4850444509922725
+  },
+  "per_bug": [
+    {
+      "bug_key": "Chart-1",
+      "fold": 0,
+      "first_rank": 4.0,
+      "mean_rank": 4.0,
+      "ranked_candidate_count": 817,
+      "exam_denominator": 8278,
+      "positive_count": 1,
+      "positive_ranks": [
+        4.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": true,
+      "RR": 0.25,
+      "AP": 0.25
+    },
+    {
+      "bug_key": "Chart-10",
+      "fold": 9,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 5416,
+      "exam_denominator": 7163,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Chart-11",
+      "fold": 0,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 523,
+      "exam_denominator": 7159,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Chart-12",
+      "fold": 1,
+      "first_rank": 5.0,
+      "mean_rank": 5.0,
+      "ranked_candidate_count": 1916,
+      "exam_denominator": 7159,
+      "positive_count": 1,
+      "positive_ranks": [
+        5.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": true,
+      "RR": 0.2,
+      "AP": 0.2
+    },
+    {
+      "bug_key": "Chart-13",
+      "fold": 2,
+      "first_rank": 3.0,
+      "mean_rank": 3.0,
+      "ranked_candidate_count": 3333,
+      "exam_denominator": 7147,
+      "positive_count": 1,
+      "positive_ranks": [
+        3.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.3333333333333333,
+      "AP": 0.3333333333333333
+    },
+    {
+      "bug_key": "Chart-14",
+      "fold": 3,
+      "first_rank": 1.0,
+      "mean_rank": 5.0,
+      "ranked_candidate_count": 3807,
+      "exam_denominator": 7145,
+      "positive_count": 4,
+      "positive_ranks": [
+        1.0,
+        2.0,
+        7.0,
+        10.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.7071428571428572
+    },
+    {
+      "bug_key": "Chart-15",
+      "fold": 4,
+      "first_rank": 1.0,
+      "mean_rank": 173.0,
+      "ranked_candidate_count": 2844,
+      "exam_denominator": 7114,
+      "positive_count": 2,
+      "positive_ranks": [
+        1.0,
+        345.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.5028985507246376
+    },
+    {
+      "bug_key": "Chart-16",
+      "fold": 5,
+      "first_rank": 1.0,
+      "mean_rank": 1.5,
+      "ranked_candidate_count": 4810,
+      "exam_denominator": 7114,
+      "positive_count": 2,
+      "positive_ranks": [
+        1.0,
+        2.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Chart-17",
+      "fold": 6,
+      "first_rank": 7.0,
+      "mean_rank": 7.0,
+      "ranked_candidate_count": 3852,
+      "exam_denominator": 7074,
+      "positive_count": 1,
+      "positive_ranks": [
+        7.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.14285714285714285,
+      "AP": 0.14285714285714285
+    },
+    {
+      "bug_key": "Chart-18",
+      "fold": 7,
+      "first_rank": 2.0,
+      "mean_rank": 3.0,
+      "ranked_candidate_count": 675,
+      "exam_denominator": 7074,
+      "positive_count": 3,
+      "positive_ranks": [
+        2.0,
+        3.0,
+        4.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.6388888888888888
+    },
+    {
+      "bug_key": "Chart-19",
+      "fold": 8,
+      "first_rank": 1.0,
+      "mean_rank": 2.5,
+      "ranked_candidate_count": 683,
+      "exam_denominator": 7042,
+      "positive_count": 2,
+      "positive_ranks": [
+        1.0,
+        4.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.75
+    },
+    {
+      "bug_key": "Chart-2",
+      "fold": 1,
+      "first_rank": 11.0,
+      "mean_rank": 13.5,
+      "ranked_candidate_count": 2065,
+      "exam_denominator": 8277,
+      "positive_count": 2,
+      "positive_ranks": [
+        11.0,
+        16.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.09090909090909091,
+      "AP": 0.10795454545454546
+    },
+    {
+      "bug_key": "Chart-20",
+      "fold": 9,
+      "first_rank": 6.0,
+      "mean_rank": 6.0,
+      "ranked_candidate_count": 5029,
+      "exam_denominator": 6716,
+      "positive_count": 1,
+      "positive_ranks": [
+        6.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.16666666666666666,
+      "AP": 0.16666666666666666
+    },
+    {
+      "bug_key": "Chart-21",
+      "fold": 0,
+      "first_rank": 2.0,
+      "mean_rank": 3.0,
+      "ranked_candidate_count": 500,
+      "exam_denominator": 6699,
+      "positive_count": 2,
+      "positive_ranks": [
+        2.0,
+        4.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.5
+    },
+    {
+      "bug_key": "Chart-22",
+      "fold": 1,
+      "first_rank": 1.0,
+      "mean_rank": 3.25,
+      "ranked_candidate_count": 1484,
+      "exam_denominator": 6698,
+      "positive_count": 4,
+      "positive_ranks": [
+        1.0,
+        2.0,
+        4.0,
+        6.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.8541666666666666
+    },
+    {
+      "bug_key": "Chart-24",
+      "fold": 3,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 3497,
+      "exam_denominator": 6682,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Chart-25",
+      "fold": 4,
+      "first_rank": 2.0,
+      "mean_rank": 2.5,
+      "ranked_candidate_count": 3129,
+      "exam_denominator": 6667,
+      "positive_count": 2,
+      "positive_ranks": [
+        2.0,
+        3.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.5833333333333333
+    },
+    {
+      "bug_key": "Chart-26",
+      "fold": 5,
+      "first_rank": 28.0,
+      "mean_rank": 28.0,
+      "ranked_candidate_count": 5041,
+      "exam_denominator": 6577,
+      "positive_count": 1,
+      "positive_ranks": [
+        28.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.03571428571428571,
+      "AP": 0.03571428571428571
+    },
+    {
+      "bug_key": "Chart-3",
+      "fold": 2,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 3909,
+      "exam_denominator": 8276,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Chart-4",
+      "fold": 3,
+      "first_rank": 8.0,
+      "mean_rank": 8.0,
+      "ranked_candidate_count": 4092,
+      "exam_denominator": 8049,
+      "positive_count": 1,
+      "positive_ranks": [
+        8.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.125,
+      "AP": 0.125
+    },
+    {
+      "bug_key": "Chart-5",
+      "fold": 4,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 2795,
+      "exam_denominator": 7606,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Chart-6",
+      "fold": 5,
+      "first_rank": 12.0,
+      "mean_rank": 12.0,
+      "ranked_candidate_count": 4889,
+      "exam_denominator": 7184,
+      "positive_count": 1,
+      "positive_ranks": [
+        12.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.08333333333333333,
+      "AP": 0.08333333333333333
+    },
+    {
+      "bug_key": "Chart-7",
+      "fold": 6,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 3893,
+      "exam_denominator": 7166,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Chart-8",
+      "fold": 7,
+      "first_rank": 2.0,
+      "mean_rank": 2.0,
+      "ranked_candidate_count": 620,
+      "exam_denominator": 7165,
+      "positive_count": 1,
+      "positive_ranks": [
+        2.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.5
+    },
+    {
+      "bug_key": "Chart-9",
+      "fold": 8,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 487,
+      "exam_denominator": 7163,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Closure-1",
+      "fold": 6,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 1353,
+      "exam_denominator": 7651,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Closure-10",
+      "fold": 5,
+      "first_rank": 20.0,
+      "mean_rank": 20.0,
+      "ranked_candidate_count": 2819,
+      "exam_denominator": 7555,
+      "positive_count": 1,
+      "positive_ranks": [
+        20.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.05,
+      "AP": 0.05
+    },
+    {
+      "bug_key": "Closure-100",
+      "fold": 2,
+      "first_rank": 1.0,
+      "mean_rank": 2.5,
+      "ranked_candidate_count": 1598,
+      "exam_denominator": 5307,
+      "positive_count": 2,
+      "positive_ranks": [
+        1.0,
+        4.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.75
+    },
+    {
+      "bug_key": "Closure-101",
+      "fold": 3,
+      "first_rank": 78.0,
+      "mean_rank": 78.0,
+      "ranked_candidate_count": 2212,
+      "exam_denominator": 5045,
+      "positive_count": 1,
+      "positive_ranks": [
+        78.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.01282051282051282,
+      "AP": 0.01282051282051282
+    },
+    {
+      "bug_key": "Closure-102",
+      "fold": 4,
+      "first_rank": 643.0,
+      "mean_rank": 643.0,
+      "ranked_candidate_count": 2396,
+      "exam_denominator": 4982,
+      "positive_count": 1,
+      "positive_ranks": [
+        643.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.0015552099533437014,
+      "AP": 0.0015552099533437014
+    },
+    {
+      "bug_key": "Closure-103",
+      "fold": 5,
+      "first_rank": 12.0,
+      "mean_rank": 58.5,
+      "ranked_candidate_count": 2398,
+      "exam_denominator": 4985,
+      "positive_count": 2,
+      "positive_ranks": [
+        12.0,
+        105.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.08333333333333333,
+      "AP": 0.05119047619047619
+    },
+    {
+      "bug_key": "Closure-104",
+      "fold": 6,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 638,
+      "exam_denominator": 4985,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Closure-105",
+      "fold": 7,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 1622,
+      "exam_denominator": 4911,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Closure-106",
+      "fold": 8,
+      "first_rank": 32.0,
+      "mean_rank": 59.0,
+      "ranked_candidate_count": 3455,
+      "exam_denominator": 4727,
+      "positive_count": 2,
+      "positive_ranks": [
+        32.0,
+        86.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.03125,
+      "AP": 0.027252906976744186
+    },
+    {
+      "bug_key": "Closure-107",
+      "fold": 9,
+      "first_rank": 37.0,
+      "mean_rank": 37.0,
+      "ranked_candidate_count": 4625,
+      "exam_denominator": 9028,
+      "positive_count": 1,
+      "positive_ranks": [
+        37.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.02702702702702703,
+      "AP": 0.02702702702702703
+    },
+    {
+      "bug_key": "Closure-108",
+      "fold": 0,
+      "first_rank": 1.0,
+      "mean_rank": 7.333333333333333,
+      "ranked_candidate_count": 4275,
+      "exam_denominator": 9028,
+      "positive_count": 3,
+      "positive_ranks": [
+        1.0,
+        3.0,
+        18.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.611111111111111
+    },
+    {
+      "bug_key": "Closure-109",
+      "fold": 1,
+      "first_rank": 7.0,
+      "mean_rank": 7.0,
+      "ranked_candidate_count": 1269,
+      "exam_denominator": 9003,
+      "positive_count": 1,
+      "positive_ranks": [
+        7.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.14285714285714285,
+      "AP": 0.14285714285714285
+    },
+    {
+      "bug_key": "Closure-11",
+      "fold": 6,
+      "first_rank": 59.0,
+      "mean_rank": 59.0,
+      "ranked_candidate_count": 1079,
+      "exam_denominator": 7518,
+      "positive_count": 1,
+      "positive_ranks": [
+        59.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.01694915254237288,
+      "AP": 0.01694915254237288
+    },
+    {
+      "bug_key": "Closure-110",
+      "fold": 2,
+      "first_rank": 1.0,
+      "mean_rank": 567.0,
+      "ranked_candidate_count": 2374,
+      "exam_denominator": 8936,
+      "positive_count": 2,
+      "positive_ranks": [
+        1.0,
+        1133.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.500882612533098
+    },
+    {
+      "bug_key": "Closure-111",
+      "fold": 3,
+      "first_rank": 111.0,
+      "mean_rank": 111.0,
+      "ranked_candidate_count": 2756,
+      "exam_denominator": 7983,
+      "positive_count": 1,
+      "positive_ranks": [
+        111.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.009009009009009009,
+      "AP": 0.009009009009009009
+    },
+    {
+      "bug_key": "Closure-112",
+      "fold": 4,
+      "first_rank": 11.0,
+      "mean_rank": 11.0,
+      "ranked_candidate_count": 2600,
+      "exam_denominator": 7949,
+      "positive_count": 1,
+      "positive_ranks": [
+        11.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.09090909090909091,
+      "AP": 0.09090909090909091
+    },
+    {
+      "bug_key": "Closure-113",
+      "fold": 5,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 2772,
+      "exam_denominator": 7949,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Closure-114",
+      "fold": 6,
+      "first_rank": 83.0,
+      "mean_rank": 83.0,
+      "ranked_candidate_count": 1028,
+      "exam_denominator": 7949,
+      "positive_count": 1,
+      "positive_ranks": [
+        83.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.012048192771084338,
+      "AP": 0.012048192771084338
+    },
+    {
+      "bug_key": "Closure-115",
+      "fold": 7,
+      "first_rank": 12.0,
+      "mean_rank": 12.0,
+      "ranked_candidate_count": 2628,
+      "exam_denominator": 7949,
+      "positive_count": 1,
+      "positive_ranks": [
+        12.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.08333333333333333,
+      "AP": 0.08333333333333333
+    },
+    {
+      "bug_key": "Closure-116",
+      "fold": 8,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 5539,
+      "exam_denominator": 7949,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Closure-117",
+      "fold": 9,
+      "first_rank": 14.0,
+      "mean_rank": 14.0,
+      "ranked_candidate_count": 3482,
+      "exam_denominator": 7933,
+      "positive_count": 1,
+      "positive_ranks": [
+        14.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.07142857142857142,
+      "AP": 0.07142857142857142
+    },
+    {
+      "bug_key": "Closure-118",
+      "fold": 0,
+      "first_rank": 12.0,
+      "mean_rank": 12.0,
+      "ranked_candidate_count": 3863,
+      "exam_denominator": 7934,
+      "positive_count": 1,
+      "positive_ranks": [
+        12.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.08333333333333333,
+      "AP": 0.08333333333333333
+    },
+    {
+      "bug_key": "Closure-119",
+      "fold": 1,
+      "first_rank": 81.0,
+      "mean_rank": 81.0,
+      "ranked_candidate_count": 1307,
+      "exam_denominator": 7934,
+      "positive_count": 1,
+      "positive_ranks": [
+        81.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.012345679012345678,
+      "AP": 0.012345679012345678
+    },
+    {
+      "bug_key": "Closure-12",
+      "fold": 7,
+      "first_rank": 470.0,
+      "mean_rank": 470.0,
+      "ranked_candidate_count": 2360,
+      "exam_denominator": 7486,
+      "positive_count": 1,
+      "positive_ranks": [
+        470.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.002127659574468085,
+      "AP": 0.002127659574468085
+    },
+    {
+      "bug_key": "Closure-120",
+      "fold": 2,
+      "first_rank": 49.0,
+      "mean_rank": 49.0,
+      "ranked_candidate_count": 2062,
+      "exam_denominator": 7931,
+      "positive_count": 1,
+      "positive_ranks": [
+        49.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.02040816326530612,
+      "AP": 0.02040816326530612
+    },
+    {
+      "bug_key": "Closure-121",
+      "fold": 3,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 2838,
+      "exam_denominator": 7932,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Closure-122",
+      "fold": 4,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 1920,
+      "exam_denominator": 7926,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Closure-123",
+      "fold": 5,
+      "first_rank": 4.0,
+      "mean_rank": 4.0,
+      "ranked_candidate_count": 3029,
+      "exam_denominator": 7899,
+      "positive_count": 1,
+      "positive_ranks": [
+        4.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": true,
+      "RR": 0.25,
+      "AP": 0.25
+    },
+    {
+      "bug_key": "Closure-124",
+      "fold": 6,
+      "first_rank": 2.0,
+      "mean_rank": 2.0,
+      "ranked_candidate_count": 973,
+      "exam_denominator": 7881,
+      "positive_count": 1,
+      "positive_ranks": [
+        2.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.5
+    },
+    {
+      "bug_key": "Closure-125",
+      "fold": 7,
+      "first_rank": 9.0,
+      "mean_rank": 9.0,
+      "ranked_candidate_count": 2492,
+      "exam_denominator": 7853,
+      "positive_count": 1,
+      "positive_ranks": [
+        9.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.1111111111111111,
+      "AP": 0.1111111111111111
+    },
+    {
+      "bug_key": "Closure-126",
+      "fold": 8,
+      "first_rank": 8.0,
+      "mean_rank": 8.0,
+      "ranked_candidate_count": 5227,
+      "exam_denominator": 7737,
+      "positive_count": 1,
+      "positive_ranks": [
+        8.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.125,
+      "AP": 0.125
+    },
+    {
+      "bug_key": "Closure-127",
+      "fold": 9,
+      "first_rank": 1.0,
+      "mean_rank": 2.0,
+      "ranked_candidate_count": 3538,
+      "exam_denominator": 7736,
+      "positive_count": 2,
+      "positive_ranks": [
+        1.0,
+        3.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.8333333333333333
+    },
+    {
+      "bug_key": "Closure-128",
+      "fold": 0,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 3370,
+      "exam_denominator": 7723,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Closure-129",
+      "fold": 1,
+      "first_rank": 181.0,
+      "mean_rank": 181.0,
+      "ranked_candidate_count": 1794,
+      "exam_denominator": 7723,
+      "positive_count": 1,
+      "positive_ranks": [
+        181.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.0055248618784530384,
+      "AP": 0.0055248618784530384
+    },
+    {
+      "bug_key": "Closure-13",
+      "fold": 8,
+      "first_rank": 172.0,
+      "mean_rank": 172.0,
+      "ranked_candidate_count": 5234,
+      "exam_denominator": 7479,
+      "positive_count": 1,
+      "positive_ranks": [
+        172.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.005813953488372093,
+      "AP": 0.005813953488372093
+    },
+    {
+      "bug_key": "Closure-130",
+      "fold": 2,
+      "first_rank": 2.0,
+      "mean_rank": 2.0,
+      "ranked_candidate_count": 2093,
+      "exam_denominator": 7714,
+      "positive_count": 1,
+      "positive_ranks": [
+        2.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.5
+    },
+    {
+      "bug_key": "Closure-131",
+      "fold": 3,
+      "first_rank": 345.0,
+      "mean_rank": 345.0,
+      "ranked_candidate_count": 2748,
+      "exam_denominator": 7714,
+      "positive_count": 1,
+      "positive_ranks": [
+        345.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.002898550724637681,
+      "AP": 0.002898550724637681
+    },
+    {
+      "bug_key": "Closure-132",
+      "fold": 4,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 2412,
+      "exam_denominator": 7708,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Closure-133",
+      "fold": 5,
+      "first_rank": 31.0,
+      "mean_rank": 31.0,
+      "ranked_candidate_count": 2437,
+      "exam_denominator": 7703,
+      "positive_count": 1,
+      "positive_ranks": [
+        31.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.03225806451612903,
+      "AP": 0.03225806451612903
+    },
+    {
+      "bug_key": "Closure-14",
+      "fold": 9,
+      "first_rank": 14.0,
+      "mean_rank": 14.0,
+      "ranked_candidate_count": 3374,
+      "exam_denominator": 7474,
+      "positive_count": 1,
+      "positive_ranks": [
+        14.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.07142857142857142,
+      "AP": 0.07142857142857142
+    },
+    {
+      "bug_key": "Closure-15",
+      "fold": 0,
+      "first_rank": 50.0,
+      "mean_rank": 50.0,
+      "ranked_candidate_count": 3399,
+      "exam_denominator": 7473,
+      "positive_count": 1,
+      "positive_ranks": [
+        50.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.02,
+      "AP": 0.02
+    },
+    {
+      "bug_key": "Closure-16",
+      "fold": 1,
+      "first_rank": 1.0,
+      "mean_rank": 19.666666666666668,
+      "ranked_candidate_count": 1465,
+      "exam_denominator": 7474,
+      "positive_count": 3,
+      "positive_ranks": [
+        1.0,
+        26.0,
+        32.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.390224358974359
+    },
+    {
+      "bug_key": "Closure-17",
+      "fold": 2,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 2008,
+      "exam_denominator": 7474,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Closure-18",
+      "fold": 3,
+      "first_rank": 11.0,
+      "mean_rank": 11.0,
+      "ranked_candidate_count": 2964,
+      "exam_denominator": 7474,
+      "positive_count": 1,
+      "positive_ranks": [
+        11.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.09090909090909091,
+      "AP": 0.09090909090909091
+    },
+    {
+      "bug_key": "Closure-19",
+      "fold": 4,
+      "first_rank": 5.0,
+      "mean_rank": 5.0,
+      "ranked_candidate_count": 2418,
+      "exam_denominator": 7474,
+      "positive_count": 1,
+      "positive_ranks": [
+        5.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": true,
+      "RR": 0.2,
+      "AP": 0.2
+    },
+    {
+      "bug_key": "Closure-2",
+      "fold": 7,
+      "first_rank": 2.0,
+      "mean_rank": 2.0,
+      "ranked_candidate_count": 2408,
+      "exam_denominator": 7642,
+      "positive_count": 1,
+      "positive_ranks": [
+        2.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.5
+    },
+    {
+      "bug_key": "Closure-20",
+      "fold": 5,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 2687,
+      "exam_denominator": 7467,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Closure-21",
+      "fold": 6,
+      "first_rank": 2.0,
+      "mean_rank": 2.0,
+      "ranked_candidate_count": 1083,
+      "exam_denominator": 7467,
+      "positive_count": 1,
+      "positive_ranks": [
+        2.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.5
+    },
+    {
+      "bug_key": "Closure-22",
+      "fold": 7,
+      "first_rank": 2.0,
+      "mean_rank": 2.0,
+      "ranked_candidate_count": 2283,
+      "exam_denominator": 7467,
+      "positive_count": 1,
+      "positive_ranks": [
+        2.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.5
+    },
+    {
+      "bug_key": "Closure-23",
+      "fold": 8,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 5078,
+      "exam_denominator": 7413,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Closure-24",
+      "fold": 9,
+      "first_rank": 2.0,
+      "mean_rank": 2.0,
+      "ranked_candidate_count": 3219,
+      "exam_denominator": 7384,
+      "positive_count": 1,
+      "positive_ranks": [
+        2.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.5
+    },
+    {
+      "bug_key": "Closure-25",
+      "fold": 0,
+      "first_rank": 5.0,
+      "mean_rank": 5.0,
+      "ranked_candidate_count": 3269,
+      "exam_denominator": 7378,
+      "positive_count": 1,
+      "positive_ranks": [
+        5.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": true,
+      "RR": 0.2,
+      "AP": 0.2
+    },
+    {
+      "bug_key": "Closure-26",
+      "fold": 1,
+      "first_rank": 25.0,
+      "mean_rank": 717.0,
+      "ranked_candidate_count": 2234,
+      "exam_denominator": 7378,
+      "positive_count": 2,
+      "positive_ranks": [
+        25.0,
+        1409.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.04,
+      "AP": 0.0207097232079489
+    },
+    {
+      "bug_key": "Closure-27",
+      "fold": 2,
+      "first_rank": 1.0,
+      "mean_rank": 298.3333333333333,
+      "ranked_candidate_count": 1680,
+      "exam_denominator": 7369,
+      "positive_count": 3,
+      "positive_ranks": [
+        1.0,
+        4.0,
+        890.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.501123595505618
+    },
+    {
+      "bug_key": "Closure-29",
+      "fold": 3,
+      "first_rank": 4.0,
+      "mean_rank": 4.0,
+      "ranked_candidate_count": 3247,
+      "exam_denominator": 7367,
+      "positive_count": 1,
+      "positive_ranks": [
+        4.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": true,
+      "RR": 0.25,
+      "AP": 0.25
+    },
+    {
+      "bug_key": "Closure-3",
+      "fold": 8,
+      "first_rank": 39.0,
+      "mean_rank": 51.5,
+      "ranked_candidate_count": 5124,
+      "exam_denominator": 7655,
+      "positive_count": 2,
+      "positive_ranks": [
+        39.0,
+        64.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.02564102564102564,
+      "AP": 0.02844551282051282
+    },
+    {
+      "bug_key": "Closure-30",
+      "fold": 4,
+      "first_rank": 13.0,
+      "mean_rank": 28.666666666666668,
+      "ranked_candidate_count": 2457,
+      "exam_denominator": 7316,
+      "positive_count": 3,
+      "positive_ranks": [
+        13.0,
+        15.0,
+        58.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.07692307692307693,
+      "AP": 0.08732684939581492
+    },
+    {
+      "bug_key": "Closure-31",
+      "fold": 5,
+      "first_rank": 58.0,
+      "mean_rank": 58.0,
+      "ranked_candidate_count": 2874,
+      "exam_denominator": 7315,
+      "positive_count": 1,
+      "positive_ranks": [
+        58.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.017241379310344827,
+      "AP": 0.017241379310344827
+    },
+    {
+      "bug_key": "Closure-32",
+      "fold": 6,
+      "first_rank": 2.0,
+      "mean_rank": 2.0,
+      "ranked_candidate_count": 1116,
+      "exam_denominator": 7315,
+      "positive_count": 1,
+      "positive_ranks": [
+        2.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.5
+    },
+    {
+      "bug_key": "Closure-33",
+      "fold": 7,
+      "first_rank": 11.0,
+      "mean_rank": 11.0,
+      "ranked_candidate_count": 2361,
+      "exam_denominator": 7313,
+      "positive_count": 1,
+      "positive_ranks": [
+        11.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.09090909090909091,
+      "AP": 0.09090909090909091
+    },
+    {
+      "bug_key": "Closure-34",
+      "fold": 8,
+      "first_rank": 7.0,
+      "mean_rank": 492.6666666666667,
+      "ranked_candidate_count": 4680,
+      "exam_denominator": 7308,
+      "positive_count": 3,
+      "positive_ranks": [
+        7.0,
+        175.0,
+        1296.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.14285714285714285,
+      "AP": 0.052200176366843036
+    },
+    {
+      "bug_key": "Closure-35",
+      "fold": 9,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 3212,
+      "exam_denominator": 7265,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Closure-36",
+      "fold": 0,
+      "first_rank": 37.0,
+      "mean_rank": 37.0,
+      "ranked_candidate_count": 3762,
+      "exam_denominator": 7261,
+      "positive_count": 1,
+      "positive_ranks": [
+        37.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.02702702702702703,
+      "AP": 0.02702702702702703
+    },
+    {
+      "bug_key": "Closure-37",
+      "fold": 1,
+      "first_rank": 49.0,
+      "mean_rank": 60.5,
+      "ranked_candidate_count": 1255,
+      "exam_denominator": 7249,
+      "positive_count": 2,
+      "positive_ranks": [
+        49.0,
+        72.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.02040816326530612,
+      "AP": 0.024092970521541947
+    },
+    {
+      "bug_key": "Closure-38",
+      "fold": 2,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 1853,
+      "exam_denominator": 7222,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Closure-39",
+      "fold": 3,
+      "first_rank": 3.0,
+      "mean_rank": 3.0,
+      "ranked_candidate_count": 2347,
+      "exam_denominator": 7217,
+      "positive_count": 1,
+      "positive_ranks": [
+        3.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.3333333333333333,
+      "AP": 0.3333333333333333
+    },
+    {
+      "bug_key": "Closure-4",
+      "fold": 9,
+      "first_rank": 257.0,
+      "mean_rank": 257.0,
+      "ranked_candidate_count": 3264,
+      "exam_denominator": 7653,
+      "positive_count": 1,
+      "positive_ranks": [
+        257.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.0038910505836575876,
+      "AP": 0.0038910505836575876
+    },
+    {
+      "bug_key": "Closure-40",
+      "fold": 4,
+      "first_rank": 2.0,
+      "mean_rank": 2.0,
+      "ranked_candidate_count": 2460,
+      "exam_denominator": 7216,
+      "positive_count": 1,
+      "positive_ranks": [
+        2.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.5
+    },
+    {
+      "bug_key": "Closure-41",
+      "fold": 5,
+      "first_rank": 3.0,
+      "mean_rank": 8.5,
+      "ranked_candidate_count": 2801,
+      "exam_denominator": 7209,
+      "positive_count": 2,
+      "positive_ranks": [
+        3.0,
+        14.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.3333333333333333,
+      "AP": 0.23809523809523808
+    },
+    {
+      "bug_key": "Closure-42",
+      "fold": 6,
+      "first_rank": 119.0,
+      "mean_rank": 119.0,
+      "ranked_candidate_count": 648,
+      "exam_denominator": 7209,
+      "positive_count": 1,
+      "positive_ranks": [
+        119.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.008403361344537815,
+      "AP": 0.008403361344537815
+    },
+    {
+      "bug_key": "Closure-43",
+      "fold": 7,
+      "first_rank": 78.0,
+      "mean_rank": 113.0,
+      "ranked_candidate_count": 2615,
+      "exam_denominator": 7209,
+      "positive_count": 2,
+      "positive_ranks": [
+        78.0,
+        148.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.01282051282051282,
+      "AP": 0.013167013167013167
+    },
+    {
+      "bug_key": "Closure-44",
+      "fold": 8,
+      "first_rank": 51.0,
+      "mean_rank": 51.0,
+      "ranked_candidate_count": 4651,
+      "exam_denominator": 7047,
+      "positive_count": 1,
+      "positive_ranks": [
+        51.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.0196078431372549,
+      "AP": 0.0196078431372549
+    },
+    {
+      "bug_key": "Closure-45",
+      "fold": 9,
+      "first_rank": 1.0,
+      "mean_rank": 7.5,
+      "ranked_candidate_count": 3099,
+      "exam_denominator": 7036,
+      "positive_count": 2,
+      "positive_ranks": [
+        1.0,
+        14.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.5714285714285714
+    },
+    {
+      "bug_key": "Closure-46",
+      "fold": 0,
+      "first_rank": 3.0,
+      "mean_rank": 3.0,
+      "ranked_candidate_count": 2997,
+      "exam_denominator": 7052,
+      "positive_count": 1,
+      "positive_ranks": [
+        3.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.3333333333333333,
+      "AP": 0.3333333333333333
+    },
+    {
+      "bug_key": "Closure-47",
+      "fold": 1,
+      "first_rank": 14.0,
+      "mean_rank": 39.0,
+      "ranked_candidate_count": 1555,
+      "exam_denominator": 6965,
+      "positive_count": 2,
+      "positive_ranks": [
+        14.0,
+        64.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.07142857142857142,
+      "AP": 0.05133928571428571
+    },
+    {
+      "bug_key": "Closure-48",
+      "fold": 2,
+      "first_rank": 98.0,
+      "mean_rank": 98.0,
+      "ranked_candidate_count": 1876,
+      "exam_denominator": 6958,
+      "positive_count": 1,
+      "positive_ranks": [
+        98.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.01020408163265306,
+      "AP": 0.01020408163265306
+    },
+    {
+      "bug_key": "Closure-49",
+      "fold": 3,
+      "first_rank": 97.0,
+      "mean_rank": 109.66666666666667,
+      "ranked_candidate_count": 3172,
+      "exam_denominator": 7363,
+      "positive_count": 3,
+      "positive_ranks": [
+        97.0,
+        115.0,
+        117.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.010309278350515464,
+      "AP": 0.017780536113122396
+    },
+    {
+      "bug_key": "Closure-5",
+      "fold": 0,
+      "first_rank": 3.0,
+      "mean_rank": 3.0,
+      "ranked_candidate_count": 2826,
+      "exam_denominator": 7613,
+      "positive_count": 1,
+      "positive_ranks": [
+        3.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.3333333333333333,
+      "AP": 0.3333333333333333
+    },
+    {
+      "bug_key": "Closure-50",
+      "fold": 4,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 2204,
+      "exam_denominator": 7343,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Closure-51",
+      "fold": 5,
+      "first_rank": 21.0,
+      "mean_rank": 21.0,
+      "ranked_candidate_count": 2610,
+      "exam_denominator": 7330,
+      "positive_count": 1,
+      "positive_ranks": [
+        21.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.047619047619047616,
+      "AP": 0.047619047619047616
+    },
+    {
+      "bug_key": "Closure-52",
+      "fold": 6,
+      "first_rank": 2.0,
+      "mean_rank": 2.0,
+      "ranked_candidate_count": 959,
+      "exam_denominator": 7312,
+      "positive_count": 1,
+      "positive_ranks": [
+        2.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.5
+    },
+    {
+      "bug_key": "Closure-53",
+      "fold": 7,
+      "first_rank": 3.0,
+      "mean_rank": 3.0,
+      "ranked_candidate_count": 2142,
+      "exam_denominator": 7211,
+      "positive_count": 1,
+      "positive_ranks": [
+        3.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.3333333333333333,
+      "AP": 0.3333333333333333
+    },
+    {
+      "bug_key": "Closure-54",
+      "fold": 8,
+      "first_rank": 7.0,
+      "mean_rank": 362.6666666666667,
+      "ranked_candidate_count": 4725,
+      "exam_denominator": 7160,
+      "positive_count": 3,
+      "positive_ranks": [
+        7.0,
+        311.0,
+        770.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.14285714285714285,
+      "AP": 0.05106137164014977
+    },
+    {
+      "bug_key": "Closure-55",
+      "fold": 9,
+      "first_rank": 15.0,
+      "mean_rank": 15.0,
+      "ranked_candidate_count": 3190,
+      "exam_denominator": 7137,
+      "positive_count": 1,
+      "positive_ranks": [
+        15.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.06666666666666667,
+      "AP": 0.06666666666666667
+    },
+    {
+      "bug_key": "Closure-56",
+      "fold": 0,
+      "first_rank": 5.0,
+      "mean_rank": 5.0,
+      "ranked_candidate_count": 2852,
+      "exam_denominator": 7129,
+      "positive_count": 1,
+      "positive_ranks": [
+        5.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": true,
+      "RR": 0.2,
+      "AP": 0.2
+    },
+    {
+      "bug_key": "Closure-57",
+      "fold": 1,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 1056,
+      "exam_denominator": 7121,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Closure-58",
+      "fold": 2,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 2054,
+      "exam_denominator": 7111,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Closure-59",
+      "fold": 3,
+      "first_rank": 60.0,
+      "mean_rank": 60.0,
+      "ranked_candidate_count": 2908,
+      "exam_denominator": 7022,
+      "positive_count": 1,
+      "positive_ranks": [
+        60.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.016666666666666666,
+      "AP": 0.016666666666666666
+    },
+    {
+      "bug_key": "Closure-6",
+      "fold": 1,
+      "first_rank": 1.0,
+      "mean_rank": 1.5,
+      "ranked_candidate_count": 1311,
+      "exam_denominator": 7613,
+      "positive_count": 2,
+      "positive_ranks": [
+        1.0,
+        2.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Closure-60",
+      "fold": 4,
+      "first_rank": 25.0,
+      "mean_rank": 853.0,
+      "ranked_candidate_count": 2697,
+      "exam_denominator": 6946,
+      "positive_count": 2,
+      "positive_ranks": [
+        25.0,
+        1681.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.04,
+      "AP": 0.020594883997620463
+    },
+    {
+      "bug_key": "Closure-61",
+      "fold": 5,
+      "first_rank": 5.0,
+      "mean_rank": 5.0,
+      "ranked_candidate_count": 2733,
+      "exam_denominator": 6933,
+      "positive_count": 1,
+      "positive_ranks": [
+        5.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": true,
+      "RR": 0.2,
+      "AP": 0.2
+    },
+    {
+      "bug_key": "Closure-62",
+      "fold": 6,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 613,
+      "exam_denominator": 6933,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Closure-63",
+      "fold": 8,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 4083,
+      "exam_denominator": 6933,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Closure-64",
+      "fold": 7,
+      "first_rank": 270.0,
+      "mean_rank": 390.0,
+      "ranked_candidate_count": 2459,
+      "exam_denominator": 6879,
+      "positive_count": 3,
+      "positive_ranks": [
+        270.0,
+        409.0,
+        491.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.003703703703703704,
+      "AP": 0.004901219629075725
+    },
+    {
+      "bug_key": "Closure-65",
+      "fold": 8,
+      "first_rank": 6.0,
+      "mean_rank": 6.0,
+      "ranked_candidate_count": 4277,
+      "exam_denominator": 6861,
+      "positive_count": 1,
+      "positive_ranks": [
+        6.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.16666666666666666,
+      "AP": 0.16666666666666666
+    },
+    {
+      "bug_key": "Closure-66",
+      "fold": 9,
+      "first_rank": 424.0,
+      "mean_rank": 424.0,
+      "ranked_candidate_count": 3142,
+      "exam_denominator": 6858,
+      "positive_count": 1,
+      "positive_ranks": [
+        424.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.0023584905660377358,
+      "AP": 0.0023584905660377358
+    },
+    {
+      "bug_key": "Closure-67",
+      "fold": 0,
+      "first_rank": 5.0,
+      "mean_rank": 5.0,
+      "ranked_candidate_count": 3038,
+      "exam_denominator": 6857,
+      "positive_count": 1,
+      "positive_ranks": [
+        5.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": true,
+      "RR": 0.2,
+      "AP": 0.2
+    },
+    {
+      "bug_key": "Closure-68",
+      "fold": 1,
+      "first_rank": 1.0,
+      "mean_rank": 12.666666666666666,
+      "ranked_candidate_count": 932,
+      "exam_denominator": 6856,
+      "positive_count": 3,
+      "positive_ranks": [
+        1.0,
+        15.0,
+        22.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.42323232323232324
+    },
+    {
+      "bug_key": "Closure-69",
+      "fold": 2,
+      "first_rank": 10.0,
+      "mean_rank": 10.0,
+      "ranked_candidate_count": 2357,
+      "exam_denominator": 6856,
+      "positive_count": 1,
+      "positive_ranks": [
+        10.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.1,
+      "AP": 0.1
+    },
+    {
+      "bug_key": "Closure-7",
+      "fold": 2,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 2166,
+      "exam_denominator": 7595,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Closure-70",
+      "fold": 3,
+      "first_rank": 15.0,
+      "mean_rank": 15.0,
+      "ranked_candidate_count": 2470,
+      "exam_denominator": 6825,
+      "positive_count": 1,
+      "positive_ranks": [
+        15.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.06666666666666667,
+      "AP": 0.06666666666666667
+    },
+    {
+      "bug_key": "Closure-71",
+      "fold": 4,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 2211,
+      "exam_denominator": 6647,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Closure-72",
+      "fold": 5,
+      "first_rank": 280.0,
+      "mean_rank": 459.5,
+      "ranked_candidate_count": 2603,
+      "exam_denominator": 6619,
+      "positive_count": 2,
+      "positive_ranks": [
+        280.0,
+        639.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.0035714285714285713,
+      "AP": 0.0033506595126313434
+    },
+    {
+      "bug_key": "Closure-73",
+      "fold": 6,
+      "first_rank": 12.0,
+      "mean_rank": 12.0,
+      "ranked_candidate_count": 874,
+      "exam_denominator": 6508,
+      "positive_count": 1,
+      "positive_ranks": [
+        12.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.08333333333333333,
+      "AP": 0.08333333333333333
+    },
+    {
+      "bug_key": "Closure-74",
+      "fold": 7,
+      "first_rank": 3.0,
+      "mean_rank": 3.0,
+      "ranked_candidate_count": 1942,
+      "exam_denominator": 6447,
+      "positive_count": 1,
+      "positive_ranks": [
+        3.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.3333333333333333,
+      "AP": 0.3333333333333333
+    },
+    {
+      "bug_key": "Closure-75",
+      "fold": 8,
+      "first_rank": 1.0,
+      "mean_rank": 5.0,
+      "ranked_candidate_count": 4130,
+      "exam_denominator": 6413,
+      "positive_count": 2,
+      "positive_ranks": [
+        1.0,
+        9.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.6111111111111112
+    },
+    {
+      "bug_key": "Closure-76",
+      "fold": 9,
+      "first_rank": 1.0,
+      "mean_rank": 1.5,
+      "ranked_candidate_count": 2968,
+      "exam_denominator": 6329,
+      "positive_count": 2,
+      "positive_ranks": [
+        1.0,
+        2.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Closure-77",
+      "fold": 0,
+      "first_rank": 15.0,
+      "mean_rank": 15.0,
+      "ranked_candidate_count": 2528,
+      "exam_denominator": 6327,
+      "positive_count": 1,
+      "positive_ranks": [
+        15.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.06666666666666667,
+      "AP": 0.06666666666666667
+    },
+    {
+      "bug_key": "Closure-78",
+      "fold": 1,
+      "first_rank": 2.0,
+      "mean_rank": 2.0,
+      "ranked_candidate_count": 1240,
+      "exam_denominator": 6327,
+      "positive_count": 1,
+      "positive_ranks": [
+        2.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.5
+    },
+    {
+      "bug_key": "Closure-79",
+      "fold": 2,
+      "first_rank": 9.0,
+      "mean_rank": 9.0,
+      "ranked_candidate_count": 2004,
+      "exam_denominator": 6297,
+      "positive_count": 1,
+      "positive_ranks": [
+        9.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.1111111111111111,
+      "AP": 0.1111111111111111
+    },
+    {
+      "bug_key": "Closure-8",
+      "fold": 3,
+      "first_rank": 1.0,
+      "mean_rank": 1.5,
+      "ranked_candidate_count": 2733,
+      "exam_denominator": 7557,
+      "positive_count": 2,
+      "positive_ranks": [
+        1.0,
+        2.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Closure-80",
+      "fold": 3,
+      "first_rank": 1.0,
+      "mean_rank": 2.0,
+      "ranked_candidate_count": 2103,
+      "exam_denominator": 6294,
+      "positive_count": 2,
+      "positive_ranks": [
+        1.0,
+        3.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.8333333333333333
+    },
+    {
+      "bug_key": "Closure-81",
+      "fold": 4,
+      "first_rank": 6.0,
+      "mean_rank": 6.0,
+      "ranked_candidate_count": 1608,
+      "exam_denominator": 6274,
+      "positive_count": 1,
+      "positive_ranks": [
+        6.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.16666666666666666,
+      "AP": 0.16666666666666666
+    },
+    {
+      "bug_key": "Closure-82",
+      "fold": 5,
+      "first_rank": 377.0,
+      "mean_rank": 377.0,
+      "ranked_candidate_count": 2524,
+      "exam_denominator": 6207,
+      "positive_count": 1,
+      "positive_ranks": [
+        377.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.002652519893899204,
+      "AP": 0.002652519893899204
+    },
+    {
+      "bug_key": "Closure-83",
+      "fold": 6,
+      "first_rank": 21.0,
+      "mean_rank": 21.0,
+      "ranked_candidate_count": 864,
+      "exam_denominator": 6207,
+      "positive_count": 1,
+      "positive_ranks": [
+        21.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.047619047619047616,
+      "AP": 0.047619047619047616
+    },
+    {
+      "bug_key": "Closure-84",
+      "fold": 7,
+      "first_rank": 17.0,
+      "mean_rank": 33.5,
+      "ranked_candidate_count": 1497,
+      "exam_denominator": 6194,
+      "positive_count": 2,
+      "positive_ranks": [
+        17.0,
+        50.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.058823529411764705,
+      "AP": 0.04941176470588235
+    },
+    {
+      "bug_key": "Closure-85",
+      "fold": 8,
+      "first_rank": 1.0,
+      "mean_rank": 1.5,
+      "ranked_candidate_count": 4053,
+      "exam_denominator": 6175,
+      "positive_count": 2,
+      "positive_ranks": [
+        1.0,
+        2.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Closure-86",
+      "fold": 9,
+      "first_rank": 21.0,
+      "mean_rank": 21.0,
+      "ranked_candidate_count": 3275,
+      "exam_denominator": 6125,
+      "positive_count": 1,
+      "positive_ranks": [
+        21.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.047619047619047616,
+      "AP": 0.047619047619047616
+    },
+    {
+      "bug_key": "Closure-87",
+      "fold": 0,
+      "first_rank": 2.0,
+      "mean_rank": 2.0,
+      "ranked_candidate_count": 2537,
+      "exam_denominator": 6120,
+      "positive_count": 1,
+      "positive_ranks": [
+        2.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.5
+    },
+    {
+      "bug_key": "Closure-88",
+      "fold": 1,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 1537,
+      "exam_denominator": 6119,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Closure-89",
+      "fold": 2,
+      "first_rank": 7.0,
+      "mean_rank": 23.5,
+      "ranked_candidate_count": 2030,
+      "exam_denominator": 6049,
+      "positive_count": 2,
+      "positive_ranks": [
+        7.0,
+        40.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.14285714285714285,
+      "AP": 0.09642857142857142
+    },
+    {
+      "bug_key": "Closure-9",
+      "fold": 4,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 2093,
+      "exam_denominator": 7557,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Closure-90",
+      "fold": 3,
+      "first_rank": 9.0,
+      "mean_rank": 146.5,
+      "ranked_candidate_count": 2322,
+      "exam_denominator": 6035,
+      "positive_count": 2,
+      "positive_ranks": [
+        9.0,
+        284.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.1111111111111111,
+      "AP": 0.059076682316118935
+    },
+    {
+      "bug_key": "Closure-91",
+      "fold": 4,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 1868,
+      "exam_denominator": 6033,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Closure-92",
+      "fold": 5,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 2294,
+      "exam_denominator": 6029,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Closure-93",
+      "fold": 9,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 2643,
+      "exam_denominator": 6023,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Closure-94",
+      "fold": 6,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 1057,
+      "exam_denominator": 6015,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Closure-95",
+      "fold": 7,
+      "first_rank": 68.0,
+      "mean_rank": 68.0,
+      "ranked_candidate_count": 1811,
+      "exam_denominator": 5692,
+      "positive_count": 1,
+      "positive_ranks": [
+        68.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.014705882352941176,
+      "AP": 0.014705882352941176
+    },
+    {
+      "bug_key": "Closure-96",
+      "fold": 8,
+      "first_rank": 29.0,
+      "mean_rank": 29.0,
+      "ranked_candidate_count": 3802,
+      "exam_denominator": 5672,
+      "positive_count": 1,
+      "positive_ranks": [
+        29.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.034482758620689655,
+      "AP": 0.034482758620689655
+    },
+    {
+      "bug_key": "Closure-97",
+      "fold": 9,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 2476,
+      "exam_denominator": 5417,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Closure-98",
+      "fold": 0,
+      "first_rank": 12.0,
+      "mean_rank": 188.5,
+      "ranked_candidate_count": 2289,
+      "exam_denominator": 5326,
+      "positive_count": 2,
+      "positive_ranks": [
+        12.0,
+        365.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.08333333333333333,
+      "AP": 0.04440639269406393
+    },
+    {
+      "bug_key": "Closure-99",
+      "fold": 1,
+      "first_rank": 2.0,
+      "mean_rank": 2.0,
+      "ranked_candidate_count": 933,
+      "exam_denominator": 5325,
+      "positive_count": 1,
+      "positive_ranks": [
+        2.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.5
+    },
+    {
+      "bug_key": "Lang-1",
+      "fold": 6,
+      "first_rank": 3.0,
+      "mean_rank": 3.0,
+      "ranked_candidate_count": 526,
+      "exam_denominator": 2401,
+      "positive_count": 1,
+      "positive_ranks": [
+        3.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.3333333333333333,
+      "AP": 0.3333333333333333
+    },
+    {
+      "bug_key": "Lang-10",
+      "fold": 4,
+      "first_rank": 8.0,
+      "mean_rank": 8.0,
+      "ranked_candidate_count": 457,
+      "exam_denominator": 2311,
+      "positive_count": 1,
+      "positive_ranks": [
+        8.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.125,
+      "AP": 0.125
+    },
+    {
+      "bug_key": "Lang-11",
+      "fold": 5,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 767,
+      "exam_denominator": 2290,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Lang-12",
+      "fold": 6,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 351,
+      "exam_denominator": 2290,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Lang-13",
+      "fold": 7,
+      "first_rank": 1.0,
+      "mean_rank": 2.5,
+      "ranked_candidate_count": 89,
+      "exam_denominator": 2292,
+      "positive_count": 2,
+      "positive_ranks": [
+        1.0,
+        4.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.75
+    },
+    {
+      "bug_key": "Lang-14",
+      "fold": 8,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 659,
+      "exam_denominator": 2228,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Lang-15",
+      "fold": 9,
+      "first_rank": 4.0,
+      "mean_rank": 6.0,
+      "ranked_candidate_count": 541,
+      "exam_denominator": 2208,
+      "positive_count": 2,
+      "positive_ranks": [
+        4.0,
+        8.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": true,
+      "RR": 0.25,
+      "AP": 0.25
+    },
+    {
+      "bug_key": "Lang-16",
+      "fold": 0,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 338,
+      "exam_denominator": 2259,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Lang-17",
+      "fold": 1,
+      "first_rank": 6.0,
+      "mean_rank": 6.0,
+      "ranked_candidate_count": 90,
+      "exam_denominator": 2168,
+      "positive_count": 1,
+      "positive_ranks": [
+        6.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.16666666666666666,
+      "AP": 0.16666666666666666
+    },
+    {
+      "bug_key": "Lang-18",
+      "fold": 1,
+      "first_rank": 7.0,
+      "mean_rank": 7.0,
+      "ranked_candidate_count": 187,
+      "exam_denominator": 2168,
+      "positive_count": 1,
+      "positive_ranks": [
+        7.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.14285714285714285,
+      "AP": 0.14285714285714285
+    },
+    {
+      "bug_key": "Lang-19",
+      "fold": 2,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 797,
+      "exam_denominator": 2162,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Lang-2",
+      "fold": 0,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 348,
+      "exam_denominator": 2398,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Lang-20",
+      "fold": 3,
+      "first_rank": 1.0,
+      "mean_rank": 1.5,
+      "ranked_candidate_count": 214,
+      "exam_denominator": 2162,
+      "positive_count": 2,
+      "positive_ranks": [
+        1.0,
+        2.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Lang-21",
+      "fold": 4,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 392,
+      "exam_denominator": 2137,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Lang-22",
+      "fold": 5,
+      "first_rank": 3.0,
+      "mean_rank": 3.0,
+      "ranked_candidate_count": 722,
+      "exam_denominator": 2143,
+      "positive_count": 1,
+      "positive_ranks": [
+        3.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.3333333333333333,
+      "AP": 0.3333333333333333
+    },
+    {
+      "bug_key": "Lang-24",
+      "fold": 7,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 283,
+      "exam_denominator": 2136,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Lang-26",
+      "fold": 8,
+      "first_rank": 7.0,
+      "mean_rank": 7.0,
+      "ranked_candidate_count": 669,
+      "exam_denominator": 2114,
+      "positive_count": 1,
+      "positive_ranks": [
+        7.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.14285714285714285,
+      "AP": 0.14285714285714285
+    },
+    {
+      "bug_key": "Lang-27",
+      "fold": 9,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 772,
+      "exam_denominator": 2105,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Lang-28",
+      "fold": 0,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 191,
+      "exam_denominator": 2066,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Lang-29",
+      "fold": 1,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 61,
+      "exam_denominator": 2065,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Lang-3",
+      "fold": 7,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 324,
+      "exam_denominator": 2394,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Lang-30",
+      "fold": 2,
+      "first_rank": 1.0,
+      "mean_rank": 3.8333333333333335,
+      "ranked_candidate_count": 906,
+      "exam_denominator": 2045,
+      "positive_count": 6,
+      "positive_ranks": [
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        8.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.9583333333333334
+    },
+    {
+      "bug_key": "Lang-31",
+      "fold": 3,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 409,
+      "exam_denominator": 2043,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Lang-32",
+      "fold": 4,
+      "first_rank": 8.0,
+      "mean_rank": 12.25,
+      "ranked_candidate_count": 430,
+      "exam_denominator": 2001,
+      "positive_count": 4,
+      "positive_ranks": [
+        8.0,
+        12.0,
+        13.0,
+        16.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.125,
+      "AP": 0.19310897435897437
+    },
+    {
+      "bug_key": "Lang-33",
+      "fold": 5,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 562,
+      "exam_denominator": 2001,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Lang-34",
+      "fold": 6,
+      "first_rank": 25.0,
+      "mean_rank": 29.0,
+      "ranked_candidate_count": 463,
+      "exam_denominator": 2001,
+      "positive_count": 2,
+      "positive_ranks": [
+        25.0,
+        33.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.04,
+      "AP": 0.05030303030303031
+    },
+    {
+      "bug_key": "Lang-35",
+      "fold": 7,
+      "first_rank": 1.0,
+      "mean_rank": 73.5,
+      "ranked_candidate_count": 243,
+      "exam_denominator": 1969,
+      "positive_count": 2,
+      "positive_ranks": [
+        1.0,
+        146.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.5068493150684932
+    },
+    {
+      "bug_key": "Lang-36",
+      "fold": 8,
+      "first_rank": 1.0,
+      "mean_rank": 1.5,
+      "ranked_candidate_count": 653,
+      "exam_denominator": 1959,
+      "positive_count": 2,
+      "positive_ranks": [
+        1.0,
+        2.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Lang-37",
+      "fold": 9,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 576,
+      "exam_denominator": 1959,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Lang-38",
+      "fold": 0,
+      "first_rank": 2.0,
+      "mean_rank": 2.0,
+      "ranked_candidate_count": 263,
+      "exam_denominator": 1959,
+      "positive_count": 1,
+      "positive_ranks": [
+        2.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.5
+    },
+    {
+      "bug_key": "Lang-39",
+      "fold": 1,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 185,
+      "exam_denominator": 1953,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Lang-4",
+      "fold": 8,
+      "first_rank": 1.0,
+      "mean_rank": 1.5,
+      "ranked_candidate_count": 833,
+      "exam_denominator": 2391,
+      "positive_count": 2,
+      "positive_ranks": [
+        1.0,
+        2.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Lang-40",
+      "fold": 2,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 602,
+      "exam_denominator": 2005,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Lang-41",
+      "fold": 3,
+      "first_rank": 3.0,
+      "mean_rank": 3.5,
+      "ranked_candidate_count": 109,
+      "exam_denominator": 1997,
+      "positive_count": 2,
+      "positive_ranks": [
+        3.0,
+        4.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.3333333333333333,
+      "AP": 0.41666666666666663
+    },
+    {
+      "bug_key": "Lang-42",
+      "fold": 4,
+      "first_rank": 2.0,
+      "mean_rank": 2.0,
+      "ranked_candidate_count": 396,
+      "exam_denominator": 2182,
+      "positive_count": 1,
+      "positive_ranks": [
+        2.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.5
+    },
+    {
+      "bug_key": "Lang-43",
+      "fold": 5,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 467,
+      "exam_denominator": 2182,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Lang-44",
+      "fold": 6,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 335,
+      "exam_denominator": 2182,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Lang-45",
+      "fold": 7,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 227,
+      "exam_denominator": 2179,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Lang-46",
+      "fold": 8,
+      "first_rank": 1.0,
+      "mean_rank": 33.333333333333336,
+      "ranked_candidate_count": 612,
+      "exam_denominator": 2108,
+      "positive_count": 6,
+      "positive_ranks": [
+        1.0,
+        2.0,
+        3.0,
+        54.0,
+        67.0,
+        73.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.5384821200946056
+    },
+    {
+      "bug_key": "Lang-47",
+      "fold": 9,
+      "first_rank": 1.0,
+      "mean_rank": 1.5,
+      "ranked_candidate_count": 723,
+      "exam_denominator": 2160,
+      "positive_count": 2,
+      "positive_ranks": [
+        1.0,
+        2.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Lang-48",
+      "fold": 3,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 37,
+      "exam_denominator": 2128,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Lang-49",
+      "fold": 0,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 137,
+      "exam_denominator": 2102,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Lang-5",
+      "fold": 9,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 779,
+      "exam_denominator": 2380,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Lang-50",
+      "fold": 1,
+      "first_rank": 1.0,
+      "mean_rank": 1.5,
+      "ranked_candidate_count": 119,
+      "exam_denominator": 2090,
+      "positive_count": 2,
+      "positive_ranks": [
+        1.0,
+        2.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Lang-51",
+      "fold": 2,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 511,
+      "exam_denominator": 2021,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Lang-52",
+      "fold": 3,
+      "first_rank": 3.0,
+      "mean_rank": 3.0,
+      "ranked_candidate_count": 30,
+      "exam_denominator": 2021,
+      "positive_count": 1,
+      "positive_ranks": [
+        3.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.3333333333333333,
+      "AP": 0.3333333333333333
+    },
+    {
+      "bug_key": "Lang-53",
+      "fold": 4,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 368,
+      "exam_denominator": 2017,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Lang-54",
+      "fold": 5,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 427,
+      "exam_denominator": 2008,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Lang-55",
+      "fold": 6,
+      "first_rank": 2.0,
+      "mean_rank": 2.0,
+      "ranked_candidate_count": 353,
+      "exam_denominator": 2008,
+      "positive_count": 1,
+      "positive_ranks": [
+        2.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.5
+    },
+    {
+      "bug_key": "Lang-57",
+      "fold": 8,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 522,
+      "exam_denominator": 1987,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Lang-58",
+      "fold": 9,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 682,
+      "exam_denominator": 1987,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Lang-59",
+      "fold": 0,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 192,
+      "exam_denominator": 1987,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Lang-6",
+      "fold": 0,
+      "first_rank": 6.0,
+      "mean_rank": 6.0,
+      "ranked_candidate_count": 578,
+      "exam_denominator": 2369,
+      "positive_count": 1,
+      "positive_ranks": [
+        6.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.16666666666666666,
+      "AP": 0.16666666666666666
+    },
+    {
+      "bug_key": "Lang-60",
+      "fold": 1,
+      "first_rank": 1.0,
+      "mean_rank": 20.0,
+      "ranked_candidate_count": 145,
+      "exam_denominator": 1985,
+      "positive_count": 2,
+      "positive_ranks": [
+        1.0,
+        39.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.5256410256410257
+    },
+    {
+      "bug_key": "Lang-61",
+      "fold": 2,
+      "first_rank": 3.0,
+      "mean_rank": 3.0,
+      "ranked_candidate_count": 582,
+      "exam_denominator": 1985,
+      "positive_count": 1,
+      "positive_ranks": [
+        3.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.3333333333333333,
+      "AP": 0.3333333333333333
+    },
+    {
+      "bug_key": "Lang-62",
+      "fold": 3,
+      "first_rank": 1.0,
+      "mean_rank": 6.0,
+      "ranked_candidate_count": 56,
+      "exam_denominator": 1985,
+      "positive_count": 2,
+      "positive_ranks": [
+        1.0,
+        11.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.5909090909090909
+    },
+    {
+      "bug_key": "Lang-63",
+      "fold": 4,
+      "first_rank": 1.0,
+      "mean_rank": 1.5,
+      "ranked_candidate_count": 368,
+      "exam_denominator": 1978,
+      "positive_count": 2,
+      "positive_ranks": [
+        1.0,
+        2.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Lang-64",
+      "fold": 5,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 468,
+      "exam_denominator": 1965,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Lang-65",
+      "fold": 6,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 361,
+      "exam_denominator": 1966,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Lang-7",
+      "fold": 1,
+      "first_rank": 1.0,
+      "mean_rank": 2.5,
+      "ranked_candidate_count": 304,
+      "exam_denominator": 2368,
+      "positive_count": 2,
+      "positive_ranks": [
+        1.0,
+        4.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.75
+    },
+    {
+      "bug_key": "Lang-8",
+      "fold": 2,
+      "first_rank": 6.0,
+      "mean_rank": 7.5,
+      "ranked_candidate_count": 954,
+      "exam_denominator": 2307,
+      "positive_count": 2,
+      "positive_ranks": [
+        6.0,
+        9.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.16666666666666666,
+      "AP": 0.19444444444444442
+    },
+    {
+      "bug_key": "Lang-9",
+      "fold": 3,
+      "first_rank": 12.0,
+      "mean_rank": 12.0,
+      "ranked_candidate_count": 173,
+      "exam_denominator": 2311,
+      "positive_count": 1,
+      "positive_ranks": [
+        12.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.08333333333333333,
+      "AP": 0.08333333333333333
+    },
+    {
+      "bug_key": "Math-1",
+      "fold": 7,
+      "first_rank": 1.0,
+      "mean_rank": 2.0,
+      "ranked_candidate_count": 1261,
+      "exam_denominator": 6507,
+      "positive_count": 2,
+      "positive_ranks": [
+        1.0,
+        3.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.8333333333333333
+    },
+    {
+      "bug_key": "Math-10",
+      "fold": 6,
+      "first_rank": 2.0,
+      "mean_rank": 2.0,
+      "ranked_candidate_count": 1846,
+      "exam_denominator": 5936,
+      "positive_count": 1,
+      "positive_ranks": [
+        2.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.5
+    },
+    {
+      "bug_key": "Math-100",
+      "fold": 6,
+      "first_rank": 1.0,
+      "mean_rank": 41.0,
+      "ranked_candidate_count": 752,
+      "exam_denominator": 1668,
+      "positive_count": 2,
+      "positive_ranks": [
+        1.0,
+        81.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.5123456790123457
+    },
+    {
+      "bug_key": "Math-101",
+      "fold": 5,
+      "first_rank": 2.0,
+      "mean_rank": 2.0,
+      "ranked_candidate_count": 275,
+      "exam_denominator": 1668,
+      "positive_count": 1,
+      "positive_ranks": [
+        2.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.5
+    },
+    {
+      "bug_key": "Math-102",
+      "fold": 7,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 302,
+      "exam_denominator": 1558,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Math-103",
+      "fold": 6,
+      "first_rank": 3.0,
+      "mean_rank": 3.0,
+      "ranked_candidate_count": 522,
+      "exam_denominator": 1467,
+      "positive_count": 1,
+      "positive_ranks": [
+        3.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.3333333333333333,
+      "AP": 0.3333333333333333
+    },
+    {
+      "bug_key": "Math-105",
+      "fold": 8,
+      "first_rank": 2.0,
+      "mean_rank": 2.0,
+      "ranked_candidate_count": 449,
+      "exam_denominator": 1085,
+      "positive_count": 1,
+      "positive_ranks": [
+        2.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.5
+    },
+    {
+      "bug_key": "Math-106",
+      "fold": 9,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 489,
+      "exam_denominator": 1041,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Math-11",
+      "fold": 7,
+      "first_rank": 9.0,
+      "mean_rank": 9.0,
+      "ranked_candidate_count": 1173,
+      "exam_denominator": 5907,
+      "positive_count": 1,
+      "positive_ranks": [
+        9.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.1111111111111111,
+      "AP": 0.1111111111111111
+    },
+    {
+      "bug_key": "Math-13",
+      "fold": 9,
+      "first_rank": 3.0,
+      "mean_rank": 3.0,
+      "ranked_candidate_count": 3117,
+      "exam_denominator": 5908,
+      "positive_count": 1,
+      "positive_ranks": [
+        3.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.3333333333333333,
+      "AP": 0.3333333333333333
+    },
+    {
+      "bug_key": "Math-14",
+      "fold": 0,
+      "first_rank": 5.0,
+      "mean_rank": 47.0,
+      "ranked_candidate_count": 1247,
+      "exam_denominator": 5908,
+      "positive_count": 2,
+      "positive_ranks": [
+        5.0,
+        89.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": true,
+      "RR": 0.2,
+      "AP": 0.11123595505617978
+    },
+    {
+      "bug_key": "Math-15",
+      "fold": 1,
+      "first_rank": 31.0,
+      "mean_rank": 31.0,
+      "ranked_candidate_count": 791,
+      "exam_denominator": 5414,
+      "positive_count": 1,
+      "positive_ranks": [
+        31.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.03225806451612903,
+      "AP": 0.03225806451612903
+    },
+    {
+      "bug_key": "Math-16",
+      "fold": 2,
+      "first_rank": 20.0,
+      "mean_rank": 50.0,
+      "ranked_candidate_count": 1676,
+      "exam_denominator": 5414,
+      "positive_count": 2,
+      "positive_ranks": [
+        20.0,
+        80.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.05,
+      "AP": 0.037500000000000006
+    },
+    {
+      "bug_key": "Math-17",
+      "fold": 3,
+      "first_rank": 44.0,
+      "mean_rank": 44.0,
+      "ranked_candidate_count": 854,
+      "exam_denominator": 5293,
+      "positive_count": 1,
+      "positive_ranks": [
+        44.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.022727272727272728,
+      "AP": 0.022727272727272728
+    },
+    {
+      "bug_key": "Math-18",
+      "fold": 4,
+      "first_rank": 3.0,
+      "mean_rank": 140.66666666666666,
+      "ranked_candidate_count": 1261,
+      "exam_denominator": 5273,
+      "positive_count": 3,
+      "positive_ranks": [
+        3.0,
+        4.0,
+        415.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.3333333333333333,
+      "AP": 0.2801874163319946
+    },
+    {
+      "bug_key": "Math-19",
+      "fold": 5,
+      "first_rank": 9.0,
+      "mean_rank": 9.0,
+      "ranked_candidate_count": 1185,
+      "exam_denominator": 5267,
+      "positive_count": 1,
+      "positive_ranks": [
+        9.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.1111111111111111,
+      "AP": 0.1111111111111111
+    },
+    {
+      "bug_key": "Math-2",
+      "fold": 8,
+      "first_rank": 3.0,
+      "mean_rank": 3.0,
+      "ranked_candidate_count": 3552,
+      "exam_denominator": 6456,
+      "positive_count": 1,
+      "positive_ranks": [
+        3.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.3333333333333333,
+      "AP": 0.3333333333333333
+    },
+    {
+      "bug_key": "Math-20",
+      "fold": 6,
+      "first_rank": 67.0,
+      "mean_rank": 67.0,
+      "ranked_candidate_count": 1663,
+      "exam_denominator": 5267,
+      "positive_count": 1,
+      "positive_ranks": [
+        67.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.014925373134328358,
+      "AP": 0.014925373134328358
+    },
+    {
+      "bug_key": "Math-21",
+      "fold": 7,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 821,
+      "exam_denominator": 5213,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Math-22",
+      "fold": 8,
+      "first_rank": 3.0,
+      "mean_rank": 4.5,
+      "ranked_candidate_count": 2667,
+      "exam_denominator": 5209,
+      "positive_count": 2,
+      "positive_ranks": [
+        3.0,
+        6.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.3333333333333333,
+      "AP": 0.3333333333333333
+    },
+    {
+      "bug_key": "Math-23",
+      "fold": 9,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 2632,
+      "exam_denominator": 5210,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Math-24",
+      "fold": 0,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 958,
+      "exam_denominator": 5209,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Math-25",
+      "fold": 1,
+      "first_rank": 2.0,
+      "mean_rank": 2.0,
+      "ranked_candidate_count": 681,
+      "exam_denominator": 5121,
+      "positive_count": 1,
+      "positive_ranks": [
+        2.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.5
+    },
+    {
+      "bug_key": "Math-26",
+      "fold": 2,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 1480,
+      "exam_denominator": 4991,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Math-27",
+      "fold": 3,
+      "first_rank": 2.0,
+      "mean_rank": 2.0,
+      "ranked_candidate_count": 683,
+      "exam_denominator": 4991,
+      "positive_count": 1,
+      "positive_ranks": [
+        2.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.5
+    },
+    {
+      "bug_key": "Math-28",
+      "fold": 4,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 1159,
+      "exam_denominator": 4991,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Math-29",
+      "fold": 5,
+      "first_rank": 1.0,
+      "mean_rank": 1.5,
+      "ranked_candidate_count": 1095,
+      "exam_denominator": 4906,
+      "positive_count": 2,
+      "positive_ranks": [
+        1.0,
+        2.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Math-3",
+      "fold": 9,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 3332,
+      "exam_denominator": 6387,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Math-30",
+      "fold": 5,
+      "first_rank": 3.0,
+      "mean_rank": 3.0,
+      "ranked_candidate_count": 1061,
+      "exam_denominator": 4904,
+      "positive_count": 1,
+      "positive_ranks": [
+        3.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.3333333333333333,
+      "AP": 0.3333333333333333
+    },
+    {
+      "bug_key": "Math-31",
+      "fold": 6,
+      "first_rank": 20.0,
+      "mean_rank": 20.0,
+      "ranked_candidate_count": 1509,
+      "exam_denominator": 4884,
+      "positive_count": 1,
+      "positive_ranks": [
+        20.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.05,
+      "AP": 0.05
+    },
+    {
+      "bug_key": "Math-32",
+      "fold": 7,
+      "first_rank": 7.0,
+      "mean_rank": 7.0,
+      "ranked_candidate_count": 1052,
+      "exam_denominator": 4884,
+      "positive_count": 1,
+      "positive_ranks": [
+        7.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.14285714285714285,
+      "AP": 0.14285714285714285
+    },
+    {
+      "bug_key": "Math-33",
+      "fold": 8,
+      "first_rank": 5.0,
+      "mean_rank": 5.0,
+      "ranked_candidate_count": 2559,
+      "exam_denominator": 4858,
+      "positive_count": 1,
+      "positive_ranks": [
+        5.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": true,
+      "RR": 0.2,
+      "AP": 0.2
+    },
+    {
+      "bug_key": "Math-34",
+      "fold": 9,
+      "first_rank": 5.0,
+      "mean_rank": 5.0,
+      "ranked_candidate_count": 2500,
+      "exam_denominator": 4855,
+      "positive_count": 1,
+      "positive_ranks": [
+        5.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": true,
+      "RR": 0.2,
+      "AP": 0.2
+    },
+    {
+      "bug_key": "Math-35",
+      "fold": 0,
+      "first_rank": 3.0,
+      "mean_rank": 3.5,
+      "ranked_candidate_count": 850,
+      "exam_denominator": 4853,
+      "positive_count": 2,
+      "positive_ranks": [
+        3.0,
+        4.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.3333333333333333,
+      "AP": 0.41666666666666663
+    },
+    {
+      "bug_key": "Math-36",
+      "fold": 1,
+      "first_rank": 1.0,
+      "mean_rank": 2.0,
+      "ranked_candidate_count": 683,
+      "exam_denominator": 4844,
+      "positive_count": 2,
+      "positive_ranks": [
+        1.0,
+        3.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.8333333333333333
+    },
+    {
+      "bug_key": "Math-37",
+      "fold": 2,
+      "first_rank": 1.0,
+      "mean_rank": 1.5,
+      "ranked_candidate_count": 1499,
+      "exam_denominator": 4884,
+      "positive_count": 2,
+      "positive_ranks": [
+        1.0,
+        2.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Math-38",
+      "fold": 3,
+      "first_rank": 3.0,
+      "mean_rank": 3.0,
+      "ranked_candidate_count": 698,
+      "exam_denominator": 4837,
+      "positive_count": 1,
+      "positive_ranks": [
+        3.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.3333333333333333,
+      "AP": 0.3333333333333333
+    },
+    {
+      "bug_key": "Math-39",
+      "fold": 4,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 1100,
+      "exam_denominator": 4837,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Math-4",
+      "fold": 0,
+      "first_rank": 1.0,
+      "mean_rank": 3.0,
+      "ranked_candidate_count": 1404,
+      "exam_denominator": 6373,
+      "positive_count": 2,
+      "positive_ranks": [
+        1.0,
+        5.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.7
+    },
+    {
+      "bug_key": "Math-40",
+      "fold": 5,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 1058,
+      "exam_denominator": 4859,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Math-41",
+      "fold": 6,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 1424,
+      "exam_denominator": 4863,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Math-42",
+      "fold": 7,
+      "first_rank": 8.0,
+      "mean_rank": 8.0,
+      "ranked_candidate_count": 777,
+      "exam_denominator": 4863,
+      "positive_count": 1,
+      "positive_ranks": [
+        8.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.125,
+      "AP": 0.125
+    },
+    {
+      "bug_key": "Math-43",
+      "fold": 8,
+      "first_rank": 15.0,
+      "mean_rank": 15.0,
+      "ranked_candidate_count": 2508,
+      "exam_denominator": 4849,
+      "positive_count": 1,
+      "positive_ranks": [
+        15.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.06666666666666667,
+      "AP": 0.06666666666666667
+    },
+    {
+      "bug_key": "Math-44",
+      "fold": 9,
+      "first_rank": 3.0,
+      "mean_rank": 3.0,
+      "ranked_candidate_count": 2471,
+      "exam_denominator": 4814,
+      "positive_count": 1,
+      "positive_ranks": [
+        3.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.3333333333333333,
+      "AP": 0.3333333333333333
+    },
+    {
+      "bug_key": "Math-45",
+      "fold": 0,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 809,
+      "exam_denominator": 4756,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Math-46",
+      "fold": 1,
+      "first_rank": 1.0,
+      "mean_rank": 190.5,
+      "ranked_candidate_count": 634,
+      "exam_denominator": 4649,
+      "positive_count": 2,
+      "positive_ranks": [
+        1.0,
+        380.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.5026315789473684
+    },
+    {
+      "bug_key": "Math-47",
+      "fold": 2,
+      "first_rank": 1.0,
+      "mean_rank": 209.66666666666666,
+      "ranked_candidate_count": 1452,
+      "exam_denominator": 4649,
+      "positive_count": 3,
+      "positive_ranks": [
+        1.0,
+        12.0,
+        616.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.3905122655122655
+    },
+    {
+      "bug_key": "Math-48",
+      "fold": 3,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 688,
+      "exam_denominator": 4650,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Math-49",
+      "fold": 4,
+      "first_rank": 1.0,
+      "mean_rank": 595.25,
+      "ranked_candidate_count": 1061,
+      "exam_denominator": 4663,
+      "positive_count": 4,
+      "positive_ranks": [
+        1.0,
+        763.0,
+        796.0,
+        821.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.25281554584662347
+    },
+    {
+      "bug_key": "Math-5",
+      "fold": 1,
+      "first_rank": 2.0,
+      "mean_rank": 2.0,
+      "ranked_candidate_count": 1026,
+      "exam_denominator": 6260,
+      "positive_count": 1,
+      "positive_ranks": [
+        2.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.5
+    },
+    {
+      "bug_key": "Math-50",
+      "fold": 5,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 958,
+      "exam_denominator": 4662,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Math-51",
+      "fold": 6,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 1371,
+      "exam_denominator": 4660,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Math-52",
+      "fold": 7,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 673,
+      "exam_denominator": 4645,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Math-53",
+      "fold": 8,
+      "first_rank": 3.0,
+      "mean_rank": 3.0,
+      "ranked_candidate_count": 2189,
+      "exam_denominator": 4577,
+      "positive_count": 1,
+      "positive_ranks": [
+        3.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.3333333333333333,
+      "AP": 0.3333333333333333
+    },
+    {
+      "bug_key": "Math-54",
+      "fold": 9,
+      "first_rank": 10.0,
+      "mean_rank": 302.0,
+      "ranked_candidate_count": 1986,
+      "exam_denominator": 4075,
+      "positive_count": 2,
+      "positive_ranks": [
+        10.0,
+        594.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.1,
+      "AP": 0.051683501683501686
+    },
+    {
+      "bug_key": "Math-55",
+      "fold": 0,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 684,
+      "exam_denominator": 4040,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Math-56",
+      "fold": 1,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 613,
+      "exam_denominator": 4040,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Math-57",
+      "fold": 2,
+      "first_rank": 2.0,
+      "mean_rank": 2.0,
+      "ranked_candidate_count": 1269,
+      "exam_denominator": 4072,
+      "positive_count": 1,
+      "positive_ranks": [
+        2.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.5
+    },
+    {
+      "bug_key": "Math-58",
+      "fold": 3,
+      "first_rank": 6.0,
+      "mean_rank": 6.0,
+      "ranked_candidate_count": 579,
+      "exam_denominator": 4044,
+      "positive_count": 1,
+      "positive_ranks": [
+        6.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.16666666666666666,
+      "AP": 0.16666666666666666
+    },
+    {
+      "bug_key": "Math-59",
+      "fold": 4,
+      "first_rank": 2.0,
+      "mean_rank": 2.0,
+      "ranked_candidate_count": 747,
+      "exam_denominator": 4009,
+      "positive_count": 1,
+      "positive_ranks": [
+        2.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.5
+    },
+    {
+      "bug_key": "Math-6",
+      "fold": 2,
+      "first_rank": 1.0,
+      "mean_rank": 98.85714285714286,
+      "ranked_candidate_count": 2246,
+      "exam_denominator": 6247,
+      "positive_count": 7,
+      "positive_ranks": [
+        1.0,
+        45.0,
+        66.0,
+        139.0,
+        141.0,
+        143.0,
+        157.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.17724014149189227
+    },
+    {
+      "bug_key": "Math-60",
+      "fold": 5,
+      "first_rank": 4.0,
+      "mean_rank": 4.0,
+      "ranked_candidate_count": 764,
+      "exam_denominator": 3941,
+      "positive_count": 1,
+      "positive_ranks": [
+        4.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": true,
+      "RR": 0.25,
+      "AP": 0.25
+    },
+    {
+      "bug_key": "Math-61",
+      "fold": 6,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 1165,
+      "exam_denominator": 4211,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Math-62",
+      "fold": 7,
+      "first_rank": 1.0,
+      "mean_rank": 2.5,
+      "ranked_candidate_count": 605,
+      "exam_denominator": 4206,
+      "positive_count": 2,
+      "positive_ranks": [
+        1.0,
+        4.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.75
+    },
+    {
+      "bug_key": "Math-63",
+      "fold": 8,
+      "first_rank": 2.0,
+      "mean_rank": 2.0,
+      "ranked_candidate_count": 1983,
+      "exam_denominator": 4029,
+      "positive_count": 1,
+      "positive_ranks": [
+        2.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.5
+    },
+    {
+      "bug_key": "Math-64",
+      "fold": 9,
+      "first_rank": 3.0,
+      "mean_rank": 3.0,
+      "ranked_candidate_count": 1843,
+      "exam_denominator": 3977,
+      "positive_count": 1,
+      "positive_ranks": [
+        3.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.3333333333333333,
+      "AP": 0.3333333333333333
+    },
+    {
+      "bug_key": "Math-65",
+      "fold": 0,
+      "first_rank": 2.0,
+      "mean_rank": 6.0,
+      "ranked_candidate_count": 499,
+      "exam_denominator": 3968,
+      "positive_count": 2,
+      "positive_ranks": [
+        2.0,
+        10.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.35
+    },
+    {
+      "bug_key": "Math-66",
+      "fold": 1,
+      "first_rank": 13.0,
+      "mean_rank": 58.2,
+      "ranked_candidate_count": 386,
+      "exam_denominator": 3934,
+      "positive_count": 5,
+      "positive_ranks": [
+        13.0,
+        15.0,
+        19.0,
+        23.0,
+        221.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.07692307692307693,
+      "AP": 0.11293772499318333
+    },
+    {
+      "bug_key": "Math-67",
+      "fold": 2,
+      "first_rank": 9.0,
+      "mean_rank": 250.0,
+      "ranked_candidate_count": 1012,
+      "exam_denominator": 3903,
+      "positive_count": 2,
+      "positive_ranks": [
+        9.0,
+        491.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.1111111111111111,
+      "AP": 0.05759221543335596
+    },
+    {
+      "bug_key": "Math-68",
+      "fold": 3,
+      "first_rank": 3.0,
+      "mean_rank": 6.5,
+      "ranked_candidate_count": 380,
+      "exam_denominator": 3776,
+      "positive_count": 2,
+      "positive_ranks": [
+        3.0,
+        10.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.3333333333333333,
+      "AP": 0.26666666666666666
+    },
+    {
+      "bug_key": "Math-69",
+      "fold": 4,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 607,
+      "exam_denominator": 3776,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Math-7",
+      "fold": 3,
+      "first_rank": 2.0,
+      "mean_rank": 2.0,
+      "ranked_candidate_count": 1111,
+      "exam_denominator": 6233,
+      "positive_count": 1,
+      "positive_ranks": [
+        2.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.5
+    },
+    {
+      "bug_key": "Math-70",
+      "fold": 5,
+      "first_rank": 2.0,
+      "mean_rank": 2.0,
+      "ranked_candidate_count": 547,
+      "exam_denominator": 3775,
+      "positive_count": 1,
+      "positive_ranks": [
+        2.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.5
+    },
+    {
+      "bug_key": "Math-71",
+      "fold": 6,
+      "first_rank": 3.0,
+      "mean_rank": 3.5,
+      "ranked_candidate_count": 1055,
+      "exam_denominator": 3744,
+      "positive_count": 2,
+      "positive_ranks": [
+        3.0,
+        4.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.3333333333333333,
+      "AP": 0.41666666666666663
+    },
+    {
+      "bug_key": "Math-72",
+      "fold": 7,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 360,
+      "exam_denominator": 3619,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Math-73",
+      "fold": 8,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 1794,
+      "exam_denominator": 3619,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Math-74",
+      "fold": 9,
+      "first_rank": 15.0,
+      "mean_rank": 15.0,
+      "ranked_candidate_count": 1963,
+      "exam_denominator": 3619,
+      "positive_count": 1,
+      "positive_ranks": [
+        15.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.06666666666666667,
+      "AP": 0.06666666666666667
+    },
+    {
+      "bug_key": "Math-75",
+      "fold": 0,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 446,
+      "exam_denominator": 3618,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Math-76",
+      "fold": 1,
+      "first_rank": 1.0,
+      "mean_rank": 3.0,
+      "ranked_candidate_count": 435,
+      "exam_denominator": 3618,
+      "positive_count": 2,
+      "positive_ranks": [
+        1.0,
+        5.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.7
+    },
+    {
+      "bug_key": "Math-77",
+      "fold": 2,
+      "first_rank": 3.0,
+      "mean_rank": 3.5,
+      "ranked_candidate_count": 1123,
+      "exam_denominator": 3611,
+      "positive_count": 2,
+      "positive_ranks": [
+        3.0,
+        4.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.3333333333333333,
+      "AP": 0.41666666666666663
+    },
+    {
+      "bug_key": "Math-78",
+      "fold": 3,
+      "first_rank": 3.0,
+      "mean_rank": 3.0,
+      "ranked_candidate_count": 351,
+      "exam_denominator": 3540,
+      "positive_count": 1,
+      "positive_ranks": [
+        3.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.3333333333333333,
+      "AP": 0.3333333333333333
+    },
+    {
+      "bug_key": "Math-79",
+      "fold": 4,
+      "first_rank": 4.0,
+      "mean_rank": 4.0,
+      "ranked_candidate_count": 544,
+      "exam_denominator": 3540,
+      "positive_count": 1,
+      "positive_ranks": [
+        4.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": true,
+      "RR": 0.25,
+      "AP": 0.25
+    },
+    {
+      "bug_key": "Math-8",
+      "fold": 4,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 1482,
+      "exam_denominator": 6185,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Math-80",
+      "fold": 5,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 631,
+      "exam_denominator": 3537,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Math-81",
+      "fold": 6,
+      "first_rank": 1.0,
+      "mean_rank": 8.0,
+      "ranked_candidate_count": 964,
+      "exam_denominator": 3537,
+      "positive_count": 3,
+      "positive_ranks": [
+        1.0,
+        10.0,
+        13.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.47692307692307695
+    },
+    {
+      "bug_key": "Math-82",
+      "fold": 7,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 605,
+      "exam_denominator": 3511,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Math-83",
+      "fold": 8,
+      "first_rank": 2.0,
+      "mean_rank": 5.0,
+      "ranked_candidate_count": 1813,
+      "exam_denominator": 3511,
+      "positive_count": 2,
+      "positive_ranks": [
+        2.0,
+        8.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.375
+    },
+    {
+      "bug_key": "Math-84",
+      "fold": 9,
+      "first_rank": 2.0,
+      "mean_rank": 2.0,
+      "ranked_candidate_count": 1593,
+      "exam_denominator": 3508,
+      "positive_count": 1,
+      "positive_ranks": [
+        2.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.5
+    },
+    {
+      "bug_key": "Math-85",
+      "fold": 0,
+      "first_rank": 6.0,
+      "mean_rank": 6.0,
+      "ranked_candidate_count": 410,
+      "exam_denominator": 3470,
+      "positive_count": 1,
+      "positive_ranks": [
+        6.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.16666666666666666,
+      "AP": 0.16666666666666666
+    },
+    {
+      "bug_key": "Math-86",
+      "fold": 1,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 311,
+      "exam_denominator": 3289,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Math-87",
+      "fold": 2,
+      "first_rank": 7.0,
+      "mean_rank": 7.0,
+      "ranked_candidate_count": 1063,
+      "exam_denominator": 3289,
+      "positive_count": 1,
+      "positive_ranks": [
+        7.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.14285714285714285,
+      "AP": 0.14285714285714285
+    },
+    {
+      "bug_key": "Math-88",
+      "fold": 3,
+      "first_rank": 2.0,
+      "mean_rank": 2.0,
+      "ranked_candidate_count": 597,
+      "exam_denominator": 3288,
+      "positive_count": 1,
+      "positive_ranks": [
+        2.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.5
+    },
+    {
+      "bug_key": "Math-89",
+      "fold": 4,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 410,
+      "exam_denominator": 2820,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Math-9",
+      "fold": 5,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 1603,
+      "exam_denominator": 6155,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Math-90",
+      "fold": 5,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 404,
+      "exam_denominator": 2819,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Math-91",
+      "fold": 6,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 847,
+      "exam_denominator": 2785,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Math-92",
+      "fold": 7,
+      "first_rank": 2.0,
+      "mean_rank": 3.6666666666666665,
+      "ranked_candidate_count": 282,
+      "exam_denominator": 2343,
+      "positive_count": 3,
+      "positive_ranks": [
+        2.0,
+        4.0,
+        5.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.5333333333333333
+    },
+    {
+      "bug_key": "Math-93",
+      "fold": 8,
+      "first_rank": 1.0,
+      "mean_rank": 2.0,
+      "ranked_candidate_count": 1113,
+      "exam_denominator": 2339,
+      "positive_count": 3,
+      "positive_ranks": [
+        1.0,
+        2.0,
+        3.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Math-94",
+      "fold": 9,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 1168,
+      "exam_denominator": 2324,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Math-95",
+      "fold": 0,
+      "first_rank": 6.0,
+      "mean_rank": 6.0,
+      "ranked_candidate_count": 247,
+      "exam_denominator": 1944,
+      "positive_count": 1,
+      "positive_ranks": [
+        6.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.16666666666666666,
+      "AP": 0.16666666666666666
+    },
+    {
+      "bug_key": "Math-96",
+      "fold": 1,
+      "first_rank": 2.0,
+      "mean_rank": 2.0,
+      "ranked_candidate_count": 179,
+      "exam_denominator": 1911,
+      "positive_count": 1,
+      "positive_ranks": [
+        2.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.5
+    },
+    {
+      "bug_key": "Math-97",
+      "fold": 2,
+      "first_rank": 2.0,
+      "mean_rank": 2.0,
+      "ranked_candidate_count": 496,
+      "exam_denominator": 1665,
+      "positive_count": 1,
+      "positive_ranks": [
+        2.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.5
+    },
+    {
+      "bug_key": "Math-98",
+      "fold": 3,
+      "first_rank": 1.0,
+      "mean_rank": 1.5,
+      "ranked_candidate_count": 339,
+      "exam_denominator": 1664,
+      "positive_count": 2,
+      "positive_ranks": [
+        1.0,
+        2.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Math-99",
+      "fold": 4,
+      "first_rank": 1.0,
+      "mean_rank": 1.5,
+      "ranked_candidate_count": 369,
+      "exam_denominator": 2526,
+      "positive_count": 2,
+      "positive_ranks": [
+        1.0,
+        2.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Mockito-1",
+      "fold": 0,
+      "first_rank": 10.0,
+      "mean_rank": 10.0,
+      "ranked_candidate_count": 1157,
+      "exam_denominator": 1343,
+      "positive_count": 1,
+      "positive_ranks": [
+        10.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.1,
+      "AP": 0.1
+    },
+    {
+      "bug_key": "Mockito-10",
+      "fold": 9,
+      "first_rank": 1.0,
+      "mean_rank": 6.5,
+      "ranked_candidate_count": 1315,
+      "exam_denominator": 1340,
+      "positive_count": 4,
+      "positive_ranks": [
+        1.0,
+        6.0,
+        8.0,
+        11.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.5179924242424242
+    },
+    {
+      "bug_key": "Mockito-11",
+      "fold": 0,
+      "first_rank": 1.0,
+      "mean_rank": 409.0,
+      "ranked_candidate_count": 1094,
+      "exam_denominator": 1328,
+      "positive_count": 2,
+      "positive_ranks": [
+        1.0,
+        817.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.5012239902080783
+    },
+    {
+      "bug_key": "Mockito-12",
+      "fold": 1,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 584,
+      "exam_denominator": 921,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Mockito-13",
+      "fold": 2,
+      "first_rank": 9.0,
+      "mean_rank": 9.0,
+      "ranked_candidate_count": 845,
+      "exam_denominator": 920,
+      "positive_count": 1,
+      "positive_ranks": [
+        9.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.1111111111111111,
+      "AP": 0.1111111111111111
+    },
+    {
+      "bug_key": "Mockito-14",
+      "fold": 3,
+      "first_rank": 5.0,
+      "mean_rank": 75.0,
+      "ranked_candidate_count": 702,
+      "exam_denominator": 904,
+      "positive_count": 2,
+      "positive_ranks": [
+        5.0,
+        145.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": true,
+      "RR": 0.2,
+      "AP": 0.10689655172413794
+    },
+    {
+      "bug_key": "Mockito-15",
+      "fold": 4,
+      "first_rank": 10.0,
+      "mean_rank": 10.0,
+      "ranked_candidate_count": 714,
+      "exam_denominator": 941,
+      "positive_count": 1,
+      "positive_ranks": [
+        10.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.1,
+      "AP": 0.1
+    },
+    {
+      "bug_key": "Mockito-16",
+      "fold": 5,
+      "first_rank": 38.0,
+      "mean_rank": 192.5,
+      "ranked_candidate_count": 786,
+      "exam_denominator": 838,
+      "positive_count": 4,
+      "positive_ranks": [
+        38.0,
+        64.0,
+        75.0,
+        593.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.02631578947368421,
+      "AP": 0.026077788009230496
+    },
+    {
+      "bug_key": "Mockito-17",
+      "fold": 6,
+      "first_rank": 11.0,
+      "mean_rank": 102.66666666666667,
+      "ranked_candidate_count": 704,
+      "exam_denominator": 837,
+      "positive_count": 3,
+      "positive_ranks": [
+        11.0,
+        15.0,
+        282.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.09090909090909091,
+      "AP": 0.07829357403825489
+    },
+    {
+      "bug_key": "Mockito-18",
+      "fold": 7,
+      "first_rank": 7.0,
+      "mean_rank": 7.0,
+      "ranked_candidate_count": 1059,
+      "exam_denominator": 1343,
+      "positive_count": 1,
+      "positive_ranks": [
+        7.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.14285714285714285,
+      "AP": 0.14285714285714285
+    },
+    {
+      "bug_key": "Mockito-19",
+      "fold": 8,
+      "first_rank": 3.0,
+      "mean_rank": 5.75,
+      "ranked_candidate_count": 1284,
+      "exam_denominator": 1343,
+      "positive_count": 4,
+      "positive_ranks": [
+        3.0,
+        4.0,
+        7.0,
+        9.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.3333333333333333,
+      "AP": 0.42658730158730157
+    },
+    {
+      "bug_key": "Mockito-2",
+      "fold": 1,
+      "first_rank": 18.0,
+      "mean_rank": 18.0,
+      "ranked_candidate_count": 795,
+      "exam_denominator": 1385,
+      "positive_count": 1,
+      "positive_ranks": [
+        18.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.05555555555555555,
+      "AP": 0.05555555555555555
+    },
+    {
+      "bug_key": "Mockito-20",
+      "fold": 9,
+      "first_rank": 54.0,
+      "mean_rank": 54.0,
+      "ranked_candidate_count": 1421,
+      "exam_denominator": 1448,
+      "positive_count": 1,
+      "positive_ranks": [
+        54.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.018518518518518517,
+      "AP": 0.018518518518518517
+    },
+    {
+      "bug_key": "Mockito-21",
+      "fold": 0,
+      "first_rank": 1.0,
+      "mean_rank": 127.66666666666667,
+      "ranked_candidate_count": 1125,
+      "exam_denominator": 1360,
+      "positive_count": 3,
+      "positive_ranks": [
+        1.0,
+        4.0,
+        378.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.5026455026455027
+    },
+    {
+      "bug_key": "Mockito-22",
+      "fold": 1,
+      "first_rank": 2.0,
+      "mean_rank": 2.0,
+      "ranked_candidate_count": 781,
+      "exam_denominator": 1327,
+      "positive_count": 1,
+      "positive_ranks": [
+        2.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.5
+    },
+    {
+      "bug_key": "Mockito-23",
+      "fold": 2,
+      "first_rank": 1.0,
+      "mean_rank": 10.8,
+      "ranked_candidate_count": 1216,
+      "exam_denominator": 1309,
+      "positive_count": 5,
+      "positive_ranks": [
+        1.0,
+        2.0,
+        4.0,
+        20.0,
+        27.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.6270370370370371
+    },
+    {
+      "bug_key": "Mockito-24",
+      "fold": 3,
+      "first_rank": 7.0,
+      "mean_rank": 7.0,
+      "ranked_candidate_count": 1071,
+      "exam_denominator": 1309,
+      "positive_count": 1,
+      "positive_ranks": [
+        7.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.14285714285714285,
+      "AP": 0.14285714285714285
+    },
+    {
+      "bug_key": "Mockito-25",
+      "fold": 4,
+      "first_rank": 2.0,
+      "mean_rank": 5.0,
+      "ranked_candidate_count": 972,
+      "exam_denominator": 1276,
+      "positive_count": 3,
+      "positive_ranks": [
+        2.0,
+        6.0,
+        7.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.42063492063492064
+    },
+    {
+      "bug_key": "Mockito-27",
+      "fold": 6,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 914,
+      "exam_denominator": 1053,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Mockito-28",
+      "fold": 7,
+      "first_rank": 9.0,
+      "mean_rank": 9.0,
+      "ranked_candidate_count": 765,
+      "exam_denominator": 945,
+      "positive_count": 1,
+      "positive_ranks": [
+        9.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.1111111111111111,
+      "AP": 0.1111111111111111
+    },
+    {
+      "bug_key": "Mockito-29",
+      "fold": 8,
+      "first_rank": 8.0,
+      "mean_rank": 8.0,
+      "ranked_candidate_count": 901,
+      "exam_denominator": 941,
+      "positive_count": 1,
+      "positive_ranks": [
+        8.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.125,
+      "AP": 0.125
+    },
+    {
+      "bug_key": "Mockito-3",
+      "fold": 2,
+      "first_rank": 1.0,
+      "mean_rank": 255.5,
+      "ranked_candidate_count": 1266,
+      "exam_denominator": 1341,
+      "positive_count": 2,
+      "positive_ranks": [
+        1.0,
+        510.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.5019607843137255
+    },
+    {
+      "bug_key": "Mockito-30",
+      "fold": 9,
+      "first_rank": 4.0,
+      "mean_rank": 12.0,
+      "ranked_candidate_count": 916,
+      "exam_denominator": 942,
+      "positive_count": 2,
+      "positive_ranks": [
+        4.0,
+        20.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": true,
+      "RR": 0.25,
+      "AP": 0.175
+    },
+    {
+      "bug_key": "Mockito-31",
+      "fold": 0,
+      "first_rank": 5.0,
+      "mean_rank": 5.0,
+      "ranked_candidate_count": 767,
+      "exam_denominator": 942,
+      "positive_count": 1,
+      "positive_ranks": [
+        5.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": true,
+      "RR": 0.2,
+      "AP": 0.2
+    },
+    {
+      "bug_key": "Mockito-32",
+      "fold": 1,
+      "first_rank": 24.0,
+      "mean_rank": 24.0,
+      "ranked_candidate_count": 569,
+      "exam_denominator": 922,
+      "positive_count": 1,
+      "positive_ranks": [
+        24.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.041666666666666664,
+      "AP": 0.041666666666666664
+    },
+    {
+      "bug_key": "Mockito-33",
+      "fold": 2,
+      "first_rank": 67.0,
+      "mean_rank": 67.0,
+      "ranked_candidate_count": 848,
+      "exam_denominator": 922,
+      "positive_count": 1,
+      "positive_ranks": [
+        67.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.014925373134328358,
+      "AP": 0.014925373134328358
+    },
+    {
+      "bug_key": "Mockito-34",
+      "fold": 3,
+      "first_rank": 4.0,
+      "mean_rank": 4.0,
+      "ranked_candidate_count": 660,
+      "exam_denominator": 838,
+      "positive_count": 1,
+      "positive_ranks": [
+        4.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": true,
+      "RR": 0.25,
+      "AP": 0.25
+    },
+    {
+      "bug_key": "Mockito-35",
+      "fold": 4,
+      "first_rank": 2.0,
+      "mean_rank": 3.3333333333333335,
+      "ranked_candidate_count": 634,
+      "exam_denominator": 814,
+      "positive_count": 3,
+      "positive_ranks": [
+        2.0,
+        3.0,
+        5.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.5888888888888889
+    },
+    {
+      "bug_key": "Mockito-36",
+      "fold": 5,
+      "first_rank": 10.0,
+      "mean_rank": 10.0,
+      "ranked_candidate_count": 753,
+      "exam_denominator": 803,
+      "positive_count": 1,
+      "positive_ranks": [
+        10.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.1,
+      "AP": 0.1
+    },
+    {
+      "bug_key": "Mockito-37",
+      "fold": 6,
+      "first_rank": 3.0,
+      "mean_rank": 104.5,
+      "ranked_candidate_count": 677,
+      "exam_denominator": 802,
+      "positive_count": 2,
+      "positive_ranks": [
+        3.0,
+        206.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.3333333333333333,
+      "AP": 0.1715210355987055
+    },
+    {
+      "bug_key": "Mockito-38",
+      "fold": 7,
+      "first_rank": 7.0,
+      "mean_rank": 7.0,
+      "ranked_candidate_count": 595,
+      "exam_denominator": 739,
+      "positive_count": 1,
+      "positive_ranks": [
+        7.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.14285714285714285,
+      "AP": 0.14285714285714285
+    },
+    {
+      "bug_key": "Mockito-4",
+      "fold": 3,
+      "first_rank": 21.0,
+      "mean_rank": 41.666666666666664,
+      "ranked_candidate_count": 1099,
+      "exam_denominator": 1381,
+      "positive_count": 3,
+      "positive_ranks": [
+        21.0,
+        40.0,
+        64.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.047619047619047616,
+      "AP": 0.048164682539682535
+    },
+    {
+      "bug_key": "Mockito-5",
+      "fold": 4,
+      "first_rank": 404.0,
+      "mean_rank": 404.0,
+      "ranked_candidate_count": 1026,
+      "exam_denominator": 1377,
+      "positive_count": 1,
+      "positive_ranks": [
+        404.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.0024752475247524753,
+      "AP": 0.0024752475247524753
+    },
+    {
+      "bug_key": "Mockito-6",
+      "fold": 5,
+      "first_rank": 5.0,
+      "mean_rank": 272.3,
+      "ranked_candidate_count": 1295,
+      "exam_denominator": 1376,
+      "positive_count": 20,
+      "positive_ranks": [
+        5.0,
+        9.0,
+        11.0,
+        13.0,
+        15.0,
+        16.0,
+        17.0,
+        20.0,
+        28.0,
+        30.0,
+        32.0,
+        37.0,
+        139.0,
+        261.0,
+        545.0,
+        792.0,
+        828.0,
+        844.0,
+        880.0,
+        924.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": true,
+      "RR": 0.2,
+      "AP": 0.20627801997225442
+    },
+    {
+      "bug_key": "Mockito-7",
+      "fold": 6,
+      "first_rank": 22.0,
+      "mean_rank": 22.0,
+      "ranked_candidate_count": 1149,
+      "exam_denominator": 1376,
+      "positive_count": 1,
+      "positive_ranks": [
+        22.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.045454545454545456,
+      "AP": 0.045454545454545456
+    },
+    {
+      "bug_key": "Mockito-8",
+      "fold": 7,
+      "first_rank": 2.0,
+      "mean_rank": 2.0,
+      "ranked_candidate_count": 1034,
+      "exam_denominator": 1376,
+      "positive_count": 1,
+      "positive_ranks": [
+        2.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.5
+    },
+    {
+      "bug_key": "Mockito-9",
+      "fold": 8,
+      "first_rank": 41.0,
+      "mean_rank": 41.0,
+      "ranked_candidate_count": 1295,
+      "exam_denominator": 1361,
+      "positive_count": 1,
+      "positive_ranks": [
+        41.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.024390243902439025,
+      "AP": 0.024390243902439025
+    },
+    {
+      "bug_key": "Time-1",
+      "fold": 8,
+      "first_rank": 1.0,
+      "mean_rank": 2.5,
+      "ranked_candidate_count": 3719,
+      "exam_denominator": 3794,
+      "positive_count": 2,
+      "positive_ranks": [
+        1.0,
+        4.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.75
+    },
+    {
+      "bug_key": "Time-10",
+      "fold": 7,
+      "first_rank": 9.0,
+      "mean_rank": 9.0,
+      "ranked_candidate_count": 2186,
+      "exam_denominator": 3722,
+      "positive_count": 1,
+      "positive_ranks": [
+        9.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.1111111111111111,
+      "AP": 0.1111111111111111
+    },
+    {
+      "bug_key": "Time-12",
+      "fold": 9,
+      "first_rank": 4.0,
+      "mean_rank": 9.5,
+      "ranked_candidate_count": 3494,
+      "exam_denominator": 3716,
+      "positive_count": 4,
+      "positive_ranks": [
+        4.0,
+        6.0,
+        11.0,
+        17.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": true,
+      "RR": 0.25,
+      "AP": 0.2728386809269162
+    },
+    {
+      "bug_key": "Time-13",
+      "fold": 0,
+      "first_rank": 98.0,
+      "mean_rank": 109.0,
+      "ranked_candidate_count": 2653,
+      "exam_denominator": 3716,
+      "positive_count": 2,
+      "positive_ranks": [
+        98.0,
+        120.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.01020408163265306,
+      "AP": 0.013435374149659864
+    },
+    {
+      "bug_key": "Time-14",
+      "fold": 1,
+      "first_rank": 6.0,
+      "mean_rank": 6.0,
+      "ranked_candidate_count": 2100,
+      "exam_denominator": 3710,
+      "positive_count": 1,
+      "positive_ranks": [
+        6.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.16666666666666666,
+      "AP": 0.16666666666666666
+    },
+    {
+      "bug_key": "Time-15",
+      "fold": 2,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 3245,
+      "exam_denominator": 3710,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Time-16",
+      "fold": 3,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 2437,
+      "exam_denominator": 3710,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Time-17",
+      "fold": 4,
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "ranked_candidate_count": 2427,
+      "exam_denominator": 3708,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Time-18",
+      "fold": 5,
+      "first_rank": 552.0,
+      "mean_rank": 552.0,
+      "ranked_candidate_count": 2937,
+      "exam_denominator": 3709,
+      "positive_count": 1,
+      "positive_ranks": [
+        552.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.0018115942028985507,
+      "AP": 0.0018115942028985507
+    },
+    {
+      "bug_key": "Time-19",
+      "fold": 6,
+      "first_rank": 23.0,
+      "mean_rank": 23.0,
+      "ranked_candidate_count": 2351,
+      "exam_denominator": 3707,
+      "positive_count": 1,
+      "positive_ranks": [
+        23.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.043478260869565216,
+      "AP": 0.043478260869565216
+    },
+    {
+      "bug_key": "Time-2",
+      "fold": 9,
+      "first_rank": 1.0,
+      "mean_rank": 12.333333333333334,
+      "ranked_candidate_count": 3575,
+      "exam_denominator": 3794,
+      "positive_count": 3,
+      "positive_ranks": [
+        1.0,
+        5.0,
+        31.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.49892473118279573
+    },
+    {
+      "bug_key": "Time-20",
+      "fold": 7,
+      "first_rank": 85.0,
+      "mean_rank": 85.0,
+      "ranked_candidate_count": 2183,
+      "exam_denominator": 3707,
+      "positive_count": 1,
+      "positive_ranks": [
+        85.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.011764705882352941,
+      "AP": 0.011764705882352941
+    },
+    {
+      "bug_key": "Time-21",
+      "fold": 4,
+      "first_rank": 5.0,
+      "mean_rank": 5.0,
+      "ranked_candidate_count": 2326,
+      "exam_denominator": 3707,
+      "positive_count": 1,
+      "positive_ranks": [
+        5.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": true,
+      "RR": 0.2,
+      "AP": 0.2
+    },
+    {
+      "bug_key": "Time-22",
+      "fold": 8,
+      "first_rank": 336.0,
+      "mean_rank": 336.0,
+      "ranked_candidate_count": 3588,
+      "exam_denominator": 3663,
+      "positive_count": 1,
+      "positive_ranks": [
+        336.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.002976190476190476,
+      "AP": 0.002976190476190476
+    },
+    {
+      "bug_key": "Time-23",
+      "fold": 9,
+      "first_rank": 63.0,
+      "mean_rank": 63.0,
+      "ranked_candidate_count": 3406,
+      "exam_denominator": 3662,
+      "positive_count": 1,
+      "positive_ranks": [
+        63.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.015873015873015872,
+      "AP": 0.015873015873015872
+    },
+    {
+      "bug_key": "Time-24",
+      "fold": 0,
+      "first_rank": 138.0,
+      "mean_rank": 138.0,
+      "ranked_candidate_count": 2864,
+      "exam_denominator": 3659,
+      "positive_count": 1,
+      "positive_ranks": [
+        138.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.007246376811594203,
+      "AP": 0.007246376811594203
+    },
+    {
+      "bug_key": "Time-25",
+      "fold": 1,
+      "first_rank": 6.0,
+      "mean_rank": 6.0,
+      "ranked_candidate_count": 1761,
+      "exam_denominator": 3652,
+      "positive_count": 1,
+      "positive_ranks": [
+        6.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.16666666666666666,
+      "AP": 0.16666666666666666
+    },
+    {
+      "bug_key": "Time-26",
+      "fold": 2,
+      "first_rank": 52.0,
+      "mean_rank": 383.0,
+      "ranked_candidate_count": 3335,
+      "exam_denominator": 3652,
+      "positive_count": 7,
+      "positive_ranks": [
+        52.0,
+        260.0,
+        349.0,
+        359.0,
+        467.0,
+        523.0,
+        671.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.019230769230769232,
+      "AP": 0.011324604421913607
+    },
+    {
+      "bug_key": "Time-27",
+      "fold": 3,
+      "first_rank": 70.0,
+      "mean_rank": 70.0,
+      "ranked_candidate_count": 1852,
+      "exam_denominator": 3623,
+      "positive_count": 1,
+      "positive_ranks": [
+        70.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.014285714285714285,
+      "AP": 0.014285714285714285
+    },
+    {
+      "bug_key": "Time-3",
+      "fold": 0,
+      "first_rank": 10.0,
+      "mean_rank": 773.2,
+      "ranked_candidate_count": 2821,
+      "exam_denominator": 3794,
+      "positive_count": 10,
+      "positive_ranks": [
+        10.0,
+        29.0,
+        33.0,
+        36.0,
+        39.0,
+        41.0,
+        1801.0,
+        1866.0,
+        1904.0,
+        1973.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.1,
+      "AP": 0.06635016003973405
+    },
+    {
+      "bug_key": "Time-4",
+      "fold": 1,
+      "first_rank": 2.0,
+      "mean_rank": 2.0,
+      "ranked_candidate_count": 1879,
+      "exam_denominator": 3794,
+      "positive_count": 1,
+      "positive_ranks": [
+        2.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.5
+    },
+    {
+      "bug_key": "Time-5",
+      "fold": 2,
+      "first_rank": 2.0,
+      "mean_rank": 2.0,
+      "ranked_candidate_count": 3441,
+      "exam_denominator": 3779,
+      "positive_count": 1,
+      "positive_ranks": [
+        2.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.5
+    },
+    {
+      "bug_key": "Time-6",
+      "fold": 3,
+      "first_rank": 4.0,
+      "mean_rank": 260.3333333333333,
+      "ranked_candidate_count": 2191,
+      "exam_denominator": 3775,
+      "positive_count": 3,
+      "positive_ranks": [
+        4.0,
+        34.0,
+        743.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": true,
+      "RR": 0.25,
+      "AP": 0.10428707149077666
+    },
+    {
+      "bug_key": "Time-7",
+      "fold": 4,
+      "first_rank": 31.0,
+      "mean_rank": 31.0,
+      "ranked_candidate_count": 2634,
+      "exam_denominator": 3725,
+      "positive_count": 1,
+      "positive_ranks": [
+        31.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.03225806451612903,
+      "AP": 0.03225806451612903
+    },
+    {
+      "bug_key": "Time-8",
+      "fold": 5,
+      "first_rank": 11.0,
+      "mean_rank": 11.0,
+      "ranked_candidate_count": 2660,
+      "exam_denominator": 3722,
+      "positive_count": 1,
+      "positive_ranks": [
+        11.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.09090909090909091,
+      "AP": 0.09090909090909091
+    },
+    {
+      "bug_key": "Time-9",
+      "fold": 6,
+      "first_rank": 26.0,
+      "mean_rank": 177.0,
+      "ranked_candidate_count": 1935,
+      "exam_denominator": 3722,
+      "positive_count": 2,
+      "positive_ranks": [
+        26.0,
+        328.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.038461538461538464,
+      "AP": 0.02227954971857411
+    }
+  ]
+}

@@ -1,0 +1,7110 @@
+{
+  "setting": "AutoFL-7B method budget Top-20",
+  "granularity": "line",
+  "summary": {
+    "bugs": 395,
+    "Top1": 23,
+    "Top3": 40,
+    "Top5": 49,
+    "MRR": 0.08469374228924982,
+    "MAP": 0.05235541130572024
+  },
+  "per_bug": [
+    {
+      "bug_key": "Chart-1",
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "candidate_count": 69352,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Chart-10",
+      "first_rank": 2.0,
+      "mean_rank": 2.0,
+      "candidate_count": 60994,
+      "positive_count": 1,
+      "positive_ranks": [
+        2.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.5
+    },
+    {
+      "bug_key": "Chart-11",
+      "first_rank": 30492.5,
+      "mean_rank": 30492.5,
+      "candidate_count": 60979,
+      "positive_count": 1,
+      "positive_ranks": [
+        30492.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 3.279494957776502e-05,
+      "AP": 3.279494957776502e-05
+    },
+    {
+      "bug_key": "Chart-12",
+      "first_rank": 30493.5,
+      "mean_rank": 30493.5,
+      "candidate_count": 60979,
+      "positive_count": 1,
+      "positive_ranks": [
+        30493.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 3.279387410431731e-05,
+      "AP": 3.279387410431731e-05
+    },
+    {
+      "bug_key": "Chart-13",
+      "first_rank": 30463.0,
+      "mean_rank": 30463.0,
+      "candidate_count": 60916,
+      "positive_count": 1,
+      "positive_ranks": [
+        30463.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 3.2826707809473786e-05,
+      "AP": 3.2826707809473786e-05
+    },
+    {
+      "bug_key": "Chart-14",
+      "first_rank": 30459.5,
+      "mean_rank": 30459.5,
+      "candidate_count": 60903,
+      "positive_count": 8,
+      "positive_ranks": [
+        30459.5,
+        30459.5,
+        30459.5,
+        30459.5,
+        30459.5,
+        30459.5,
+        30459.5,
+        30459.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 3.283047981746253e-05,
+      "AP": 0.0001477371591785814
+    },
+    {
+      "bug_key": "Chart-15",
+      "first_rank": 30368.0,
+      "mean_rank": 30368.0,
+      "candidate_count": 60729,
+      "positive_count": 5,
+      "positive_ranks": [
+        30368.0,
+        30368.0,
+        30368.0,
+        30368.0,
+        30368.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 3.292939936775553e-05,
+      "AP": 9.878819810326658e-05
+    },
+    {
+      "bug_key": "Chart-16",
+      "first_rank": 30367.5,
+      "mean_rank": 30367.5,
+      "candidate_count": 60729,
+      "positive_count": 3,
+      "positive_ranks": [
+        30367.5,
+        30367.5,
+        30367.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 3.292994154935375e-05,
+      "AP": 6.58598830987075e-05
+    },
+    {
+      "bug_key": "Chart-17",
+      "first_rank": 30241.0,
+      "mean_rank": 30241.0,
+      "candidate_count": 60459,
+      "positive_count": 1,
+      "positive_ranks": [
+        30241.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 3.306768956053041e-05,
+      "AP": 3.306768956053041e-05
+    },
+    {
+      "bug_key": "Chart-18",
+      "first_rank": 1.0,
+      "mean_rank": 25911.14285714286,
+      "candidate_count": 60453,
+      "positive_count": 7,
+      "positive_ranks": [
+        1.0,
+        30229.5,
+        30229.5,
+        30229.5,
+        30229.5,
+        30229.5,
+        30229.5
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.14298473818148308
+    },
+    {
+      "bug_key": "Chart-19",
+      "first_rank": 30089.5,
+      "mean_rank": 30089.5,
+      "candidate_count": 60156,
+      "positive_count": 2,
+      "positive_ranks": [
+        30089.5,
+        30089.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 3.323418468236428e-05,
+      "AP": 4.985127702354642e-05
+    },
+    {
+      "bug_key": "Chart-2",
+      "first_rank": 34666.0,
+      "mean_rank": 34666.0,
+      "candidate_count": 69325,
+      "positive_count": 14,
+      "positive_ranks": [
+        34666.0,
+        34666.0,
+        34666.0,
+        34666.0,
+        34666.0,
+        34666.0,
+        34666.0,
+        34666.0,
+        34666.0,
+        34666.0,
+        34666.0,
+        34666.0,
+        34666.0,
+        34666.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 2.8846708590549817e-05,
+      "AP": 0.00021635031442912363
+    },
+    {
+      "bug_key": "Chart-20",
+      "first_rank": 29088.0,
+      "mean_rank": 29088.0,
+      "candidate_count": 58170,
+      "positive_count": 1,
+      "positive_ranks": [
+        29088.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 3.4378437843784377e-05,
+      "AP": 3.4378437843784377e-05
+    },
+    {
+      "bug_key": "Chart-21",
+      "first_rank": 1.0,
+      "mean_rank": 20731.14285714286,
+      "candidate_count": 58040,
+      "positive_count": 7,
+      "positive_ranks": [
+        1.0,
+        2.0,
+        29023.0,
+        29023.0,
+        29023.0,
+        29023.0,
+        29023.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.2858373408282101
+    },
+    {
+      "bug_key": "Chart-22",
+      "first_rank": 8.0,
+      "mean_rank": 24185.5,
+      "candidate_count": 58018,
+      "positive_count": 6,
+      "positive_ranks": [
+        8.0,
+        29021.0,
+        29021.0,
+        29021.0,
+        29021.0,
+        29021.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.125,
+      "AP": 0.02094819268805348
+    },
+    {
+      "bug_key": "Chart-23",
+      "first_rank": 28903.5,
+      "mean_rank": 28903.5,
+      "candidate_count": 57806,
+      "positive_count": 1,
+      "positive_ranks": [
+        28903.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 3.459788606916117e-05,
+      "AP": 3.459788606916117e-05
+    },
+    {
+      "bug_key": "Chart-24",
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "candidate_count": 57737,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Chart-25",
+      "first_rank": 28824.0,
+      "mean_rank": 28824.0,
+      "candidate_count": 57637,
+      "positive_count": 10,
+      "positive_ranks": [
+        28824.0,
+        28824.0,
+        28824.0,
+        28824.0,
+        28824.0,
+        28824.0,
+        28824.0,
+        28824.0,
+        28824.0,
+        28824.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 3.4693311129614214e-05,
+      "AP": 0.00019081321121287815
+    },
+    {
+      "bug_key": "Chart-26",
+      "first_rank": 28357.0,
+      "mean_rank": 28357.0,
+      "candidate_count": 56688,
+      "positive_count": 4,
+      "positive_ranks": [
+        28357.0,
+        28357.0,
+        28357.0,
+        28357.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 3.526466128292838e-05,
+      "AP": 8.816165320732095e-05
+    },
+    {
+      "bug_key": "Chart-3",
+      "first_rank": 34654.0,
+      "mean_rank": 34654.0,
+      "candidate_count": 69303,
+      "positive_count": 2,
+      "positive_ranks": [
+        34654.0,
+        34654.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 2.8856697639522133e-05,
+      "AP": 4.32850464592832e-05
+    },
+    {
+      "bug_key": "Chart-4",
+      "first_rank": 34073.5,
+      "mean_rank": 34073.5,
+      "candidate_count": 68136,
+      "positive_count": 4,
+      "positive_ranks": [
+        34073.5,
+        34073.5,
+        34073.5,
+        34073.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 2.9348320542356964e-05,
+      "AP": 7.337080135589241e-05
+    },
+    {
+      "bug_key": "Chart-5",
+      "first_rank": 2.0,
+      "mean_rank": 21511.0,
+      "candidate_count": 64525,
+      "positive_count": 3,
+      "positive_ranks": [
+        2.0,
+        32265.5,
+        32265.5
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.1667183214269111
+    },
+    {
+      "bug_key": "Chart-6",
+      "first_rank": 30571.5,
+      "mean_rank": 30571.5,
+      "candidate_count": 61123,
+      "positive_count": 1,
+      "positive_ranks": [
+        30571.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 3.271020394812162e-05,
+      "AP": 3.271020394812162e-05
+    },
+    {
+      "bug_key": "Chart-7",
+      "first_rank": 30500.0,
+      "mean_rank": 30500.0,
+      "candidate_count": 60985,
+      "positive_count": 2,
+      "positive_ranks": [
+        30500.0,
+        30500.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 3.278688524590164e-05,
+      "AP": 4.918032786885246e-05
+    },
+    {
+      "bug_key": "Chart-8",
+      "first_rank": 30494.5,
+      "mean_rank": 30494.5,
+      "candidate_count": 60983,
+      "positive_count": 1,
+      "positive_ranks": [
+        30494.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 3.279279870140517e-05,
+      "AP": 3.279279870140517e-05
+    },
+    {
+      "bug_key": "Chart-9",
+      "first_rank": 30494.0,
+      "mean_rank": 30494.0,
+      "candidate_count": 60979,
+      "positive_count": 1,
+      "positive_ranks": [
+        30494.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 3.279333639404473e-05,
+      "AP": 3.279333639404473e-05
+    },
+    {
+      "bug_key": "Closure-1",
+      "first_rank": 34972.0,
+      "mean_rank": 34972.0,
+      "candidate_count": 69939,
+      "positive_count": 2,
+      "positive_ranks": [
+        34972.0,
+        34972.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 2.8594304014640283e-05,
+      "AP": 4.289145602196042e-05
+    },
+    {
+      "bug_key": "Closure-10",
+      "first_rank": 34431.5,
+      "mean_rank": 34431.5,
+      "candidate_count": 68854,
+      "positive_count": 1,
+      "positive_ranks": [
+        34431.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 2.9043172676183146e-05,
+      "AP": 2.9043172676183146e-05
+    },
+    {
+      "bug_key": "Closure-100",
+      "first_rank": 25300.0,
+      "mean_rank": 25300.0,
+      "candidate_count": 50595,
+      "positive_count": 3,
+      "positive_ranks": [
+        25300.0,
+        25300.0,
+        25300.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 3.9525691699604744e-05,
+      "AP": 7.905138339920949e-05
+    },
+    {
+      "bug_key": "Closure-101",
+      "first_rank": 24109.0,
+      "mean_rank": 24109.0,
+      "candidate_count": 48212,
+      "positive_count": 3,
+      "positive_ranks": [
+        24109.0,
+        24109.0,
+        24109.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 4.147828611721764e-05,
+      "AP": 8.295657223443528e-05
+    },
+    {
+      "bug_key": "Closure-102",
+      "first_rank": 23892.0,
+      "mean_rank": 23892.0,
+      "candidate_count": 47778,
+      "positive_count": 3,
+      "positive_ranks": [
+        23892.0,
+        23892.0,
+        23892.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 4.1855014230704836e-05,
+      "AP": 8.371002846140968e-05
+    },
+    {
+      "bug_key": "Closure-103",
+      "first_rank": 23892.5,
+      "mean_rank": 23892.5,
+      "candidate_count": 47765,
+      "positive_count": 4,
+      "positive_ranks": [
+        23892.5,
+        23892.5,
+        23892.5,
+        23892.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 4.185413832792717e-05,
+      "AP": 0.00010463534581981794
+    },
+    {
+      "bug_key": "Closure-104",
+      "first_rank": 2.0,
+      "mean_rank": 2.0,
+      "candidate_count": 47765,
+      "positive_count": 1,
+      "positive_ranks": [
+        2.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.5
+    },
+    {
+      "bug_key": "Closure-105",
+      "first_rank": 1.0,
+      "mean_rank": 18855.8,
+      "candidate_count": 47134,
+      "positive_count": 5,
+      "positive_ranks": [
+        1.0,
+        23569.5,
+        23569.5,
+        23569.5,
+        23569.5
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.2001187975985914
+    },
+    {
+      "bug_key": "Closure-106",
+      "first_rank": 22531.0,
+      "mean_rank": 22531.0,
+      "candidate_count": 45056,
+      "positive_count": 5,
+      "positive_ranks": [
+        22531.0,
+        22531.0,
+        22531.0,
+        22531.0,
+        22531.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 4.438329412809019e-05,
+      "AP": 0.00013314988238427057
+    },
+    {
+      "bug_key": "Closure-107",
+      "first_rank": 40263.5,
+      "mean_rank": 40263.5,
+      "candidate_count": 80523,
+      "positive_count": 2,
+      "positive_ranks": [
+        40263.5,
+        40263.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 2.4836390279036845e-05,
+      "AP": 3.7254585418555266e-05
+    },
+    {
+      "bug_key": "Closure-108",
+      "first_rank": 40263.0,
+      "mean_rank": 40263.0,
+      "candidate_count": 80512,
+      "positive_count": 7,
+      "positive_ranks": [
+        40263.0,
+        40263.0,
+        40263.0,
+        40263.0,
+        40263.0,
+        40263.0,
+        40263.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 2.4836698706007996e-05,
+      "AP": 9.934679482403198e-05
+    },
+    {
+      "bug_key": "Closure-109",
+      "first_rank": 40117.0,
+      "mean_rank": 40117.0,
+      "candidate_count": 80205,
+      "positive_count": 1,
+      "positive_ranks": [
+        40117.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 2.4927088266819554e-05,
+      "AP": 2.4927088266819554e-05
+    },
+    {
+      "bug_key": "Closure-11",
+      "first_rank": 34276.0,
+      "mean_rank": 34276.0,
+      "candidate_count": 68544,
+      "positive_count": 2,
+      "positive_ranks": [
+        34276.0,
+        34276.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 2.9174932897654335e-05,
+      "AP": 4.37623993464815e-05
+    },
+    {
+      "bug_key": "Closure-110",
+      "first_rank": 39769.5,
+      "mean_rank": 39769.5,
+      "candidate_count": 79530,
+      "positive_count": 12,
+      "positive_ranks": [
+        39769.5,
+        39769.5,
+        39769.5,
+        39769.5,
+        39769.5,
+        39769.5,
+        39769.5,
+        39769.5,
+        39769.5,
+        39769.5,
+        39769.5,
+        39769.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 2.5144897471680558e-05,
+      "AP": 0.00016344183356592362
+    },
+    {
+      "bug_key": "Closure-111",
+      "first_rank": 36795.5,
+      "mean_rank": 36795.5,
+      "candidate_count": 73590,
+      "positive_count": 1,
+      "positive_ranks": [
+        36795.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 2.7177236346835892e-05,
+      "AP": 2.7177236346835892e-05
+    },
+    {
+      "bug_key": "Closure-112",
+      "first_rank": 36604.0,
+      "mean_rank": 36604.0,
+      "candidate_count": 73201,
+      "positive_count": 2,
+      "positive_ranks": [
+        36604.0,
+        36604.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 2.731941864277128e-05,
+      "AP": 4.097912796415692e-05
+    },
+    {
+      "bug_key": "Closure-113",
+      "first_rank": 36602.0,
+      "mean_rank": 36602.0,
+      "candidate_count": 73198,
+      "positive_count": 1,
+      "positive_ranks": [
+        36602.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 2.7320911425605157e-05,
+      "AP": 2.7320911425605157e-05
+    },
+    {
+      "bug_key": "Closure-114",
+      "first_rank": 36614.0,
+      "mean_rank": 36614.0,
+      "candidate_count": 73198,
+      "positive_count": 1,
+      "positive_ranks": [
+        36614.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 2.731195717485115e-05,
+      "AP": 2.731195717485115e-05
+    },
+    {
+      "bug_key": "Closure-115",
+      "first_rank": 36600.5,
+      "mean_rank": 36600.5,
+      "candidate_count": 73195,
+      "positive_count": 10,
+      "positive_ranks": [
+        36600.5,
+        36600.5,
+        36600.5,
+        36600.5,
+        36600.5,
+        36600.5,
+        36600.5,
+        36600.5,
+        36600.5,
+        36600.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 2.7322031119793446e-05,
+      "AP": 0.00015027117115886394
+    },
+    {
+      "bug_key": "Closure-116",
+      "first_rank": 1.0,
+      "mean_rank": 27446.875,
+      "candidate_count": 73183,
+      "positive_count": 4,
+      "positive_ranks": [
+        1.0,
+        36595.5,
+        36595.5,
+        36595.5
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.25006148296921754
+    },
+    {
+      "bug_key": "Closure-117",
+      "first_rank": 36559.5,
+      "mean_rank": 36559.5,
+      "candidate_count": 73113,
+      "positive_count": 12,
+      "positive_ranks": [
+        36559.5,
+        36559.5,
+        36559.5,
+        36559.5,
+        36559.5,
+        36559.5,
+        36559.5,
+        36559.5,
+        36559.5,
+        36559.5,
+        36559.5,
+        36559.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 2.735267167220558e-05,
+      "AP": 0.0001777923658693363
+    },
+    {
+      "bug_key": "Closure-118",
+      "first_rank": 36560.5,
+      "mean_rank": 36560.5,
+      "candidate_count": 73115,
+      "positive_count": 2,
+      "positive_ranks": [
+        36560.5,
+        36560.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 2.7351923524021826e-05,
+      "AP": 4.102788528603274e-05
+    },
+    {
+      "bug_key": "Closure-119",
+      "first_rank": 36563.0,
+      "mean_rank": 36563.0,
+      "candidate_count": 73114,
+      "positive_count": 2,
+      "positive_ranks": [
+        36563.0,
+        36563.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 2.7350053332604e-05,
+      "AP": 4.1025079998906e-05
+    },
+    {
+      "bug_key": "Closure-12",
+      "first_rank": 34158.5,
+      "mean_rank": 34158.5,
+      "candidate_count": 68305,
+      "positive_count": 1,
+      "positive_ranks": [
+        34158.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 2.9275290191314023e-05,
+      "AP": 2.9275290191314023e-05
+    },
+    {
+      "bug_key": "Closure-120",
+      "first_rank": 36546.5,
+      "mean_rank": 36546.5,
+      "candidate_count": 73061,
+      "positive_count": 2,
+      "positive_ranks": [
+        36546.5,
+        36546.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 2.7362401324340225e-05,
+      "AP": 4.1043601986510336e-05
+    },
+    {
+      "bug_key": "Closure-121",
+      "first_rank": 36541.0,
+      "mean_rank": 36541.0,
+      "candidate_count": 73071,
+      "positive_count": 2,
+      "positive_ranks": [
+        36541.0,
+        36541.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 2.7366519799677075e-05,
+      "AP": 4.104977969951561e-05
+    },
+    {
+      "bug_key": "Closure-122",
+      "first_rank": 36477.5,
+      "mean_rank": 36477.5,
+      "candidate_count": 72948,
+      "positive_count": 1,
+      "positive_ranks": [
+        36477.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 2.7414159413336988e-05,
+      "AP": 2.7414159413336988e-05
+    },
+    {
+      "bug_key": "Closure-123",
+      "first_rank": 36372.0,
+      "mean_rank": 36372.0,
+      "candidate_count": 72734,
+      "positive_count": 1,
+      "positive_ranks": [
+        36372.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 2.7493676454415485e-05,
+      "AP": 2.7493676454415485e-05
+    },
+    {
+      "bug_key": "Closure-124",
+      "first_rank": 36284.5,
+      "mean_rank": 36284.5,
+      "candidate_count": 72535,
+      "positive_count": 2,
+      "positive_ranks": [
+        36284.5,
+        36284.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 2.7559977400818533e-05,
+      "AP": 4.13399661012278e-05
+    },
+    {
+      "bug_key": "Closure-125",
+      "first_rank": 36002.0,
+      "mean_rank": 36002.0,
+      "candidate_count": 72001,
+      "positive_count": 1,
+      "positive_ranks": [
+        36002.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 2.7776234653630355e-05,
+      "AP": 2.7776234653630355e-05
+    },
+    {
+      "bug_key": "Closure-126",
+      "first_rank": 35325.0,
+      "mean_rank": 35325.0,
+      "candidate_count": 70622,
+      "positive_count": 4,
+      "positive_ranks": [
+        35325.0,
+        35325.0,
+        35325.0,
+        35325.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 2.8308563340410474e-05,
+      "AP": 7.077140835102619e-05
+    },
+    {
+      "bug_key": "Closure-127",
+      "first_rank": 3.0,
+      "mean_rank": 17662.0,
+      "candidate_count": 70615,
+      "positive_count": 2,
+      "positive_ranks": [
+        3.0,
+        35321.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.3333333333333333,
+      "AP": 0.1666949784358691
+    },
+    {
+      "bug_key": "Closure-128",
+      "first_rank": 35215.5,
+      "mean_rank": 35215.5,
+      "candidate_count": 70425,
+      "positive_count": 3,
+      "positive_ranks": [
+        35215.5,
+        35215.5,
+        35215.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 2.8396586730275022e-05,
+      "AP": 5.679317346055004e-05
+    },
+    {
+      "bug_key": "Closure-129",
+      "first_rank": 35218.0,
+      "mean_rank": 35218.0,
+      "candidate_count": 70423,
+      "positive_count": 2,
+      "positive_ranks": [
+        35218.0,
+        35218.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 2.8394570958032826e-05,
+      "AP": 4.2591856437049235e-05
+    },
+    {
+      "bug_key": "Closure-13",
+      "first_rank": 34146.5,
+      "mean_rank": 34146.5,
+      "candidate_count": 68271,
+      "positive_count": 3,
+      "positive_ranks": [
+        34146.5,
+        34146.5,
+        34146.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 2.9285578316957814e-05,
+      "AP": 5.857115663391563e-05
+    },
+    {
+      "bug_key": "Closure-130",
+      "first_rank": 35200.5,
+      "mean_rank": 35200.5,
+      "candidate_count": 70372,
+      "positive_count": 1,
+      "positive_ranks": [
+        35200.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 2.8408687376599765e-05,
+      "AP": 2.8408687376599765e-05
+    },
+    {
+      "bug_key": "Closure-131",
+      "first_rank": 35191.0,
+      "mean_rank": 35191.0,
+      "candidate_count": 70370,
+      "positive_count": 3,
+      "positive_ranks": [
+        35191.0,
+        35191.0,
+        35191.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 2.8416356454775368e-05,
+      "AP": 5.6832712909550736e-05
+    },
+    {
+      "bug_key": "Closure-132",
+      "first_rank": 35167.0,
+      "mean_rank": 35167.0,
+      "candidate_count": 70324,
+      "positive_count": 1,
+      "positive_ranks": [
+        35167.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 2.8435749424176075e-05,
+      "AP": 2.8435749424176075e-05
+    },
+    {
+      "bug_key": "Closure-133",
+      "first_rank": 35153.0,
+      "mean_rank": 35153.0,
+      "candidate_count": 70300,
+      "positive_count": 2,
+      "positive_ranks": [
+        35153.0,
+        35153.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 2.8447074218416637e-05,
+      "AP": 4.267061132762495e-05
+    },
+    {
+      "bug_key": "Closure-14",
+      "first_rank": 34112.0,
+      "mean_rank": 34112.0,
+      "candidate_count": 68218,
+      "positive_count": 1,
+      "positive_ranks": [
+        34112.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 2.9315196998123827e-05,
+      "AP": 2.9315196998123827e-05
+    },
+    {
+      "bug_key": "Closure-15",
+      "first_rank": 34105.0,
+      "mean_rank": 34105.0,
+      "candidate_count": 68207,
+      "positive_count": 2,
+      "positive_ranks": [
+        34105.0,
+        34105.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 2.9321213898255386e-05,
+      "AP": 4.398182084738308e-05
+    },
+    {
+      "bug_key": "Closure-16",
+      "first_rank": 34117.0,
+      "mean_rank": 34117.0,
+      "candidate_count": 68228,
+      "positive_count": 7,
+      "positive_ranks": [
+        34117.0,
+        34117.0,
+        34117.0,
+        34117.0,
+        34117.0,
+        34117.0,
+        34117.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 2.9310900723979247e-05,
+      "AP": 0.00011724360289591699
+    },
+    {
+      "bug_key": "Closure-17",
+      "first_rank": 34117.5,
+      "mean_rank": 34117.5,
+      "candidate_count": 68224,
+      "positive_count": 2,
+      "positive_ranks": [
+        34117.5,
+        34117.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 2.931047116582399e-05,
+      "AP": 4.396570674873598e-05
+    },
+    {
+      "bug_key": "Closure-18",
+      "first_rank": 34115.5,
+      "mean_rank": 34115.5,
+      "candidate_count": 68225,
+      "positive_count": 1,
+      "positive_ranks": [
+        34115.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 2.931218947399276e-05,
+      "AP": 2.931218947399276e-05
+    },
+    {
+      "bug_key": "Closure-19",
+      "first_rank": 34115.0,
+      "mean_rank": 34115.0,
+      "candidate_count": 68224,
+      "positive_count": 2,
+      "positive_ranks": [
+        34115.0,
+        34115.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 2.9312619082515022e-05,
+      "AP": 4.396892862377253e-05
+    },
+    {
+      "bug_key": "Closure-2",
+      "first_rank": 4.0,
+      "mean_rank": 23274.0,
+      "candidate_count": 69810,
+      "positive_count": 3,
+      "positive_ranks": [
+        4.0,
+        34909.0,
+        34909.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": true,
+      "RR": 0.25,
+      "AP": 0.08338107651322009
+    },
+    {
+      "bug_key": "Closure-20",
+      "first_rank": 34089.0,
+      "mean_rank": 34089.0,
+      "candidate_count": 68156,
+      "positive_count": 1,
+      "positive_ranks": [
+        34089.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 2.9334976091994484e-05,
+      "AP": 2.9334976091994484e-05
+    },
+    {
+      "bug_key": "Closure-21",
+      "first_rank": 34089.5,
+      "mean_rank": 34089.5,
+      "candidate_count": 68168,
+      "positive_count": 14,
+      "positive_ranks": [
+        34089.5,
+        34089.5,
+        34089.5,
+        34089.5,
+        34089.5,
+        34089.5,
+        34089.5,
+        34089.5,
+        34089.5,
+        34089.5,
+        34089.5,
+        34089.5,
+        34089.5,
+        34089.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 2.933454582789422e-05,
+      "AP": 0.00022000909370920664
+    },
+    {
+      "bug_key": "Closure-22",
+      "first_rank": 34091.5,
+      "mean_rank": 34091.5,
+      "candidate_count": 68174,
+      "positive_count": 25,
+      "positive_ranks": [
+        34091.5,
+        34091.5,
+        34091.5,
+        34091.5,
+        34091.5,
+        34091.5,
+        34091.5,
+        34091.5,
+        34091.5,
+        34091.5,
+        34091.5,
+        34091.5,
+        34091.5,
+        34091.5,
+        34091.5,
+        34091.5,
+        34091.5,
+        34091.5,
+        34091.5,
+        34091.5,
+        34091.5,
+        34091.5,
+        34091.5,
+        34091.5,
+        34091.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 2.9332824897701774e-05,
+      "AP": 0.0003813267236701231
+    },
+    {
+      "bug_key": "Closure-23",
+      "first_rank": 33951.0,
+      "mean_rank": 33951.0,
+      "candidate_count": 67877,
+      "positive_count": 2,
+      "positive_ranks": [
+        33951.0,
+        33951.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 2.9454213425230478e-05,
+      "AP": 4.418132013784572e-05
+    },
+    {
+      "bug_key": "Closure-24",
+      "first_rank": 33855.5,
+      "mean_rank": 33855.5,
+      "candidate_count": 67701,
+      "positive_count": 6,
+      "positive_ranks": [
+        33855.5,
+        33855.5,
+        33855.5,
+        33855.5,
+        33855.5,
+        33855.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 2.9537298223331513e-05,
+      "AP": 0.00010338054378166029
+    },
+    {
+      "bug_key": "Closure-25",
+      "first_rank": 33839.5,
+      "mean_rank": 33839.5,
+      "candidate_count": 67673,
+      "positive_count": 7,
+      "positive_ranks": [
+        33839.5,
+        33839.5,
+        33839.5,
+        33839.5,
+        33839.5,
+        33839.5,
+        33839.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 2.9551264055319967e-05,
+      "AP": 0.00011820505622127987
+    },
+    {
+      "bug_key": "Closure-26",
+      "first_rank": 33838.5,
+      "mean_rank": 33838.5,
+      "candidate_count": 67669,
+      "positive_count": 6,
+      "positive_ranks": [
+        33838.5,
+        33838.5,
+        33838.5,
+        33838.5,
+        33838.5,
+        33838.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 2.955213735833444e-05,
+      "AP": 0.00010343248075417054
+    },
+    {
+      "bug_key": "Closure-27",
+      "first_rank": 3.0,
+      "mean_rank": 25368.0,
+      "candidate_count": 67615,
+      "positive_count": 4,
+      "positive_ranks": [
+        3.0,
+        33823.0,
+        33823.0,
+        33823.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.3333333333333333,
+      "AP": 0.08339985611368989
+    },
+    {
+      "bug_key": "Closure-28",
+      "first_rank": 33817.5,
+      "mean_rank": 33817.5,
+      "candidate_count": 67611,
+      "positive_count": 1,
+      "positive_ranks": [
+        33817.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 2.957048865232498e-05,
+      "AP": 2.957048865232498e-05
+    },
+    {
+      "bug_key": "Closure-29",
+      "first_rank": 33805.0,
+      "mean_rank": 33805.0,
+      "candidate_count": 67601,
+      "positive_count": 6,
+      "positive_ranks": [
+        33805.0,
+        33805.0,
+        33805.0,
+        33805.0,
+        33805.0,
+        33805.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 2.9581422866439876e-05,
+      "AP": 0.00010353498003253957
+    },
+    {
+      "bug_key": "Closure-3",
+      "first_rank": 34975.5,
+      "mean_rank": 34975.5,
+      "candidate_count": 69946,
+      "positive_count": 4,
+      "positive_ranks": [
+        34975.5,
+        34975.5,
+        34975.5,
+        34975.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 2.8591442581235435e-05,
+      "AP": 7.147860645308859e-05
+    },
+    {
+      "bug_key": "Closure-30",
+      "first_rank": 33479.0,
+      "mean_rank": 33479.0,
+      "candidate_count": 66951,
+      "positive_count": 8,
+      "positive_ranks": [
+        33479.0,
+        33479.0,
+        33479.0,
+        33479.0,
+        33479.0,
+        33479.0,
+        33479.0,
+        33479.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 2.9869470414289555e-05,
+      "AP": 0.000134412616864303
+    },
+    {
+      "bug_key": "Closure-31",
+      "first_rank": 33467.0,
+      "mean_rank": 33467.0,
+      "candidate_count": 66928,
+      "positive_count": 1,
+      "positive_ranks": [
+        33467.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 2.9880180476290076e-05,
+      "AP": 2.9880180476290076e-05
+    },
+    {
+      "bug_key": "Closure-32",
+      "first_rank": 2.0,
+      "mean_rank": 27379.136363636364,
+      "candidate_count": 66918,
+      "positive_count": 11,
+      "positive_ranks": [
+        2.0,
+        6.0,
+        33462.5,
+        33462.5,
+        33462.5,
+        33462.5,
+        33462.5,
+        33462.5,
+        33462.5,
+        33462.5,
+        33462.5
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.07592873071393803
+    },
+    {
+      "bug_key": "Closure-33",
+      "first_rank": 33452.0,
+      "mean_rank": 33452.0,
+      "candidate_count": 66899,
+      "positive_count": 2,
+      "positive_ranks": [
+        33452.0,
+        33452.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 2.989357885926103e-05,
+      "AP": 4.484036828889155e-05
+    },
+    {
+      "bug_key": "Closure-34",
+      "first_rank": 33420.5,
+      "mean_rank": 33420.5,
+      "candidate_count": 66833,
+      "positive_count": 5,
+      "positive_ranks": [
+        33420.5,
+        33420.5,
+        33420.5,
+        33420.5,
+        33420.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 2.992175461169043e-05,
+      "AP": 8.976526383507128e-05
+    },
+    {
+      "bug_key": "Closure-35",
+      "first_rank": 33148.0,
+      "mean_rank": 33148.0,
+      "candidate_count": 66289,
+      "positive_count": 11,
+      "positive_ranks": [
+        33148.0,
+        33148.0,
+        33148.0,
+        33148.0,
+        33148.0,
+        33148.0,
+        33148.0,
+        33148.0,
+        33148.0,
+        33148.0,
+        33148.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 3.0167732593218295e-05,
+      "AP": 0.00018100639555930975
+    },
+    {
+      "bug_key": "Closure-36",
+      "first_rank": 33140.5,
+      "mean_rank": 33140.5,
+      "candidate_count": 66268,
+      "positive_count": 2,
+      "positive_ranks": [
+        33140.5,
+        33140.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 3.01745598286085e-05,
+      "AP": 4.526183974291275e-05
+    },
+    {
+      "bug_key": "Closure-37",
+      "first_rank": 33099.0,
+      "mean_rank": 33099.0,
+      "candidate_count": 66192,
+      "positive_count": 4,
+      "positive_ranks": [
+        33099.0,
+        33099.0,
+        33099.0,
+        33099.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 3.0212393123659326e-05,
+      "AP": 7.553098280914832e-05
+    },
+    {
+      "bug_key": "Closure-38",
+      "first_rank": 33026.5,
+      "mean_rank": 33026.5,
+      "candidate_count": 66047,
+      "positive_count": 1,
+      "positive_ranks": [
+        33026.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 3.027871557688523e-05,
+      "AP": 3.027871557688523e-05
+    },
+    {
+      "bug_key": "Closure-39",
+      "first_rank": 32967.0,
+      "mean_rank": 32967.0,
+      "candidate_count": 65927,
+      "positive_count": 3,
+      "positive_ranks": [
+        32967.0,
+        32967.0,
+        32967.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 3.0333363666697e-05,
+      "AP": 6.0666727333394e-05
+    },
+    {
+      "bug_key": "Closure-4",
+      "first_rank": 34962.0,
+      "mean_rank": 34962.0,
+      "candidate_count": 69918,
+      "positive_count": 2,
+      "positive_ranks": [
+        34962.0,
+        34962.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 2.860248269549797e-05,
+      "AP": 4.2903724043246954e-05
+    },
+    {
+      "bug_key": "Closure-40",
+      "first_rank": 32963.0,
+      "mean_rank": 32963.0,
+      "candidate_count": 65922,
+      "positive_count": 3,
+      "positive_ranks": [
+        32963.0,
+        32963.0,
+        32963.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 3.0337044565118466e-05,
+      "AP": 6.067408913023694e-05
+    },
+    {
+      "bug_key": "Closure-41",
+      "first_rank": 32916.0,
+      "mean_rank": 32916.0,
+      "candidate_count": 65826,
+      "positive_count": 4,
+      "positive_ranks": [
+        32916.0,
+        32916.0,
+        32916.0,
+        32916.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 3.0380362133916635e-05,
+      "AP": 7.59509053347916e-05
+    },
+    {
+      "bug_key": "Closure-42",
+      "first_rank": 32912.5,
+      "mean_rank": 32912.5,
+      "candidate_count": 65815,
+      "positive_count": 2,
+      "positive_ranks": [
+        32912.5,
+        32912.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 3.0383592859855677e-05,
+      "AP": 4.557538928978352e-05
+    },
+    {
+      "bug_key": "Closure-43",
+      "first_rank": 32902.5,
+      "mean_rank": 32902.5,
+      "candidate_count": 65800,
+      "positive_count": 6,
+      "positive_ranks": [
+        32902.5,
+        32902.5,
+        32902.5,
+        32902.5,
+        32902.5,
+        32902.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 3.039282729275891e-05,
+      "AP": 0.00010637489552465617
+    },
+    {
+      "bug_key": "Closure-44",
+      "first_rank": 32479.0,
+      "mean_rank": 32479.0,
+      "candidate_count": 64952,
+      "positive_count": 3,
+      "positive_ranks": [
+        32479.0,
+        32479.0,
+        32479.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 3.078912528095077e-05,
+      "AP": 6.157825056190153e-05
+    },
+    {
+      "bug_key": "Closure-45",
+      "first_rank": 32468.5,
+      "mean_rank": 32468.5,
+      "candidate_count": 64929,
+      "positive_count": 5,
+      "positive_ranks": [
+        32468.5,
+        32468.5,
+        32468.5,
+        32468.5,
+        32468.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 3.079908218735082e-05,
+      "AP": 9.239724656205246e-05
+    },
+    {
+      "bug_key": "Closure-46",
+      "first_rank": 4.0,
+      "mean_rank": 27177.416666666668,
+      "candidate_count": 65214,
+      "positive_count": 12,
+      "positive_ranks": [
+        4.0,
+        5.0,
+        32612.0,
+        32612.0,
+        32612.0,
+        32612.0,
+        32612.0,
+        32612.0,
+        32612.0,
+        32612.0,
+        32612.0,
+        32612.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": true,
+      "RR": 0.25,
+      "AP": 0.05435831391307903
+    },
+    {
+      "bug_key": "Closure-47",
+      "first_rank": 32446.5,
+      "mean_rank": 32446.5,
+      "candidate_count": 64887,
+      "positive_count": 5,
+      "positive_ranks": [
+        32446.5,
+        32446.5,
+        32446.5,
+        32446.5,
+        32446.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 3.081996517343935e-05,
+      "AP": 9.245989552031806e-05
+    },
+    {
+      "bug_key": "Closure-48",
+      "first_rank": 32406.5,
+      "mean_rank": 32406.5,
+      "candidate_count": 64798,
+      "positive_count": 4,
+      "positive_ranks": [
+        32406.5,
+        32406.5,
+        32406.5,
+        32406.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 3.085800688133554e-05,
+      "AP": 7.714501720333885e-05
+    },
+    {
+      "bug_key": "Closure-49",
+      "first_rank": 35467.0,
+      "mean_rank": 35467.0,
+      "candidate_count": 70928,
+      "positive_count": 13,
+      "positive_ranks": [
+        35467.0,
+        35467.0,
+        35467.0,
+        35467.0,
+        35467.0,
+        35467.0,
+        35467.0,
+        35467.0,
+        35467.0,
+        35467.0,
+        35467.0,
+        35467.0,
+        35467.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 2.819522372910029e-05,
+      "AP": 0.000197366566103702
+    },
+    {
+      "bug_key": "Closure-5",
+      "first_rank": 34798.0,
+      "mean_rank": 34798.0,
+      "candidate_count": 69590,
+      "positive_count": 2,
+      "positive_ranks": [
+        34798.0,
+        34798.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 2.8737283751939767e-05,
+      "AP": 4.310592562790965e-05
+    },
+    {
+      "bug_key": "Closure-50",
+      "first_rank": 35364.0,
+      "mean_rank": 35364.0,
+      "candidate_count": 70719,
+      "positive_count": 3,
+      "positive_ranks": [
+        35364.0,
+        35364.0,
+        35364.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 2.8277344191833503e-05,
+      "AP": 5.655468838366701e-05
+    },
+    {
+      "bug_key": "Closure-51",
+      "first_rank": 35325.5,
+      "mean_rank": 35325.5,
+      "candidate_count": 70638,
+      "positive_count": 1,
+      "positive_ranks": [
+        35325.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 2.8308162658702636e-05,
+      "AP": 2.8308162658702636e-05
+    },
+    {
+      "bug_key": "Closure-52",
+      "first_rank": 35223.0,
+      "mean_rank": 35223.0,
+      "candidate_count": 70445,
+      "positive_count": 1,
+      "positive_ranks": [
+        35223.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 2.8390540271981376e-05,
+      "AP": 2.8390540271981376e-05
+    },
+    {
+      "bug_key": "Closure-53",
+      "first_rank": 34968.0,
+      "mean_rank": 34968.0,
+      "candidate_count": 69922,
+      "positive_count": 4,
+      "positive_ranks": [
+        34968.0,
+        34968.0,
+        34968.0,
+        34968.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 2.8597574925646306e-05,
+      "AP": 7.149393731411577e-05
+    },
+    {
+      "bug_key": "Closure-54",
+      "first_rank": 34744.0,
+      "mean_rank": 34744.0,
+      "candidate_count": 69476,
+      "positive_count": 5,
+      "positive_ranks": [
+        34744.0,
+        34744.0,
+        34744.0,
+        34744.0,
+        34744.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 2.8781947962238083e-05,
+      "AP": 8.634584388671425e-05
+    },
+    {
+      "bug_key": "Closure-55",
+      "first_rank": 34633.5,
+      "mean_rank": 34633.5,
+      "candidate_count": 69260,
+      "positive_count": 1,
+      "positive_ranks": [
+        34633.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 2.8873778278256602e-05,
+      "AP": 2.8873778278256602e-05
+    },
+    {
+      "bug_key": "Closure-56",
+      "first_rank": 34580.5,
+      "mean_rank": 34580.5,
+      "candidate_count": 69145,
+      "positive_count": 2,
+      "positive_ranks": [
+        34580.5,
+        34580.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 2.8918031838753056e-05,
+      "AP": 4.3377047758129586e-05
+    },
+    {
+      "bug_key": "Closure-57",
+      "first_rank": 34533.5,
+      "mean_rank": 34533.5,
+      "candidate_count": 69061,
+      "positive_count": 1,
+      "positive_ranks": [
+        34533.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 2.8957389201789565e-05,
+      "AP": 2.8957389201789565e-05
+    },
+    {
+      "bug_key": "Closure-58",
+      "first_rank": 34488.5,
+      "mean_rank": 34488.5,
+      "candidate_count": 68971,
+      "positive_count": 3,
+      "positive_ranks": [
+        34488.5,
+        34488.5,
+        34488.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 2.8995172303811416e-05,
+      "AP": 5.799034460762283e-05
+    },
+    {
+      "bug_key": "Closure-59",
+      "first_rank": 33999.5,
+      "mean_rank": 33999.5,
+      "candidate_count": 67990,
+      "positive_count": 1,
+      "positive_ranks": [
+        33999.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 2.941219723819468e-05,
+      "AP": 2.941219723819468e-05
+    },
+    {
+      "bug_key": "Closure-6",
+      "first_rank": 34790.5,
+      "mean_rank": 34790.5,
+      "candidate_count": 69575,
+      "positive_count": 10,
+      "positive_ranks": [
+        34790.5,
+        34790.5,
+        34790.5,
+        34790.5,
+        34790.5,
+        34790.5,
+        34790.5,
+        34790.5,
+        34790.5,
+        34790.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 2.8743478823241977e-05,
+      "AP": 0.00015808913352783087
+    },
+    {
+      "bug_key": "Closure-60",
+      "first_rank": 33810.5,
+      "mean_rank": 33810.5,
+      "candidate_count": 67590,
+      "positive_count": 5,
+      "positive_ranks": [
+        33810.5,
+        33810.5,
+        33810.5,
+        33810.5,
+        33810.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 2.9576610816166577e-05,
+      "AP": 8.872983244849972e-05
+    },
+    {
+      "bug_key": "Closure-61",
+      "first_rank": 33735.5,
+      "mean_rank": 33735.5,
+      "candidate_count": 67467,
+      "positive_count": 2,
+      "positive_ranks": [
+        33735.5,
+        33735.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 2.964236486786916e-05,
+      "AP": 4.446354730180374e-05
+    },
+    {
+      "bug_key": "Closure-62",
+      "first_rank": 33740.5,
+      "mean_rank": 33740.5,
+      "candidate_count": 67473,
+      "positive_count": 1,
+      "positive_ranks": [
+        33740.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 2.9637972169944133e-05,
+      "AP": 2.9637972169944133e-05
+    },
+    {
+      "bug_key": "Closure-63",
+      "first_rank": 33739.0,
+      "mean_rank": 33739.0,
+      "candidate_count": 67471,
+      "positive_count": 1,
+      "positive_ranks": [
+        33739.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 2.963928984261537e-05,
+      "AP": 2.963928984261537e-05
+    },
+    {
+      "bug_key": "Closure-64",
+      "first_rank": 33527.0,
+      "mean_rank": 33527.0,
+      "candidate_count": 67022,
+      "positive_count": 4,
+      "positive_ranks": [
+        33527.0,
+        33527.0,
+        33527.0,
+        33527.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 2.9826706833298535e-05,
+      "AP": 7.456676708324633e-05
+    },
+    {
+      "bug_key": "Closure-65",
+      "first_rank": 33499.0,
+      "mean_rank": 33499.0,
+      "candidate_count": 66991,
+      "positive_count": 1,
+      "positive_ranks": [
+        33499.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 2.9851637362309322e-05,
+      "AP": 2.9851637362309322e-05
+    },
+    {
+      "bug_key": "Closure-66",
+      "first_rank": 33463.5,
+      "mean_rank": 33463.5,
+      "candidate_count": 66918,
+      "positive_count": 3,
+      "positive_ranks": [
+        33463.5,
+        33463.5,
+        33463.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 2.9883305691275568e-05,
+      "AP": 5.9766611382551136e-05
+    },
+    {
+      "bug_key": "Closure-67",
+      "first_rank": 33457.0,
+      "mean_rank": 33457.0,
+      "candidate_count": 66903,
+      "positive_count": 1,
+      "positive_ranks": [
+        33457.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 2.9889111396718176e-05,
+      "AP": 2.9889111396718176e-05
+    },
+    {
+      "bug_key": "Closure-68",
+      "first_rank": 33450.5,
+      "mean_rank": 33450.5,
+      "candidate_count": 66890,
+      "positive_count": 7,
+      "positive_ranks": [
+        33450.5,
+        33450.5,
+        33450.5,
+        33450.5,
+        33450.5,
+        33450.5,
+        33450.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 2.9894919358455032e-05,
+      "AP": 0.00011957967743382013
+    },
+    {
+      "bug_key": "Closure-69",
+      "first_rank": 33457.0,
+      "mean_rank": 33457.0,
+      "candidate_count": 66909,
+      "positive_count": 2,
+      "positive_ranks": [
+        33457.0,
+        33457.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 2.9889111396718176e-05,
+      "AP": 4.483366709507727e-05
+    },
+    {
+      "bug_key": "Closure-7",
+      "first_rank": 34661.0,
+      "mean_rank": 34661.0,
+      "candidate_count": 69318,
+      "positive_count": 2,
+      "positive_ranks": [
+        34661.0,
+        34661.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 2.885086985372609e-05,
+      "AP": 4.327630478058914e-05
+    },
+    {
+      "bug_key": "Closure-70",
+      "first_rank": 33277.0,
+      "mean_rank": 33277.0,
+      "candidate_count": 66550,
+      "positive_count": 1,
+      "positive_ranks": [
+        33277.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 3.0050785828049403e-05,
+      "AP": 3.0050785828049403e-05
+    },
+    {
+      "bug_key": "Closure-71",
+      "first_rank": 32002.0,
+      "mean_rank": 32002.0,
+      "candidate_count": 63998,
+      "positive_count": 1,
+      "positive_ranks": [
+        32002.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 3.1248046997062684e-05,
+      "AP": 3.1248046997062684e-05
+    },
+    {
+      "bug_key": "Closure-72",
+      "first_rank": 31829.0,
+      "mean_rank": 31829.0,
+      "candidate_count": 63648,
+      "positive_count": 2,
+      "positive_ranks": [
+        31829.0,
+        31829.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 3.141788934619372e-05,
+      "AP": 4.712683401929058e-05
+    },
+    {
+      "bug_key": "Closure-73",
+      "first_rank": 31378.0,
+      "mean_rank": 31378.0,
+      "candidate_count": 62750,
+      "positive_count": 1,
+      "positive_ranks": [
+        31378.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 3.18694626808592e-05,
+      "AP": 3.18694626808592e-05
+    },
+    {
+      "bug_key": "Closure-74",
+      "first_rank": 31144.0,
+      "mean_rank": 31144.0,
+      "candidate_count": 62284,
+      "positive_count": 3,
+      "positive_ranks": [
+        31144.0,
+        31144.0,
+        31144.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 3.210891343436938e-05,
+      "AP": 6.421782686873876e-05
+    },
+    {
+      "bug_key": "Closure-75",
+      "first_rank": 31030.5,
+      "mean_rank": 31030.5,
+      "candidate_count": 62051,
+      "positive_count": 3,
+      "positive_ranks": [
+        31030.5,
+        31030.5,
+        31030.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 3.222635793815762e-05,
+      "AP": 6.445271587631524e-05
+    },
+    {
+      "bug_key": "Closure-76",
+      "first_rank": 30538.5,
+      "mean_rank": 30538.5,
+      "candidate_count": 61076,
+      "positive_count": 15,
+      "positive_ranks": [
+        30538.5,
+        30538.5,
+        30538.5,
+        30538.5,
+        30538.5,
+        30538.5,
+        30538.5,
+        30538.5,
+        30538.5,
+        30538.5,
+        30538.5,
+        30538.5,
+        30538.5,
+        30538.5,
+        30538.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 3.274555069829887e-05,
+      "AP": 0.0002619644055863909
+    },
+    {
+      "bug_key": "Closure-77",
+      "first_rank": 30523.5,
+      "mean_rank": 30523.5,
+      "candidate_count": 61039,
+      "positive_count": 2,
+      "positive_ranks": [
+        30523.5,
+        30523.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 3.2761642668763415e-05,
+      "AP": 4.914246400314512e-05
+    },
+    {
+      "bug_key": "Closure-78",
+      "first_rank": 30527.5,
+      "mean_rank": 30527.5,
+      "candidate_count": 61040,
+      "positive_count": 2,
+      "positive_ranks": [
+        30527.5,
+        30527.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 3.275734993039063e-05,
+      "AP": 4.9136024895585944e-05
+    },
+    {
+      "bug_key": "Closure-79",
+      "first_rank": 30375.0,
+      "mean_rank": 30375.0,
+      "candidate_count": 60739,
+      "positive_count": 3,
+      "positive_ranks": [
+        30375.0,
+        30375.0,
+        30375.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 3.292181069958848e-05,
+      "AP": 6.584362139917696e-05
+    },
+    {
+      "bug_key": "Closure-8",
+      "first_rank": 34421.0,
+      "mean_rank": 34421.0,
+      "candidate_count": 68836,
+      "positive_count": 3,
+      "positive_ranks": [
+        34421.0,
+        34421.0,
+        34421.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 2.9052032189651666e-05,
+      "AP": 5.810406437930333e-05
+    },
+    {
+      "bug_key": "Closure-80",
+      "first_rank": 30361.0,
+      "mean_rank": 30361.0,
+      "candidate_count": 60706,
+      "positive_count": 4,
+      "positive_ranks": [
+        30361.0,
+        30361.0,
+        30361.0,
+        30361.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 3.2936991535193175e-05,
+      "AP": 8.234247883798294e-05
+    },
+    {
+      "bug_key": "Closure-81",
+      "first_rank": 30229.0,
+      "mean_rank": 30229.0,
+      "candidate_count": 60452,
+      "positive_count": 2,
+      "positive_ranks": [
+        30229.0,
+        30229.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 3.308081643454961e-05,
+      "AP": 4.962122465182441e-05
+    },
+    {
+      "bug_key": "Closure-82",
+      "first_rank": 29912.0,
+      "mean_rank": 29912.0,
+      "candidate_count": 59817,
+      "positive_count": 1,
+      "positive_ranks": [
+        29912.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 3.343139876972452e-05,
+      "AP": 3.343139876972452e-05
+    },
+    {
+      "bug_key": "Closure-83",
+      "first_rank": 29710.5,
+      "mean_rank": 29710.5,
+      "candidate_count": 59412,
+      "positive_count": 1,
+      "positive_ranks": [
+        29710.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 3.365813432961411e-05,
+      "AP": 3.365813432961411e-05
+    },
+    {
+      "bug_key": "Closure-84",
+      "first_rank": 29606.0,
+      "mean_rank": 29606.0,
+      "candidate_count": 59206,
+      "positive_count": 6,
+      "positive_ranks": [
+        29606.0,
+        29606.0,
+        29606.0,
+        29606.0,
+        29606.0,
+        29606.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 3.377693710734311e-05,
+      "AP": 0.00011821927987570088
+    },
+    {
+      "bug_key": "Closure-85",
+      "first_rank": 29532.5,
+      "mean_rank": 29532.5,
+      "candidate_count": 59061,
+      "positive_count": 15,
+      "positive_ranks": [
+        29532.5,
+        29532.5,
+        29532.5,
+        29532.5,
+        29532.5,
+        29532.5,
+        29532.5,
+        29532.5,
+        29532.5,
+        29532.5,
+        29532.5,
+        29532.5,
+        29532.5,
+        29532.5,
+        29532.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 3.386100059256751e-05,
+      "AP": 0.0002708880047405401
+    },
+    {
+      "bug_key": "Closure-86",
+      "first_rank": 29336.0,
+      "mean_rank": 29336.0,
+      "candidate_count": 58667,
+      "positive_count": 1,
+      "positive_ranks": [
+        29336.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 3.408781019907281e-05,
+      "AP": 3.408781019907281e-05
+    },
+    {
+      "bug_key": "Closure-87",
+      "first_rank": 29300.0,
+      "mean_rank": 29300.0,
+      "candidate_count": 58589,
+      "positive_count": 3,
+      "positive_ranks": [
+        29300.0,
+        29300.0,
+        29300.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 3.4129692832764505e-05,
+      "AP": 6.825938566552901e-05
+    },
+    {
+      "bug_key": "Closure-88",
+      "first_rank": 29282.0,
+      "mean_rank": 29282.0,
+      "candidate_count": 58560,
+      "positive_count": 3,
+      "positive_ranks": [
+        29282.0,
+        29282.0,
+        29282.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 3.415067276825353e-05,
+      "AP": 6.830134553650706e-05
+    },
+    {
+      "bug_key": "Closure-89",
+      "first_rank": 28971.0,
+      "mean_rank": 28971.0,
+      "candidate_count": 57920,
+      "positive_count": 3,
+      "positive_ranks": [
+        28971.0,
+        28971.0,
+        28971.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 3.451727589658624e-05,
+      "AP": 6.903455179317249e-05
+    },
+    {
+      "bug_key": "Closure-9",
+      "first_rank": 23.0,
+      "mean_rank": 11491.166666666666,
+      "candidate_count": 68821,
+      "positive_count": 3,
+      "positive_ranks": [
+        23.0,
+        25.0,
+        34425.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.043478260869565216,
+      "AP": 0.041188468524448615
+    },
+    {
+      "bug_key": "Closure-90",
+      "first_rank": 28927.5,
+      "mean_rank": 28927.5,
+      "candidate_count": 57849,
+      "positive_count": 3,
+      "positive_ranks": [
+        28927.5,
+        28927.5,
+        28927.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 3.456918157462622e-05,
+      "AP": 6.913836314925244e-05
+    },
+    {
+      "bug_key": "Closure-91",
+      "first_rank": 28889.5,
+      "mean_rank": 28889.5,
+      "candidate_count": 57773,
+      "positive_count": 2,
+      "positive_ranks": [
+        28889.5,
+        28889.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 3.461465238235345e-05,
+      "AP": 5.192197857353018e-05
+    },
+    {
+      "bug_key": "Closure-92",
+      "first_rank": 28858.0,
+      "mean_rank": 28858.0,
+      "candidate_count": 57708,
+      "positive_count": 1,
+      "positive_ranks": [
+        28858.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 3.465243606625546e-05,
+      "AP": 3.465243606625546e-05
+    },
+    {
+      "bug_key": "Closure-93",
+      "first_rank": 28825.5,
+      "mean_rank": 28825.5,
+      "candidate_count": 57650,
+      "positive_count": 1,
+      "positive_ranks": [
+        28825.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 3.469150578480859e-05,
+      "AP": 3.469150578480859e-05
+    },
+    {
+      "bug_key": "Closure-94",
+      "first_rank": 28767.0,
+      "mean_rank": 28767.0,
+      "candidate_count": 57528,
+      "positive_count": 6,
+      "positive_ranks": [
+        28767.0,
+        28767.0,
+        28767.0,
+        28767.0,
+        28767.0,
+        28767.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 3.476205374213509e-05,
+      "AP": 0.0001216671880974728
+    },
+    {
+      "bug_key": "Closure-95",
+      "first_rank": 27139.5,
+      "mean_rank": 27139.5,
+      "candidate_count": 54268,
+      "positive_count": 3,
+      "positive_ranks": [
+        27139.5,
+        27139.5,
+        27139.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 3.684666261353378e-05,
+      "AP": 7.369332522706755e-05
+    },
+    {
+      "bug_key": "Closure-96",
+      "first_rank": 27052.5,
+      "mean_rank": 27052.5,
+      "candidate_count": 54099,
+      "positive_count": 2,
+      "positive_ranks": [
+        27052.5,
+        27052.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 3.696516033638296e-05,
+      "AP": 5.544774050457444e-05
+    },
+    {
+      "bug_key": "Closure-97",
+      "first_rank": 25901.0,
+      "mean_rank": 25901.0,
+      "candidate_count": 51785,
+      "positive_count": 1,
+      "positive_ranks": [
+        25901.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 3.8608547932512256e-05,
+      "AP": 3.8608547932512256e-05
+    },
+    {
+      "bug_key": "Closure-98",
+      "first_rank": 25382.0,
+      "mean_rank": 25382.0,
+      "candidate_count": 50760,
+      "positive_count": 4,
+      "positive_ranks": [
+        25382.0,
+        25382.0,
+        25382.0,
+        25382.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 3.939799858167205e-05,
+      "AP": 9.849499645418012e-05
+    },
+    {
+      "bug_key": "Closure-99",
+      "first_rank": 25387.5,
+      "mean_rank": 25387.5,
+      "candidate_count": 50751,
+      "positive_count": 7,
+      "positive_ranks": [
+        25387.5,
+        25387.5,
+        25387.5,
+        25387.5,
+        25387.5,
+        25387.5,
+        25387.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 3.9389463318562286e-05,
+      "AP": 0.00015755785327424915
+    },
+    {
+      "bug_key": "Lang-1",
+      "first_rank": 7946.5,
+      "mean_rank": 7946.5,
+      "candidate_count": 15888,
+      "positive_count": 4,
+      "positive_ranks": [
+        7946.5,
+        7946.5,
+        7946.5,
+        7946.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.00012584156546907444,
+      "AP": 0.0003146039136726861
+    },
+    {
+      "bug_key": "Lang-10",
+      "first_rank": 7434.5,
+      "mean_rank": 7434.5,
+      "candidate_count": 14863,
+      "positive_count": 7,
+      "positive_ranks": [
+        7434.5,
+        7434.5,
+        7434.5,
+        7434.5,
+        7434.5,
+        7434.5,
+        7434.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.0001345080368552021,
+      "AP": 0.0005380321474208084
+    },
+    {
+      "bug_key": "Lang-11",
+      "first_rank": 7395.0,
+      "mean_rank": 7395.0,
+      "candidate_count": 14784,
+      "positive_count": 2,
+      "positive_ranks": [
+        7395.0,
+        7395.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.0001352265043948614,
+      "AP": 0.00020283975659229209
+    },
+    {
+      "bug_key": "Lang-12",
+      "first_rank": 7392.5,
+      "mean_rank": 7392.5,
+      "candidate_count": 14779,
+      "positive_count": 4,
+      "positive_ranks": [
+        7392.5,
+        7392.5,
+        7392.5,
+        7392.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.00013527223537368956,
+      "AP": 0.0003381805884342239
+    },
+    {
+      "bug_key": "Lang-13",
+      "first_rank": 5.0,
+      "mean_rank": 5867.0,
+      "candidate_count": 14659,
+      "positive_count": 5,
+      "positive_ranks": [
+        5.0,
+        7332.5,
+        7332.5,
+        7332.5,
+        7332.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": true,
+      "RR": 0.2,
+      "AP": 0.040381861575179
+    },
+    {
+      "bug_key": "Lang-14",
+      "first_rank": 1.0,
+      "mean_rank": 3.0,
+      "candidate_count": 14232,
+      "positive_count": 2,
+      "positive_ranks": [
+        1.0,
+        5.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.7
+    },
+    {
+      "bug_key": "Lang-15",
+      "first_rank": 7077.0,
+      "mean_rank": 7077.0,
+      "candidate_count": 14147,
+      "positive_count": 4,
+      "positive_ranks": [
+        7077.0,
+        7077.0,
+        7077.0,
+        7077.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.00014130281192595732,
+      "AP": 0.0003532570298148933
+    },
+    {
+      "bug_key": "Lang-16",
+      "first_rank": 7200.5,
+      "mean_rank": 7200.5,
+      "candidate_count": 14395,
+      "positive_count": 1,
+      "positive_ranks": [
+        7200.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.00013887924449690992,
+      "AP": 0.00013887924449690992
+    },
+    {
+      "bug_key": "Lang-17",
+      "first_rank": 9.0,
+      "mean_rank": 6126.777777777777,
+      "candidate_count": 13773,
+      "positive_count": 9,
+      "positive_ranks": [
+        9.0,
+        6891.5,
+        6891.5,
+        6891.5,
+        6891.5,
+        6891.5,
+        6891.5,
+        6891.5,
+        6891.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.1111111111111111,
+      "AP": 0.013055087542983259
+    },
+    {
+      "bug_key": "Lang-18",
+      "first_rank": 6888.0,
+      "mean_rank": 6888.0,
+      "candidate_count": 13770,
+      "positive_count": 3,
+      "positive_ranks": [
+        6888.0,
+        6888.0,
+        6888.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.00014518002322880372,
+      "AP": 0.00029036004645760743
+    },
+    {
+      "bug_key": "Lang-19",
+      "first_rank": 10.0,
+      "mean_rank": 5742.083333333333,
+      "candidate_count": 13766,
+      "positive_count": 6,
+      "positive_ranks": [
+        10.0,
+        6888.5,
+        6888.5,
+        6888.5,
+        6888.5,
+        6888.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.1,
+      "AP": 0.017150564951247248
+    },
+    {
+      "bug_key": "Lang-2",
+      "first_rank": 7937.0,
+      "mean_rank": 7937.0,
+      "candidate_count": 15868,
+      "positive_count": 2,
+      "positive_ranks": [
+        7937.0,
+        7937.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.00012599218848431397,
+      "AP": 0.00018898828272647094
+    },
+    {
+      "bug_key": "Lang-20",
+      "first_rank": 6885.0,
+      "mean_rank": 6885.0,
+      "candidate_count": 13764,
+      "positive_count": 2,
+      "positive_ranks": [
+        6885.0,
+        6885.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.00014524328249818446,
+      "AP": 0.0002178649237472767
+    },
+    {
+      "bug_key": "Lang-21",
+      "first_rank": 4.0,
+      "mean_rank": 4.0,
+      "candidate_count": 13665,
+      "positive_count": 1,
+      "positive_ranks": [
+        4.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": true,
+      "RR": 0.25,
+      "AP": 0.25
+    },
+    {
+      "bug_key": "Lang-22",
+      "first_rank": 6836.0,
+      "mean_rank": 6836.0,
+      "candidate_count": 13666,
+      "positive_count": 2,
+      "positive_ranks": [
+        6836.0,
+        6836.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.0001462843768285547,
+      "AP": 0.00021942656524283208
+    },
+    {
+      "bug_key": "Lang-23",
+      "first_rank": 6810.5,
+      "mean_rank": 6810.5,
+      "candidate_count": 13615,
+      "positive_count": 3,
+      "positive_ranks": [
+        6810.5,
+        6810.5,
+        6810.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.00014683209749651274,
+      "AP": 0.0002936641949930255
+    },
+    {
+      "bug_key": "Lang-24",
+      "first_rank": 6804.0,
+      "mean_rank": 6804.0,
+      "candidate_count": 13599,
+      "positive_count": 1,
+      "positive_ranks": [
+        6804.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.00014697236919459142,
+      "AP": 0.00014697236919459142
+    },
+    {
+      "bug_key": "Lang-25",
+      "first_rank": 6801.5,
+      "mean_rank": 6801.5,
+      "candidate_count": 13597,
+      "positive_count": 27,
+      "positive_ranks": [
+        6801.5,
+        6801.5,
+        6801.5,
+        6801.5,
+        6801.5,
+        6801.5,
+        6801.5,
+        6801.5,
+        6801.5,
+        6801.5,
+        6801.5,
+        6801.5,
+        6801.5,
+        6801.5,
+        6801.5,
+        6801.5,
+        6801.5,
+        6801.5,
+        6801.5,
+        6801.5,
+        6801.5,
+        6801.5,
+        6801.5,
+        6801.5,
+        6801.5,
+        6801.5,
+        6801.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.00014702639123722708,
+      "AP": 0.002058369477321179
+    },
+    {
+      "bug_key": "Lang-26",
+      "first_rank": 6688.5,
+      "mean_rank": 6688.5,
+      "candidate_count": 13372,
+      "positive_count": 1,
+      "positive_ranks": [
+        6688.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.00014951035359198625,
+      "AP": 0.00014951035359198625
+    },
+    {
+      "bug_key": "Lang-27",
+      "first_rank": 6668.0,
+      "mean_rank": 6668.0,
+      "candidate_count": 13330,
+      "positive_count": 3,
+      "positive_ranks": [
+        6668.0,
+        6668.0,
+        6668.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.00014997000599880023,
+      "AP": 0.00029994001199760045
+    },
+    {
+      "bug_key": "Lang-28",
+      "first_rank": 12.0,
+      "mean_rank": 14.0,
+      "candidate_count": 12951,
+      "positive_count": 2,
+      "positive_ranks": [
+        12.0,
+        16.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.08333333333333333,
+      "AP": 0.10416666666666666
+    },
+    {
+      "bug_key": "Lang-29",
+      "first_rank": 6472.5,
+      "mean_rank": 6472.5,
+      "candidate_count": 12943,
+      "positive_count": 1,
+      "positive_ranks": [
+        6472.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.0001544998068752414,
+      "AP": 0.0001544998068752414
+    },
+    {
+      "bug_key": "Lang-3",
+      "first_rank": 7924.0,
+      "mean_rank": 7924.0,
+      "candidate_count": 15844,
+      "positive_count": 7,
+      "positive_ranks": [
+        7924.0,
+        7924.0,
+        7924.0,
+        7924.0,
+        7924.0,
+        7924.0,
+        7924.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.00012619888944977284,
+      "AP": 0.0005047955577990914
+    },
+    {
+      "bug_key": "Lang-30",
+      "first_rank": 3.0,
+      "mean_rank": 5882.541666666667,
+      "candidate_count": 12829,
+      "positive_count": 24,
+      "positive_ranks": [
+        3.0,
+        4.0,
+        6417.0,
+        6417.0,
+        6417.0,
+        6417.0,
+        6417.0,
+        6417.0,
+        6417.0,
+        6417.0,
+        6417.0,
+        6417.0,
+        6417.0,
+        6417.0,
+        6417.0,
+        6417.0,
+        6417.0,
+        6417.0,
+        6417.0,
+        6417.0,
+        6417.0,
+        6417.0,
+        6417.0,
+        6417.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.3333333333333333,
+      "AP": 0.036650693470469065
+    },
+    {
+      "bug_key": "Lang-31",
+      "first_rank": 1.0,
+      "mean_rank": 3843.0,
+      "candidate_count": 12802,
+      "positive_count": 5,
+      "positive_ranks": [
+        1.0,
+        2.0,
+        6404.0,
+        6404.0,
+        6404.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.40037476577139286
+    },
+    {
+      "bug_key": "Lang-32",
+      "first_rank": 6314.0,
+      "mean_rank": 6314.0,
+      "candidate_count": 12622,
+      "positive_count": 8,
+      "positive_ranks": [
+        6314.0,
+        6314.0,
+        6314.0,
+        6314.0,
+        6314.0,
+        6314.0,
+        6314.0,
+        6314.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.00015837820715869496,
+      "AP": 0.0007127019322141273
+    },
+    {
+      "bug_key": "Lang-33",
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "candidate_count": 12623,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Lang-34",
+      "first_rank": 6.0,
+      "mean_rank": 3162.0,
+      "candidate_count": 12627,
+      "positive_count": 2,
+      "positive_ranks": [
+        6.0,
+        6318.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.16666666666666666,
+      "AP": 0.08349161126938905
+    },
+    {
+      "bug_key": "Lang-35",
+      "first_rank": 6229.5,
+      "mean_rank": 6229.5,
+      "candidate_count": 12453,
+      "positive_count": 2,
+      "positive_ranks": [
+        6229.5,
+        6229.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.00016052652700858816,
+      "AP": 0.00024078979051288225
+    },
+    {
+      "bug_key": "Lang-36",
+      "first_rank": 6228.5,
+      "mean_rank": 6228.5,
+      "candidate_count": 12451,
+      "positive_count": 3,
+      "positive_ranks": [
+        6228.5,
+        6228.5,
+        6228.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.00016055229991169623,
+      "AP": 0.00032110459982339246
+    },
+    {
+      "bug_key": "Lang-37",
+      "first_rank": 1.0,
+      "mean_rank": 3112.0,
+      "candidate_count": 12439,
+      "positive_count": 4,
+      "positive_ranks": [
+        1.0,
+        2.0,
+        6222.5,
+        6222.5
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.5002812374447569
+    },
+    {
+      "bug_key": "Lang-38",
+      "first_rank": 6218.5,
+      "mean_rank": 6218.5,
+      "candidate_count": 12431,
+      "positive_count": 2,
+      "positive_ranks": [
+        6218.5,
+        6218.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.0001608104848436118,
+      "AP": 0.00024121572726541767
+    },
+    {
+      "bug_key": "Lang-39",
+      "first_rank": 6198.5,
+      "mean_rank": 6198.5,
+      "candidate_count": 12386,
+      "positive_count": 2,
+      "positive_ranks": [
+        6198.5,
+        6198.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.00016132935387593774,
+      "AP": 0.0002419940308139066
+    },
+    {
+      "bug_key": "Lang-4",
+      "first_rank": 7913.0,
+      "mean_rank": 7913.0,
+      "candidate_count": 15820,
+      "positive_count": 4,
+      "positive_ranks": [
+        7913.0,
+        7913.0,
+        7913.0,
+        7913.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.00012637432073802604,
+      "AP": 0.0003159358018450651
+    },
+    {
+      "bug_key": "Lang-40",
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "candidate_count": 12722,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Lang-41",
+      "first_rank": 6336.5,
+      "mean_rank": 6336.5,
+      "candidate_count": 12668,
+      "positive_count": 6,
+      "positive_ranks": [
+        6336.5,
+        6336.5,
+        6336.5,
+        6336.5,
+        6336.5,
+        6336.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.00015781582892764143,
+      "AP": 0.0005523554012467451
+    },
+    {
+      "bug_key": "Lang-42",
+      "first_rank": 6840.5,
+      "mean_rank": 6840.5,
+      "candidate_count": 13671,
+      "positive_count": 2,
+      "positive_ranks": [
+        6840.5,
+        6840.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.00014618814414151012,
+      "AP": 0.00021928221621226517
+    },
+    {
+      "bug_key": "Lang-43",
+      "first_rank": 6838.0,
+      "mean_rank": 6838.0,
+      "candidate_count": 13670,
+      "positive_count": 2,
+      "positive_ranks": [
+        6838.0,
+        6838.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.00014624159110851126,
+      "AP": 0.00021936238666276687
+    },
+    {
+      "bug_key": "Lang-44",
+      "first_rank": 6836.0,
+      "mean_rank": 6836.0,
+      "candidate_count": 13668,
+      "positive_count": 2,
+      "positive_ranks": [
+        6836.0,
+        6836.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.0001462843768285547,
+      "AP": 0.00021942656524283208
+    },
+    {
+      "bug_key": "Lang-45",
+      "first_rank": 6825.5,
+      "mean_rank": 6825.5,
+      "candidate_count": 13645,
+      "positive_count": 2,
+      "positive_ranks": [
+        6825.5,
+        6825.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.0001465094132298,
+      "AP": 0.0002197641198447
+    },
+    {
+      "bug_key": "Lang-46",
+      "first_rank": 1.0,
+      "mean_rank": 5896.0,
+      "candidate_count": 13097,
+      "positive_count": 10,
+      "positive_ranks": [
+        1.0,
+        6551.0,
+        6551.0,
+        6551.0,
+        6551.0,
+        6551.0,
+        6551.0,
+        6551.0,
+        6551.0,
+        6551.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.10082430163333841
+    },
+    {
+      "bug_key": "Lang-47",
+      "first_rank": 6713.5,
+      "mean_rank": 6713.5,
+      "candidate_count": 13421,
+      "positive_count": 4,
+      "positive_ranks": [
+        6713.5,
+        6713.5,
+        6713.5,
+        6713.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.00014895360095330305,
+      "AP": 0.0003723840023832576
+    },
+    {
+      "bug_key": "Lang-48",
+      "first_rank": 6613.0,
+      "mean_rank": 6613.0,
+      "candidate_count": 13220,
+      "positive_count": 3,
+      "positive_ranks": [
+        6613.0,
+        6613.0,
+        6613.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.00015121729925903524,
+      "AP": 0.00030243459851807047
+    },
+    {
+      "bug_key": "Lang-49",
+      "first_rank": 6523.0,
+      "mean_rank": 6523.0,
+      "candidate_count": 13040,
+      "positive_count": 1,
+      "positive_ranks": [
+        6523.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.00015330369461904033,
+      "AP": 0.00015330369461904033
+    },
+    {
+      "bug_key": "Lang-5",
+      "first_rank": 7864.0,
+      "mean_rank": 7864.0,
+      "candidate_count": 15722,
+      "positive_count": 4,
+      "positive_ranks": [
+        7864.0,
+        7864.0,
+        7864.0,
+        7864.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.0001271617497456765,
+      "AP": 0.00031790437436419127
+    },
+    {
+      "bug_key": "Lang-50",
+      "first_rank": 6444.5,
+      "mean_rank": 6444.5,
+      "candidate_count": 12886,
+      "positive_count": 12,
+      "positive_ranks": [
+        6444.5,
+        6444.5,
+        6444.5,
+        6444.5,
+        6444.5,
+        6444.5,
+        6444.5,
+        6444.5,
+        6444.5,
+        6444.5,
+        6444.5,
+        6444.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.00015517107611141284,
+      "AP": 0.0010086119947241834
+    },
+    {
+      "bug_key": "Lang-51",
+      "first_rank": 6185.5,
+      "mean_rank": 6185.5,
+      "candidate_count": 12365,
+      "positive_count": 2,
+      "positive_ranks": [
+        6185.5,
+        6185.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.00016166841807452914,
+      "AP": 0.00024250262711179372
+    },
+    {
+      "bug_key": "Lang-52",
+      "first_rank": 6183.5,
+      "mean_rank": 6183.5,
+      "candidate_count": 12361,
+      "positive_count": 2,
+      "positive_ranks": [
+        6183.5,
+        6183.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.00016172070833670252,
+      "AP": 0.00024258106250505377
+    },
+    {
+      "bug_key": "Lang-53",
+      "first_rank": 6167.0,
+      "mean_rank": 6167.0,
+      "candidate_count": 12328,
+      "positive_count": 8,
+      "positive_ranks": [
+        6167.0,
+        6167.0,
+        6167.0,
+        6167.0,
+        6167.0,
+        6167.0,
+        6167.0,
+        6167.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.00016215339711366953,
+      "AP": 0.0007296902870115129
+    },
+    {
+      "bug_key": "Lang-54",
+      "first_rank": 6147.5,
+      "mean_rank": 6147.5,
+      "candidate_count": 12289,
+      "positive_count": 2,
+      "positive_ranks": [
+        6147.5,
+        6147.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.00016266775111834078,
+      "AP": 0.00024400162667751116
+    },
+    {
+      "bug_key": "Lang-55",
+      "first_rank": 5.0,
+      "mean_rank": 3076.0,
+      "candidate_count": 12288,
+      "positive_count": 2,
+      "positive_ranks": [
+        5.0,
+        6147.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": true,
+      "RR": 0.2,
+      "AP": 0.10016268098259314
+    },
+    {
+      "bug_key": "Lang-56",
+      "first_rank": 6161.0,
+      "mean_rank": 6161.0,
+      "candidate_count": 12321,
+      "positive_count": 2,
+      "positive_ranks": [
+        6161.0,
+        6161.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.00016231131309852296,
+      "AP": 0.00024346696964778445
+    },
+    {
+      "bug_key": "Lang-57",
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "candidate_count": 12321,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Lang-58",
+      "first_rank": 4.0,
+      "mean_rank": 3086.5,
+      "candidate_count": 12326,
+      "positive_count": 2,
+      "positive_ranks": [
+        4.0,
+        6169.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": true,
+      "RR": 0.25,
+      "AP": 0.12516210082671422
+    },
+    {
+      "bug_key": "Lang-59",
+      "first_rank": 6161.0,
+      "mean_rank": 6161.0,
+      "candidate_count": 12316,
+      "positive_count": 1,
+      "positive_ranks": [
+        6161.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.00016231131309852296,
+      "AP": 0.00016231131309852296
+    },
+    {
+      "bug_key": "Lang-6",
+      "first_rank": 7840.5,
+      "mean_rank": 7840.5,
+      "candidate_count": 15675,
+      "positive_count": 1,
+      "positive_ranks": [
+        7840.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.00012754288629551687,
+      "AP": 0.00012754288629551687
+    },
+    {
+      "bug_key": "Lang-60",
+      "first_rank": 6152.5,
+      "mean_rank": 6152.5,
+      "candidate_count": 12300,
+      "positive_count": 2,
+      "positive_ranks": [
+        6152.5,
+        6152.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.00016253555465258024,
+      "AP": 0.00024380333197887035
+    },
+    {
+      "bug_key": "Lang-61",
+      "first_rank": 6152.0,
+      "mean_rank": 6152.0,
+      "candidate_count": 12300,
+      "positive_count": 1,
+      "positive_ranks": [
+        6152.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.00016254876462938882,
+      "AP": 0.00016254876462938882
+    },
+    {
+      "bug_key": "Lang-62",
+      "first_rank": 6149.5,
+      "mean_rank": 6149.5,
+      "candidate_count": 12293,
+      "positive_count": 6,
+      "positive_ranks": [
+        6149.5,
+        6149.5,
+        6149.5,
+        6149.5,
+        6149.5,
+        6149.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.00016261484673550696,
+      "AP": 0.0005691519635742744
+    },
+    {
+      "bug_key": "Lang-63",
+      "first_rank": 6109.5,
+      "mean_rank": 6109.5,
+      "candidate_count": 12216,
+      "positive_count": 19,
+      "positive_ranks": [
+        6109.5,
+        6109.5,
+        6109.5,
+        6109.5,
+        6109.5,
+        6109.5,
+        6109.5,
+        6109.5,
+        6109.5,
+        6109.5,
+        6109.5,
+        6109.5,
+        6109.5,
+        6109.5,
+        6109.5,
+        6109.5,
+        6109.5,
+        6109.5,
+        6109.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.0001636795155086341,
+      "AP": 0.001636795155086341
+    },
+    {
+      "bug_key": "Lang-64",
+      "first_rank": 6080.0,
+      "mean_rank": 6080.0,
+      "candidate_count": 12155,
+      "positive_count": 2,
+      "positive_ranks": [
+        6080.0,
+        6080.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.0001644736842105263,
+      "AP": 0.0002467105263157895
+    },
+    {
+      "bug_key": "Lang-65",
+      "first_rank": 6041.5,
+      "mean_rank": 6041.5,
+      "candidate_count": 12077,
+      "positive_count": 4,
+      "positive_ranks": [
+        6041.5,
+        6041.5,
+        6041.5,
+        6041.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.00016552180749813787,
+      "AP": 0.0004138045187453447
+    },
+    {
+      "bug_key": "Lang-7",
+      "first_rank": 7847.0,
+      "mean_rank": 7847.0,
+      "candidate_count": 15684,
+      "positive_count": 5,
+      "positive_ranks": [
+        7847.0,
+        7847.0,
+        7847.0,
+        7847.0,
+        7847.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.00012743723716069835,
+      "AP": 0.00038231171148209506
+    },
+    {
+      "bug_key": "Lang-8",
+      "first_rank": 7405.0,
+      "mean_rank": 7405.0,
+      "candidate_count": 14801,
+      "positive_count": 3,
+      "positive_ranks": [
+        7405.0,
+        7405.0,
+        7405.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.0001350438892640108,
+      "AP": 0.0002700877785280216
+    },
+    {
+      "bug_key": "Lang-9",
+      "first_rank": 7442.5,
+      "mean_rank": 7442.5,
+      "candidate_count": 14856,
+      "positive_count": 2,
+      "positive_ranks": [
+        7442.5,
+        7442.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.0001343634531407457,
+      "AP": 0.00020154517971111857
+    },
+    {
+      "bug_key": "Math-1",
+      "first_rank": 7.0,
+      "mean_rank": 24230.5,
+      "candidate_count": 64602,
+      "positive_count": 4,
+      "positive_ranks": [
+        7.0,
+        32305.0,
+        32305.0,
+        32305.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.14285714285714285,
+      "AP": 0.03578393437548367
+    },
+    {
+      "bug_key": "Math-10",
+      "first_rank": 29996.0,
+      "mean_rank": 29996.0,
+      "candidate_count": 59986,
+      "positive_count": 1,
+      "positive_ranks": [
+        29996.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 3.3337778370449396e-05,
+      "AP": 3.3337778370449396e-05
+    },
+    {
+      "bug_key": "Math-100",
+      "first_rank": 6204.5,
+      "mean_rank": 6204.5,
+      "candidate_count": 12396,
+      "positive_count": 3,
+      "positive_ranks": [
+        6204.5,
+        6204.5,
+        6204.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.0001611733419292449,
+      "AP": 0.0003223466838584898
+    },
+    {
+      "bug_key": "Math-101",
+      "first_rank": 6200.0,
+      "mean_rank": 6200.0,
+      "candidate_count": 12390,
+      "positive_count": 1,
+      "positive_ranks": [
+        6200.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.00016129032258064516,
+      "AP": 0.00016129032258064516
+    },
+    {
+      "bug_key": "Math-102",
+      "first_rank": 5963.0,
+      "mean_rank": 5963.0,
+      "candidate_count": 11900,
+      "positive_count": 6,
+      "positive_ranks": [
+        5963.0,
+        5963.0,
+        5963.0,
+        5963.0,
+        5963.0,
+        5963.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.0001677008217340265,
+      "AP": 0.0005869528760690928
+    },
+    {
+      "bug_key": "Math-103",
+      "first_rank": 5819.0,
+      "mean_rank": 5819.0,
+      "candidate_count": 11633,
+      "positive_count": 3,
+      "positive_ranks": [
+        5819.0,
+        5819.0,
+        5819.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.00017185083347654237,
+      "AP": 0.0003437016669530847
+    },
+    {
+      "bug_key": "Math-104",
+      "first_rank": 5785.5,
+      "mean_rank": 5785.5,
+      "candidate_count": 11566,
+      "positive_count": 1,
+      "positive_ranks": [
+        5785.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.00017284590787313111,
+      "AP": 0.00017284590787313111
+    },
+    {
+      "bug_key": "Math-105",
+      "first_rank": 3663.0,
+      "mean_rank": 3663.0,
+      "candidate_count": 7320,
+      "positive_count": 1,
+      "positive_ranks": [
+        3663.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.000273000273000273,
+      "AP": 0.000273000273000273
+    },
+    {
+      "bug_key": "Math-106",
+      "first_rank": 3483.5,
+      "mean_rank": 3483.5,
+      "candidate_count": 6962,
+      "positive_count": 4,
+      "positive_ranks": [
+        3483.5,
+        3483.5,
+        3483.5,
+        3483.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.00028706760442084113,
+      "AP": 0.0007176690110521028
+    },
+    {
+      "bug_key": "Math-11",
+      "first_rank": 29853.5,
+      "mean_rank": 29853.5,
+      "candidate_count": 59701,
+      "positive_count": 1,
+      "positive_ranks": [
+        29853.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 3.34969099100608e-05,
+      "AP": 3.34969099100608e-05
+    },
+    {
+      "bug_key": "Math-12",
+      "first_rank": 29861.5,
+      "mean_rank": 29861.5,
+      "candidate_count": 59700,
+      "positive_count": 2,
+      "positive_ranks": [
+        29861.5,
+        29861.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 3.3487935971066425e-05,
+      "AP": 5.023190395659964e-05
+    },
+    {
+      "bug_key": "Math-13",
+      "first_rank": 14.0,
+      "mean_rank": 19909.0,
+      "candidate_count": 59693,
+      "positive_count": 3,
+      "positive_ranks": [
+        14.0,
+        29856.5,
+        29856.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.07142857142857142,
+      "AP": 0.023865346383056093
+    },
+    {
+      "bug_key": "Math-14",
+      "first_rank": 29848.5,
+      "mean_rank": 29848.5,
+      "candidate_count": 59691,
+      "positive_count": 6,
+      "positive_ranks": [
+        29848.5,
+        29848.5,
+        29848.5,
+        29848.5,
+        29848.5,
+        29848.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 3.350252106471012e-05,
+      "AP": 0.00011725882372648543
+    },
+    {
+      "bug_key": "Math-15",
+      "first_rank": 27087.0,
+      "mean_rank": 27087.0,
+      "candidate_count": 54170,
+      "positive_count": 3,
+      "positive_ranks": [
+        27087.0,
+        27087.0,
+        27087.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 3.691807878318012e-05,
+      "AP": 7.383615756636024e-05
+    },
+    {
+      "bug_key": "Math-16",
+      "first_rank": 27080.0,
+      "mean_rank": 27080.0,
+      "candidate_count": 54151,
+      "positive_count": 12,
+      "positive_ranks": [
+        27080.0,
+        27080.0,
+        27080.0,
+        27080.0,
+        27080.0,
+        27080.0,
+        27080.0,
+        27080.0,
+        27080.0,
+        27080.0,
+        27080.0,
+        27080.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 3.692762186115214e-05,
+      "AP": 0.00024002954209748894
+    },
+    {
+      "bug_key": "Math-17",
+      "first_rank": 26576.5,
+      "mean_rank": 26576.5,
+      "candidate_count": 53149,
+      "positive_count": 2,
+      "positive_ranks": [
+        26576.5,
+        26576.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 3.7627227061501705e-05,
+      "AP": 5.644084059225256e-05
+    },
+    {
+      "bug_key": "Math-18",
+      "first_rank": 26483.5,
+      "mean_rank": 26483.5,
+      "candidate_count": 52949,
+      "positive_count": 6,
+      "positive_ranks": [
+        26483.5,
+        26483.5,
+        26483.5,
+        26483.5,
+        26483.5,
+        26483.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 3.7759359601261165e-05,
+      "AP": 0.00013215775860441406
+    },
+    {
+      "bug_key": "Math-19",
+      "first_rank": 26413.5,
+      "mean_rank": 26413.5,
+      "candidate_count": 52816,
+      "positive_count": 2,
+      "positive_ranks": [
+        26413.5,
+        26413.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 3.7859427944043765e-05,
+      "AP": 5.678914191606565e-05
+    },
+    {
+      "bug_key": "Math-2",
+      "first_rank": 32126.0,
+      "mean_rank": 32126.0,
+      "candidate_count": 64231,
+      "positive_count": 1,
+      "positive_ranks": [
+        32126.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 3.112743572184524e-05,
+      "AP": 3.112743572184524e-05
+    },
+    {
+      "bug_key": "Math-20",
+      "first_rank": 26409.5,
+      "mean_rank": 26409.5,
+      "candidate_count": 52815,
+      "positive_count": 1,
+      "positive_ranks": [
+        26409.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 3.786516215755694e-05,
+      "AP": 3.786516215755694e-05
+    },
+    {
+      "bug_key": "Math-21",
+      "first_rank": 7.0,
+      "mean_rank": 15271.833333333334,
+      "candidate_count": 52319,
+      "positive_count": 12,
+      "positive_ranks": [
+        7.0,
+        9.0,
+        10.0,
+        12.0,
+        13.0,
+        26173.0,
+        26173.0,
+        26173.0,
+        26173.0,
+        26173.0,
+        26173.0,
+        26173.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.14285714285714285,
+      "AP": 0.1154529286449586
+    },
+    {
+      "bug_key": "Math-22",
+      "first_rank": 22.0,
+      "mean_rank": 13095.5,
+      "candidate_count": 52296,
+      "positive_count": 2,
+      "positive_ranks": [
+        22.0,
+        26169.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.045454545454545456,
+      "AP": 0.02276548588023998
+    },
+    {
+      "bug_key": "Math-23",
+      "first_rank": 26116.0,
+      "mean_rank": 26116.0,
+      "candidate_count": 52224,
+      "positive_count": 8,
+      "positive_ranks": [
+        26116.0,
+        26116.0,
+        26116.0,
+        26116.0,
+        26116.0,
+        26116.0,
+        26116.0,
+        26116.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 3.8290703017307394e-05,
+      "AP": 0.00017230816357788329
+    },
+    {
+      "bug_key": "Math-24",
+      "first_rank": 26051.0,
+      "mean_rank": 26051.0,
+      "candidate_count": 52096,
+      "positive_count": 2,
+      "positive_ranks": [
+        26051.0,
+        26051.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 3.838624237073433e-05,
+      "AP": 5.7579363556101496e-05
+    },
+    {
+      "bug_key": "Math-25",
+      "first_rank": 25626.5,
+      "mean_rank": 25626.5,
+      "candidate_count": 51243,
+      "positive_count": 3,
+      "positive_ranks": [
+        25626.5,
+        25626.5,
+        25626.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 3.902210602306207e-05,
+      "AP": 7.804421204612414e-05
+    },
+    {
+      "bug_key": "Math-26",
+      "first_rank": 25001.0,
+      "mean_rank": 25001.0,
+      "candidate_count": 49977,
+      "positive_count": 2,
+      "positive_ranks": [
+        25001.0,
+        25001.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 3.999840006399744e-05,
+      "AP": 5.999760009599616e-05
+    },
+    {
+      "bug_key": "Math-27",
+      "first_rank": 24991.5,
+      "mean_rank": 24991.5,
+      "candidate_count": 49977,
+      "positive_count": 1,
+      "positive_ranks": [
+        24991.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 4.00136046255727e-05,
+      "AP": 4.00136046255727e-05
+    },
+    {
+      "bug_key": "Math-28",
+      "first_rank": 24992.0,
+      "mean_rank": 24992.0,
+      "candidate_count": 49975,
+      "positive_count": 6,
+      "positive_ranks": [
+        24992.0,
+        24992.0,
+        24992.0,
+        24992.0,
+        24992.0,
+        24992.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 4.001280409731114e-05,
+      "AP": 0.000140044814340589
+    },
+    {
+      "bug_key": "Math-29",
+      "first_rank": 3.0,
+      "mean_rank": 20491.75,
+      "candidate_count": 49173,
+      "positive_count": 6,
+      "positive_ranks": [
+        3.0,
+        24589.5,
+        24589.5,
+        24589.5,
+        24589.5,
+        24589.5
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.3333333333333333,
+      "AP": 0.055691114771209936
+    },
+    {
+      "bug_key": "Math-3",
+      "first_rank": 31729.5,
+      "mean_rank": 31729.5,
+      "candidate_count": 63454,
+      "positive_count": 2,
+      "positive_ranks": [
+        31729.5,
+        31729.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 3.151641217163838e-05,
+      "AP": 4.727461825745757e-05
+    },
+    {
+      "bug_key": "Math-30",
+      "first_rank": 24586.5,
+      "mean_rank": 24586.5,
+      "candidate_count": 49167,
+      "positive_count": 1,
+      "positive_ranks": [
+        24586.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 4.067272690297521e-05,
+      "AP": 4.067272690297521e-05
+    },
+    {
+      "bug_key": "Math-31",
+      "first_rank": 24526.5,
+      "mean_rank": 24526.5,
+      "candidate_count": 49041,
+      "positive_count": 29,
+      "positive_ranks": [
+        24526.5,
+        24526.5,
+        24526.5,
+        24526.5,
+        24526.5,
+        24526.5,
+        24526.5,
+        24526.5,
+        24526.5,
+        24526.5,
+        24526.5,
+        24526.5,
+        24526.5,
+        24526.5,
+        24526.5,
+        24526.5,
+        24526.5,
+        24526.5,
+        24526.5,
+        24526.5,
+        24526.5,
+        24526.5,
+        24526.5,
+        24526.5,
+        24526.5,
+        24526.5,
+        24526.5,
+        24526.5,
+        24526.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 4.077222595967627e-05,
+      "AP": 0.0006115833893951441
+    },
+    {
+      "bug_key": "Math-32",
+      "first_rank": 24512.0,
+      "mean_rank": 24512.0,
+      "candidate_count": 49020,
+      "positive_count": 1,
+      "positive_ranks": [
+        24512.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 4.079634464751958e-05,
+      "AP": 4.079634464751958e-05
+    },
+    {
+      "bug_key": "Math-33",
+      "first_rank": 24271.5,
+      "mean_rank": 24271.5,
+      "candidate_count": 48536,
+      "positive_count": 1,
+      "positive_ranks": [
+        24271.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 4.1200585048307684e-05,
+      "AP": 4.1200585048307684e-05
+    },
+    {
+      "bug_key": "Math-34",
+      "first_rank": 24256.5,
+      "mean_rank": 24256.5,
+      "candidate_count": 48507,
+      "positive_count": 1,
+      "positive_ranks": [
+        24256.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 4.122606311710263e-05,
+      "AP": 4.122606311710263e-05
+    },
+    {
+      "bug_key": "Math-35",
+      "first_rank": 3.0,
+      "mean_rank": 12124.5,
+      "candidate_count": 48486,
+      "positive_count": 2,
+      "positive_ranks": [
+        3.0,
+        24246.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.3333333333333333,
+      "AP": 0.16670791058318898
+    },
+    {
+      "bug_key": "Math-36",
+      "first_rank": 1.0,
+      "mean_rank": 16231.5,
+      "candidate_count": 48687,
+      "positive_count": 6,
+      "positive_ranks": [
+        1.0,
+        2.0,
+        24346.5,
+        24346.5,
+        24346.5,
+        24346.5
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.3334565543301912
+    },
+    {
+      "bug_key": "Math-37",
+      "first_rank": 24436.5,
+      "mean_rank": 24436.5,
+      "candidate_count": 48867,
+      "positive_count": 6,
+      "positive_ranks": [
+        24436.5,
+        24436.5,
+        24436.5,
+        24436.5,
+        24436.5,
+        24436.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 4.092239068606388e-05,
+      "AP": 0.00014322836740122359
+    },
+    {
+      "bug_key": "Math-38",
+      "first_rank": 24301.0,
+      "mean_rank": 24301.0,
+      "candidate_count": 48596,
+      "positive_count": 4,
+      "positive_ranks": [
+        24301.0,
+        24301.0,
+        24301.0,
+        24301.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 4.11505699353936e-05,
+      "AP": 0.00010287642483848401
+    },
+    {
+      "bug_key": "Math-39",
+      "first_rank": 24298.5,
+      "mean_rank": 24298.5,
+      "candidate_count": 48588,
+      "positive_count": 2,
+      "positive_ranks": [
+        24298.5,
+        24298.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 4.115480379447291e-05,
+      "AP": 6.173220569170936e-05
+    },
+    {
+      "bug_key": "Math-4",
+      "first_rank": 31626.0,
+      "mean_rank": 31626.0,
+      "candidate_count": 63251,
+      "positive_count": 4,
+      "positive_ranks": [
+        31626.0,
+        31626.0,
+        31626.0,
+        31626.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 3.161955353190413e-05,
+      "AP": 7.904888382976032e-05
+    },
+    {
+      "bug_key": "Math-40",
+      "first_rank": 24418.5,
+      "mean_rank": 24418.5,
+      "candidate_count": 48833,
+      "positive_count": 2,
+      "positive_ranks": [
+        24418.5,
+        24418.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 4.0952556463337225e-05,
+      "AP": 6.142883469500583e-05
+    },
+    {
+      "bug_key": "Math-41",
+      "first_rank": 24428.0,
+      "mean_rank": 24428.0,
+      "candidate_count": 48846,
+      "positive_count": 1,
+      "positive_ranks": [
+        24428.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 4.093663009661045e-05,
+      "AP": 4.093663009661045e-05
+    },
+    {
+      "bug_key": "Math-42",
+      "first_rank": 24433.0,
+      "mean_rank": 24433.0,
+      "candidate_count": 48844,
+      "positive_count": 3,
+      "positive_ranks": [
+        24433.0,
+        24433.0,
+        24433.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 4.0928252772889126e-05,
+      "AP": 8.185650554577825e-05
+    },
+    {
+      "bug_key": "Math-43",
+      "first_rank": 24310.0,
+      "mean_rank": 24310.0,
+      "candidate_count": 48611,
+      "positive_count": 3,
+      "positive_ranks": [
+        24310.0,
+        24310.0,
+        24310.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 4.113533525298231e-05,
+      "AP": 8.227067050596462e-05
+    },
+    {
+      "bug_key": "Math-44",
+      "first_rank": 24145.0,
+      "mean_rank": 24145.0,
+      "candidate_count": 48284,
+      "positive_count": 5,
+      "positive_ranks": [
+        24145.0,
+        24145.0,
+        24145.0,
+        24145.0,
+        24145.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 4.141644232760406e-05,
+      "AP": 0.0001242493269828122
+    },
+    {
+      "bug_key": "Math-45",
+      "first_rank": 3.0,
+      "mean_rank": 11959.0,
+      "candidate_count": 47824,
+      "positive_count": 2,
+      "positive_ranks": [
+        3.0,
+        23915.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.3333333333333333,
+      "AP": 0.16670848142727715
+    },
+    {
+      "bug_key": "Math-46",
+      "first_rank": 20270.5,
+      "mean_rank": 20270.5,
+      "candidate_count": 40536,
+      "positive_count": 2,
+      "positive_ranks": [
+        20270.5,
+        20270.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 4.933277422855874e-05,
+      "AP": 7.399916134283812e-05
+    },
+    {
+      "bug_key": "Math-47",
+      "first_rank": 20269.0,
+      "mean_rank": 20269.0,
+      "candidate_count": 40534,
+      "positive_count": 7,
+      "positive_ranks": [
+        20269.0,
+        20269.0,
+        20269.0,
+        20269.0,
+        20269.0,
+        20269.0,
+        20269.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 4.933642508263851e-05,
+      "AP": 0.00019734570033055405
+    },
+    {
+      "bug_key": "Math-48",
+      "first_rank": 20291.0,
+      "mean_rank": 20291.0,
+      "candidate_count": 40565,
+      "positive_count": 2,
+      "positive_ranks": [
+        20291.0,
+        20291.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 4.928293332019122e-05,
+      "AP": 7.392439998028683e-05
+    },
+    {
+      "bug_key": "Math-49",
+      "first_rank": 20386.5,
+      "mean_rank": 20386.5,
+      "candidate_count": 40767,
+      "positive_count": 4,
+      "positive_ranks": [
+        20386.5,
+        20386.5,
+        20386.5,
+        20386.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 4.9052068771000414e-05,
+      "AP": 0.00012263017192750103
+    },
+    {
+      "bug_key": "Math-5",
+      "first_rank": 2.0,
+      "mean_rank": 2.0,
+      "candidate_count": 62328,
+      "positive_count": 1,
+      "positive_ranks": [
+        2.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.5
+    },
+    {
+      "bug_key": "Math-50",
+      "first_rank": 20389.0,
+      "mean_rank": 20389.0,
+      "candidate_count": 40772,
+      "positive_count": 4,
+      "positive_ranks": [
+        20389.0,
+        20389.0,
+        20389.0,
+        20389.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 4.9046054244935994e-05,
+      "AP": 0.00012261513561233998
+    },
+    {
+      "bug_key": "Math-51",
+      "first_rank": 2.0,
+      "mean_rank": 15278.75,
+      "candidate_count": 40732,
+      "positive_count": 4,
+      "positive_ranks": [
+        2.0,
+        20371.0,
+        20371.0,
+        20371.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.12511045113151048
+    },
+    {
+      "bug_key": "Math-52",
+      "first_rank": 19484.5,
+      "mean_rank": 19484.5,
+      "candidate_count": 38964,
+      "positive_count": 3,
+      "positive_ranks": [
+        19484.5,
+        19484.5,
+        19484.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 5.1322846365059405e-05,
+      "AP": 0.00010264569273011881
+    },
+    {
+      "bug_key": "Math-53",
+      "first_rank": 18765.5,
+      "mean_rank": 18765.5,
+      "candidate_count": 37525,
+      "positive_count": 2,
+      "positive_ranks": [
+        18765.5,
+        18765.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 5.328928086115478e-05,
+      "AP": 7.993392129173216e-05
+    },
+    {
+      "bug_key": "Math-54",
+      "first_rank": 17034.0,
+      "mean_rank": 17034.0,
+      "candidate_count": 34048,
+      "positive_count": 3,
+      "positive_ranks": [
+        17034.0,
+        17034.0,
+        17034.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 5.870611717740989e-05,
+      "AP": 0.00011741223435481978
+    },
+    {
+      "bug_key": "Math-55",
+      "first_rank": 1.0,
+      "mean_rank": 8446.75,
+      "candidate_count": 33767,
+      "positive_count": 2,
+      "positive_ranks": [
+        1.0,
+        16892.5
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.5000591978688768
+    },
+    {
+      "bug_key": "Math-56",
+      "first_rank": 16891.5,
+      "mean_rank": 16891.5,
+      "candidate_count": 33774,
+      "positive_count": 6,
+      "positive_ranks": [
+        16891.5,
+        16891.5,
+        16891.5,
+        16891.5,
+        16891.5,
+        16891.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 5.920137347186455e-05,
+      "AP": 0.00020720480715152593
+    },
+    {
+      "bug_key": "Math-57",
+      "first_rank": 16903.0,
+      "mean_rank": 16903.0,
+      "candidate_count": 33800,
+      "positive_count": 1,
+      "positive_ranks": [
+        16903.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 5.916109566349169e-05,
+      "AP": 5.916109566349169e-05
+    },
+    {
+      "bug_key": "Math-58",
+      "first_rank": 16824.0,
+      "mean_rank": 16824.0,
+      "candidate_count": 33630,
+      "positive_count": 1,
+      "positive_ranks": [
+        16824.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 5.943889681407513e-05,
+      "AP": 5.943889681407513e-05
+    },
+    {
+      "bug_key": "Math-59",
+      "first_rank": 16475.5,
+      "mean_rank": 16475.5,
+      "candidate_count": 32949,
+      "positive_count": 1,
+      "positive_ranks": [
+        16475.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 6.069618524475737e-05,
+      "AP": 6.069618524475737e-05
+    },
+    {
+      "bug_key": "Math-6",
+      "first_rank": 31077.0,
+      "mean_rank": 31077.0,
+      "candidate_count": 62149,
+      "positive_count": 18,
+      "positive_ranks": [
+        31077.0,
+        31077.0,
+        31077.0,
+        31077.0,
+        31077.0,
+        31077.0,
+        31077.0,
+        31077.0,
+        31077.0,
+        31077.0,
+        31077.0,
+        31077.0,
+        31077.0,
+        31077.0,
+        31077.0,
+        31077.0,
+        31077.0,
+        31077.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 3.2178138172925313e-05,
+      "AP": 0.0003056923126427905
+    },
+    {
+      "bug_key": "Math-60",
+      "first_rank": 16310.0,
+      "mean_rank": 16310.0,
+      "candidate_count": 32615,
+      "positive_count": 8,
+      "positive_ranks": [
+        16310.0,
+        16310.0,
+        16310.0,
+        16310.0,
+        16310.0,
+        16310.0,
+        16310.0,
+        16310.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 6.131207847946045e-05,
+      "AP": 0.000275904353157572
+    },
+    {
+      "bug_key": "Math-61",
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "candidate_count": 35287,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Math-62",
+      "first_rank": 17705.5,
+      "mean_rank": 17705.5,
+      "candidate_count": 35405,
+      "positive_count": 4,
+      "positive_ranks": [
+        17705.5,
+        17705.5,
+        17705.5,
+        17705.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 5.647962497529017e-05,
+      "AP": 0.0001411990624382254
+    },
+    {
+      "bug_key": "Math-63",
+      "first_rank": 5.0,
+      "mean_rank": 5.0,
+      "candidate_count": 32982,
+      "positive_count": 1,
+      "positive_ranks": [
+        5.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": true,
+      "RR": 0.2,
+      "AP": 0.2
+    },
+    {
+      "bug_key": "Math-64",
+      "first_rank": 15815.5,
+      "mean_rank": 15815.5,
+      "candidate_count": 31626,
+      "positive_count": 21,
+      "positive_ranks": [
+        15815.5,
+        15815.5,
+        15815.5,
+        15815.5,
+        15815.5,
+        15815.5,
+        15815.5,
+        15815.5,
+        15815.5,
+        15815.5,
+        15815.5,
+        15815.5,
+        15815.5,
+        15815.5,
+        15815.5,
+        15815.5,
+        15815.5,
+        15815.5,
+        15815.5,
+        15815.5,
+        15815.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 6.322911068255825e-05,
+      "AP": 0.0006955202175081407
+    },
+    {
+      "bug_key": "Math-65",
+      "first_rank": 15792.5,
+      "mean_rank": 15792.5,
+      "candidate_count": 31578,
+      "positive_count": 6,
+      "positive_ranks": [
+        15792.5,
+        15792.5,
+        15792.5,
+        15792.5,
+        15792.5,
+        15792.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 6.332119677061896e-05,
+      "AP": 0.0002216241886971664
+    },
+    {
+      "bug_key": "Math-66",
+      "first_rank": 3.0,
+      "mean_rank": 14110.1,
+      "candidate_count": 31350,
+      "positive_count": 20,
+      "positive_ranks": [
+        3.0,
+        4.0,
+        15677.5,
+        15677.5,
+        15677.5,
+        15677.5,
+        15677.5,
+        15677.5,
+        15677.5,
+        15677.5,
+        15677.5,
+        15677.5,
+        15677.5,
+        15677.5,
+        15677.5,
+        15677.5,
+        15677.5,
+        15677.5,
+        15677.5,
+        15677.5
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.3333333333333333,
+      "AP": 0.04232684845585499
+    },
+    {
+      "bug_key": "Math-67",
+      "first_rank": 18.0,
+      "mean_rank": 7771.5,
+      "candidate_count": 31027,
+      "positive_count": 2,
+      "positive_ranks": [
+        18.0,
+        15525.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.05555555555555555,
+      "AP": 0.02784219001610306
+    },
+    {
+      "bug_key": "Math-68",
+      "first_rank": 15459.0,
+      "mean_rank": 15459.0,
+      "candidate_count": 30912,
+      "positive_count": 13,
+      "positive_ranks": [
+        15459.0,
+        15459.0,
+        15459.0,
+        15459.0,
+        15459.0,
+        15459.0,
+        15459.0,
+        15459.0,
+        15459.0,
+        15459.0,
+        15459.0,
+        15459.0,
+        15459.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 6.468723720809884e-05,
+      "AP": 0.0004528106604566919
+    },
+    {
+      "bug_key": "Math-69",
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "candidate_count": 30912,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Math-7",
+      "first_rank": 30971.5,
+      "mean_rank": 30971.5,
+      "candidate_count": 61932,
+      "positive_count": 9,
+      "positive_ranks": [
+        30971.5,
+        30971.5,
+        30971.5,
+        30971.5,
+        30971.5,
+        30971.5,
+        30971.5,
+        30971.5,
+        30971.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 3.228774841386436e-05,
+      "AP": 0.00016143874206932178
+    },
+    {
+      "bug_key": "Math-70",
+      "first_rank": 2.0,
+      "mean_rank": 2.0,
+      "candidate_count": 30918,
+      "positive_count": 1,
+      "positive_ranks": [
+        2.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.5
+    },
+    {
+      "bug_key": "Math-71",
+      "first_rank": 15181.5,
+      "mean_rank": 15181.5,
+      "candidate_count": 30335,
+      "positive_count": 4,
+      "positive_ranks": [
+        15181.5,
+        15181.5,
+        15181.5,
+        15181.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 6.586964397457431e-05,
+      "AP": 0.00016467410993643578
+    },
+    {
+      "bug_key": "Math-72",
+      "first_rank": 14723.0,
+      "mean_rank": 14723.0,
+      "candidate_count": 29443,
+      "positive_count": 2,
+      "positive_ranks": [
+        14723.0,
+        14723.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 6.792094002580996e-05,
+      "AP": 0.00010188141003871493
+    },
+    {
+      "bug_key": "Math-73",
+      "first_rank": 14722.0,
+      "mean_rank": 14722.0,
+      "candidate_count": 29440,
+      "positive_count": 2,
+      "positive_ranks": [
+        14722.0,
+        14722.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 6.792555359326178e-05,
+      "AP": 0.00010188833038989267
+    },
+    {
+      "bug_key": "Math-74",
+      "first_rank": 15069.5,
+      "mean_rank": 15069.5,
+      "candidate_count": 30133,
+      "positive_count": 4,
+      "positive_ranks": [
+        15069.5,
+        15069.5,
+        15069.5,
+        15069.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 6.635920236238761e-05,
+      "AP": 0.000165898005905969
+    },
+    {
+      "bug_key": "Math-75",
+      "first_rank": 15004.0,
+      "mean_rank": 15004.0,
+      "candidate_count": 30001,
+      "positive_count": 1,
+      "positive_ranks": [
+        15004.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 6.664889362836577e-05,
+      "AP": 6.664889362836577e-05
+    },
+    {
+      "bug_key": "Math-76",
+      "first_rank": 15001.0,
+      "mean_rank": 15001.0,
+      "candidate_count": 29997,
+      "positive_count": 16,
+      "positive_ranks": [
+        15001.0,
+        15001.0,
+        15001.0,
+        15001.0,
+        15001.0,
+        15001.0,
+        15001.0,
+        15001.0,
+        15001.0,
+        15001.0,
+        15001.0,
+        15001.0,
+        15001.0,
+        15001.0,
+        15001.0,
+        15001.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 6.666222251849876e-05,
+      "AP": 0.0005666288914072395
+    },
+    {
+      "bug_key": "Math-77",
+      "first_rank": 15.0,
+      "mean_rank": 7503.5,
+      "candidate_count": 29960,
+      "positive_count": 8,
+      "positive_ranks": [
+        15.0,
+        16.0,
+        17.0,
+        18.0,
+        14990.5,
+        14990.5,
+        14990.5,
+        14990.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.06666666666666667,
+      "AP": 0.07401173861637425
+    },
+    {
+      "bug_key": "Math-78",
+      "first_rank": 14841.0,
+      "mean_rank": 14841.0,
+      "candidate_count": 29662,
+      "positive_count": 2,
+      "positive_ranks": [
+        14841.0,
+        14841.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 6.738090425173506e-05,
+      "AP": 0.0001010713563776026
+    },
+    {
+      "bug_key": "Math-79",
+      "first_rank": 14802.0,
+      "mean_rank": 14802.0,
+      "candidate_count": 29600,
+      "positive_count": 2,
+      "positive_ranks": [
+        14802.0,
+        14802.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 6.755843804891231e-05,
+      "AP": 0.00010133765707336846
+    },
+    {
+      "bug_key": "Math-8",
+      "first_rank": 30707.5,
+      "mean_rank": 30707.5,
+      "candidate_count": 61409,
+      "positive_count": 2,
+      "positive_ranks": [
+        30707.5,
+        30707.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 3.2565334201742246e-05,
+      "AP": 4.884800130261337e-05
+    },
+    {
+      "bug_key": "Math-80",
+      "first_rank": 14785.0,
+      "mean_rank": 14785.0,
+      "candidate_count": 29566,
+      "positive_count": 1,
+      "positive_ranks": [
+        14785.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 6.763611768684478e-05,
+      "AP": 6.763611768684478e-05
+    },
+    {
+      "bug_key": "Math-81",
+      "first_rank": 14785.0,
+      "mean_rank": 14785.0,
+      "candidate_count": 29565,
+      "positive_count": 5,
+      "positive_ranks": [
+        14785.0,
+        14785.0,
+        14785.0,
+        14785.0,
+        14785.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 6.763611768684478e-05,
+      "AP": 0.00020290835306053433
+    },
+    {
+      "bug_key": "Math-82",
+      "first_rank": 14539.5,
+      "mean_rank": 14539.5,
+      "candidate_count": 29070,
+      "positive_count": 1,
+      "positive_ranks": [
+        14539.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 6.877815605763609e-05,
+      "AP": 6.877815605763609e-05
+    },
+    {
+      "bug_key": "Math-83",
+      "first_rank": 14537.5,
+      "mean_rank": 14537.5,
+      "candidate_count": 29069,
+      "positive_count": 3,
+      "positive_ranks": [
+        14537.5,
+        14537.5,
+        14537.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 6.878761822871883e-05,
+      "AP": 0.00013757523645743767
+    },
+    {
+      "bug_key": "Math-84",
+      "first_rank": 14530.5,
+      "mean_rank": 14530.5,
+      "candidate_count": 29056,
+      "positive_count": 4,
+      "positive_ranks": [
+        14530.5,
+        14530.5,
+        14530.5,
+        14530.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 6.882075634011217e-05,
+      "AP": 0.00017205189085028042
+    },
+    {
+      "bug_key": "Math-85",
+      "first_rank": 14402.0,
+      "mean_rank": 14402.0,
+      "candidate_count": 28802,
+      "positive_count": 1,
+      "positive_ranks": [
+        14402.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 6.943480072212192e-05,
+      "AP": 6.943480072212192e-05
+    },
+    {
+      "bug_key": "Math-86",
+      "first_rank": 1.0,
+      "mean_rank": 10987.4,
+      "candidate_count": 27462,
+      "positive_count": 5,
+      "positive_ranks": [
+        1.0,
+        13734.0,
+        13734.0,
+        13734.0,
+        13734.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.20020387359836903
+    },
+    {
+      "bug_key": "Math-87",
+      "first_rank": 13737.0,
+      "mean_rank": 13737.0,
+      "candidate_count": 27463,
+      "positive_count": 5,
+      "positive_ranks": [
+        13737.0,
+        13737.0,
+        13737.0,
+        13737.0,
+        13737.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 7.279609812914028e-05,
+      "AP": 0.00021838829438742082
+    },
+    {
+      "bug_key": "Math-88",
+      "first_rank": 13724.0,
+      "mean_rank": 13724.0,
+      "candidate_count": 27444,
+      "positive_count": 10,
+      "positive_ranks": [
+        13724.0,
+        13724.0,
+        13724.0,
+        13724.0,
+        13724.0,
+        13724.0,
+        13724.0,
+        13724.0,
+        13724.0,
+        13724.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 7.28650539201399e-05,
+      "AP": 0.00040075779656076945
+    },
+    {
+      "bug_key": "Math-89",
+      "first_rank": 1.0,
+      "mean_rank": 1.5,
+      "candidate_count": 23346,
+      "positive_count": 2,
+      "positive_ranks": [
+        1.0,
+        2.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Math-9",
+      "first_rank": 3.0,
+      "mean_rank": 3.0,
+      "candidate_count": 61235,
+      "positive_count": 1,
+      "positive_ranks": [
+        3.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.3333333333333333,
+      "AP": 0.3333333333333333
+    },
+    {
+      "bug_key": "Math-90",
+      "first_rank": 11675.0,
+      "mean_rank": 11675.0,
+      "candidate_count": 23344,
+      "positive_count": 2,
+      "positive_ranks": [
+        11675.0,
+        11675.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 8.565310492505354e-05,
+      "AP": 0.0001284796573875803
+    },
+    {
+      "bug_key": "Math-91",
+      "first_rank": 1.0,
+      "mean_rank": 2.0,
+      "candidate_count": 22529,
+      "positive_count": 2,
+      "positive_ranks": [
+        1.0,
+        3.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.8333333333333333
+    },
+    {
+      "bug_key": "Math-92",
+      "first_rank": 9601.5,
+      "mean_rank": 9601.5,
+      "candidate_count": 19198,
+      "positive_count": 9,
+      "positive_ranks": [
+        9601.5,
+        9601.5,
+        9601.5,
+        9601.5,
+        9601.5,
+        9601.5,
+        9601.5,
+        9601.5,
+        9601.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.0001041503931677342,
+      "AP": 0.000520751965838671
+    },
+    {
+      "bug_key": "Math-93",
+      "first_rank": 1.0,
+      "mean_rank": 4774.75,
+      "candidate_count": 19087,
+      "positive_count": 6,
+      "positive_ranks": [
+        1.0,
+        3.0,
+        5.0,
+        9546.5,
+        9546.5,
+        9546.5
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 0.37803965385801663
+    },
+    {
+      "bug_key": "Math-94",
+      "first_rank": 9463.5,
+      "mean_rank": 9463.5,
+      "candidate_count": 18922,
+      "positive_count": 1,
+      "positive_ranks": [
+        9463.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.00010566914989168912,
+      "AP": 0.00010566914989168912
+    },
+    {
+      "bug_key": "Math-95",
+      "first_rank": 7456.5,
+      "mean_rank": 7456.5,
+      "candidate_count": 14902,
+      "positive_count": 3,
+      "positive_ranks": [
+        7456.5,
+        7456.5,
+        7456.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.0001341111781667002,
+      "AP": 0.0002682223563334004
+    },
+    {
+      "bug_key": "Math-96",
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "candidate_count": 14581,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Math-97",
+      "first_rank": 2.0,
+      "mean_rank": 3779.2,
+      "candidate_count": 12589,
+      "positive_count": 5,
+      "positive_ranks": [
+        2.0,
+        3.0,
+        6297.0,
+        6297.0,
+        6297.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.23371446720660632
+    },
+    {
+      "bug_key": "Math-98",
+      "first_rank": 4.0,
+      "mean_rank": 3147.5,
+      "candidate_count": 12576,
+      "positive_count": 2,
+      "positive_ranks": [
+        4.0,
+        6291.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": true,
+      "RR": 0.25,
+      "AP": 0.1251589572405023
+    },
+    {
+      "bug_key": "Math-99",
+      "first_rank": 10228.5,
+      "mean_rank": 10228.5,
+      "candidate_count": 20451,
+      "positive_count": 4,
+      "positive_ranks": [
+        10228.5,
+        10228.5,
+        10228.5,
+        10228.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 9.776604585227551e-05,
+      "AP": 0.0002444151146306888
+    },
+    {
+      "bug_key": "Mockito-1",
+      "first_rank": 1.0,
+      "mean_rank": 1.0,
+      "candidate_count": 6541,
+      "positive_count": 1,
+      "positive_ranks": [
+        1.0
+      ],
+      "top1": true,
+      "top3": true,
+      "top5": true,
+      "RR": 1.0,
+      "AP": 1.0
+    },
+    {
+      "bug_key": "Mockito-10",
+      "first_rank": 3298.0,
+      "mean_rank": 3298.0,
+      "candidate_count": 6594,
+      "positive_count": 6,
+      "positive_ranks": [
+        3298.0,
+        3298.0,
+        3298.0,
+        3298.0,
+        3298.0,
+        3298.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.00030321406913280777,
+      "AP": 0.001061249241964827
+    },
+    {
+      "bug_key": "Mockito-11",
+      "first_rank": 3271.0,
+      "mean_rank": 3271.0,
+      "candidate_count": 6537,
+      "positive_count": 3,
+      "positive_ranks": [
+        3271.0,
+        3271.0,
+        3271.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.0003057169061449098,
+      "AP": 0.0006114338122898196
+    },
+    {
+      "bug_key": "Mockito-12",
+      "first_rank": 2247.0,
+      "mean_rank": 2247.0,
+      "candidate_count": 4488,
+      "positive_count": 4,
+      "positive_ranks": [
+        2247.0,
+        2247.0,
+        2247.0,
+        2247.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.0004450378282153983,
+      "AP": 0.0011125945705384957
+    },
+    {
+      "bug_key": "Mockito-13",
+      "first_rank": 2251.5,
+      "mean_rank": 2251.5,
+      "candidate_count": 4498,
+      "positive_count": 4,
+      "positive_ranks": [
+        2251.5,
+        2251.5,
+        2251.5,
+        2251.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.00044414834554741284,
+      "AP": 0.0011103708638685321
+    },
+    {
+      "bug_key": "Mockito-14",
+      "first_rank": 2222.0,
+      "mean_rank": 2222.0,
+      "candidate_count": 4425,
+      "positive_count": 6,
+      "positive_ranks": [
+        2222.0,
+        2222.0,
+        2222.0,
+        2222.0,
+        2222.0,
+        2222.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.00045004500450045,
+      "AP": 0.0015751575157515751
+    },
+    {
+      "bug_key": "Mockito-15",
+      "first_rank": 2337.0,
+      "mean_rank": 2337.0,
+      "candidate_count": 4668,
+      "positive_count": 3,
+      "positive_ranks": [
+        2337.0,
+        2337.0,
+        2337.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.0004278990158322636,
+      "AP": 0.0008557980316645271
+    },
+    {
+      "bug_key": "Mockito-16",
+      "first_rank": 1989.0,
+      "mean_rank": 1989.0,
+      "candidate_count": 3972,
+      "positive_count": 6,
+      "positive_ranks": [
+        1989.0,
+        1989.0,
+        1989.0,
+        1989.0,
+        1989.0,
+        1989.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.0005027652086475615,
+      "AP": 0.0017596782302664656
+    },
+    {
+      "bug_key": "Mockito-17",
+      "first_rank": 1986.0,
+      "mean_rank": 1986.0,
+      "candidate_count": 3966,
+      "positive_count": 8,
+      "positive_ranks": [
+        1986.0,
+        1986.0,
+        1986.0,
+        1986.0,
+        1986.0,
+        1986.0,
+        1986.0,
+        1986.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.0005035246727089627,
+      "AP": 0.0022658610271903325
+    },
+    {
+      "bug_key": "Mockito-18",
+      "first_rank": 3273.5,
+      "mean_rank": 3273.5,
+      "candidate_count": 6541,
+      "positive_count": 2,
+      "positive_ranks": [
+        3273.5,
+        3273.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.0003054834275240568,
+      "AP": 0.0004582251412860852
+    },
+    {
+      "bug_key": "Mockito-19",
+      "first_rank": 3274.0,
+      "mean_rank": 3274.0,
+      "candidate_count": 6543,
+      "positive_count": 10,
+      "positive_ranks": [
+        3274.0,
+        3274.0,
+        3274.0,
+        3274.0,
+        3274.0,
+        3274.0,
+        3274.0,
+        3274.0,
+        3274.0,
+        3274.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.00030543677458766036,
+      "AP": 0.001679902260232132
+    },
+    {
+      "bug_key": "Mockito-2",
+      "first_rank": 3432.5,
+      "mean_rank": 3432.5,
+      "candidate_count": 6859,
+      "positive_count": 3,
+      "positive_ranks": [
+        3432.5,
+        3432.5,
+        3432.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.000291332847778587,
+      "AP": 0.000582665695557174
+    },
+    {
+      "bug_key": "Mockito-20",
+      "first_rank": 3652.0,
+      "mean_rank": 3652.0,
+      "candidate_count": 7293,
+      "positive_count": 4,
+      "positive_ranks": [
+        3652.0,
+        3652.0,
+        3652.0,
+        3652.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.0002738225629791895,
+      "AP": 0.0006845564074479737
+    },
+    {
+      "bug_key": "Mockito-21",
+      "first_rank": 3352.5,
+      "mean_rank": 3352.5,
+      "candidate_count": 6698,
+      "positive_count": 6,
+      "positive_ranks": [
+        3352.5,
+        3352.5,
+        3352.5,
+        3352.5,
+        3352.5,
+        3352.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.0002982848620432513,
+      "AP": 0.0010439970171513796
+    },
+    {
+      "bug_key": "Mockito-22",
+      "first_rank": 3284.0,
+      "mean_rank": 3284.0,
+      "candidate_count": 6557,
+      "positive_count": 1,
+      "positive_ranks": [
+        3284.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.0003045066991473812,
+      "AP": 0.0003045066991473812
+    },
+    {
+      "bug_key": "Mockito-23",
+      "first_rank": 3255.5,
+      "mean_rank": 3255.5,
+      "candidate_count": 6505,
+      "positive_count": 9,
+      "positive_ranks": [
+        3255.5,
+        3255.5,
+        3255.5,
+        3255.5,
+        3255.5,
+        3255.5,
+        3255.5,
+        3255.5,
+        3255.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.0003071724773460298,
+      "AP": 0.001535862386730149
+    },
+    {
+      "bug_key": "Mockito-24",
+      "first_rank": 3254.0,
+      "mean_rank": 3254.0,
+      "candidate_count": 6505,
+      "positive_count": 1,
+      "positive_ranks": [
+        3254.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.00030731407498463427,
+      "AP": 0.00030731407498463427
+    },
+    {
+      "bug_key": "Mockito-25",
+      "first_rank": 3133.5,
+      "mean_rank": 3133.5,
+      "candidate_count": 6257,
+      "positive_count": 7,
+      "positive_ranks": [
+        3133.5,
+        3133.5,
+        3133.5,
+        3133.5,
+        3133.5,
+        3133.5,
+        3133.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.00031913196106590075,
+      "AP": 0.001276527844263603
+    },
+    {
+      "bug_key": "Mockito-26",
+      "first_rank": 2951.5,
+      "mean_rank": 2951.5,
+      "candidate_count": 5884,
+      "positive_count": 1,
+      "positive_ranks": [
+        2951.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.000338810774182619,
+      "AP": 0.000338810774182619
+    },
+    {
+      "bug_key": "Mockito-27",
+      "first_rank": 2597.5,
+      "mean_rank": 2597.5,
+      "candidate_count": 5184,
+      "positive_count": 2,
+      "positive_ranks": [
+        2597.5,
+        2597.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.00038498556304138594,
+      "AP": 0.0005774783445620789
+    },
+    {
+      "bug_key": "Mockito-28",
+      "first_rank": 2350.0,
+      "mean_rank": 2350.0,
+      "candidate_count": 4694,
+      "positive_count": 1,
+      "positive_ranks": [
+        2350.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.000425531914893617,
+      "AP": 0.000425531914893617
+    },
+    {
+      "bug_key": "Mockito-29",
+      "first_rank": 2339.0,
+      "mean_rank": 2339.0,
+      "candidate_count": 4672,
+      "positive_count": 1,
+      "positive_ranks": [
+        2339.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.00042753313381787086,
+      "AP": 0.00042753313381787086
+    },
+    {
+      "bug_key": "Mockito-3",
+      "first_rank": 4.0,
+      "mean_rank": 2455.0,
+      "candidate_count": 6538,
+      "positive_count": 4,
+      "positive_ranks": [
+        4.0,
+        3272.0,
+        3272.0,
+        3272.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": true,
+      "RR": 0.25,
+      "AP": 0.06318765281173594
+    },
+    {
+      "bug_key": "Mockito-30",
+      "first_rank": 2340.5,
+      "mean_rank": 2340.5,
+      "candidate_count": 4672,
+      "positive_count": 4,
+      "positive_ranks": [
+        2340.5,
+        2340.5,
+        2340.5,
+        2340.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.0004272591326639607,
+      "AP": 0.0010681478316599017
+    },
+    {
+      "bug_key": "Mockito-31",
+      "first_rank": 2338.5,
+      "mean_rank": 2338.5,
+      "candidate_count": 4671,
+      "positive_count": 1,
+      "positive_ranks": [
+        2338.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.00042762454564892024,
+      "AP": 0.00042762454564892024
+    },
+    {
+      "bug_key": "Mockito-32",
+      "first_rank": 2271.0,
+      "mean_rank": 2271.0,
+      "candidate_count": 4536,
+      "positive_count": 2,
+      "positive_ranks": [
+        2271.0,
+        2271.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.00044033465433729633,
+      "AP": 0.0006605019815059445
+    },
+    {
+      "bug_key": "Mockito-33",
+      "first_rank": 2262.5,
+      "mean_rank": 2262.5,
+      "candidate_count": 4519,
+      "positive_count": 2,
+      "positive_ranks": [
+        2262.5,
+        2262.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.0004419889502762431,
+      "AP": 0.0006629834254143647
+    },
+    {
+      "bug_key": "Mockito-34",
+      "first_rank": 1988.5,
+      "mean_rank": 1988.5,
+      "candidate_count": 3972,
+      "positive_count": 1,
+      "positive_ranks": [
+        1988.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.0005028916268544129,
+      "AP": 0.0005028916268544129
+    },
+    {
+      "bug_key": "Mockito-35",
+      "first_rank": 1934.0,
+      "mean_rank": 1934.0,
+      "candidate_count": 3862,
+      "positive_count": 3,
+      "positive_ranks": [
+        1934.0,
+        1934.0,
+        1934.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.000517063081695967,
+      "AP": 0.0010341261633919337
+    },
+    {
+      "bug_key": "Mockito-36",
+      "first_rank": 1906.0,
+      "mean_rank": 1906.0,
+      "candidate_count": 3806,
+      "positive_count": 2,
+      "positive_ranks": [
+        1906.0,
+        1906.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.0005246589716684155,
+      "AP": 0.0007869884575026233
+    },
+    {
+      "bug_key": "Mockito-37",
+      "first_rank": 1902.5,
+      "mean_rank": 1902.5,
+      "candidate_count": 3801,
+      "positive_count": 2,
+      "positive_ranks": [
+        1902.5,
+        1902.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.0005256241787122207,
+      "AP": 0.0007884362680683311
+    },
+    {
+      "bug_key": "Mockito-38",
+      "first_rank": 2.0,
+      "mean_rank": 2.0,
+      "candidate_count": 3410,
+      "positive_count": 1,
+      "positive_ranks": [
+        2.0
+      ],
+      "top1": false,
+      "top3": true,
+      "top5": true,
+      "RR": 0.5,
+      "AP": 0.5
+    },
+    {
+      "bug_key": "Mockito-4",
+      "first_rank": 3422.5,
+      "mean_rank": 3422.5,
+      "candidate_count": 6831,
+      "positive_count": 3,
+      "positive_ranks": [
+        3422.5,
+        3422.5,
+        3422.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.00029218407596785974,
+      "AP": 0.0005843681519357195
+    },
+    {
+      "bug_key": "Mockito-5",
+      "first_rank": 3415.0,
+      "mean_rank": 3415.0,
+      "candidate_count": 6808,
+      "positive_count": 1,
+      "positive_ranks": [
+        3415.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.00029282576866764275,
+      "AP": 0.00029282576866764275
+    },
+    {
+      "bug_key": "Mockito-6",
+      "first_rank": 3407.5,
+      "mean_rank": 3407.5,
+      "candidate_count": 6809,
+      "positive_count": 20,
+      "positive_ranks": [
+        3407.5,
+        3407.5,
+        3407.5,
+        3407.5,
+        3407.5,
+        3407.5,
+        3407.5,
+        3407.5,
+        3407.5,
+        3407.5,
+        3407.5,
+        3407.5,
+        3407.5,
+        3407.5,
+        3407.5,
+        3407.5,
+        3407.5,
+        3407.5,
+        3407.5,
+        3407.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.000293470286133529,
+      "AP": 0.0030814380044020544
+    },
+    {
+      "bug_key": "Mockito-7",
+      "first_rank": 3407.5,
+      "mean_rank": 3407.5,
+      "candidate_count": 6808,
+      "positive_count": 2,
+      "positive_ranks": [
+        3407.5,
+        3407.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.000293470286133529,
+      "AP": 0.00044020542920029346
+    },
+    {
+      "bug_key": "Mockito-8",
+      "first_rank": 3407.0,
+      "mean_rank": 3407.0,
+      "candidate_count": 6808,
+      "positive_count": 1,
+      "positive_ranks": [
+        3407.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.000293513354857646,
+      "AP": 0.000293513354857646
+    },
+    {
+      "bug_key": "Mockito-9",
+      "first_rank": 3359.0,
+      "mean_rank": 3359.0,
+      "candidate_count": 6712,
+      "positive_count": 1,
+      "positive_ranks": [
+        3359.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.00029770765108663293,
+      "AP": 0.00029770765108663293
+    },
+    {
+      "bug_key": "Time-1",
+      "first_rank": 10131.5,
+      "mean_rank": 10131.5,
+      "candidate_count": 20252,
+      "positive_count": 6,
+      "positive_ranks": [
+        10131.5,
+        10131.5,
+        10131.5,
+        10131.5,
+        10131.5,
+        10131.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 9.870206780832058e-05,
+      "AP": 0.00034545723732912204
+    },
+    {
+      "bug_key": "Time-10",
+      "first_rank": 9965.0,
+      "mean_rank": 9965.0,
+      "candidate_count": 19924,
+      "positive_count": 3,
+      "positive_ranks": [
+        9965.0,
+        9965.0,
+        9965.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.00010035122930255896,
+      "AP": 0.00020070245860511792
+    },
+    {
+      "bug_key": "Time-11",
+      "first_rank": 9969.5,
+      "mean_rank": 9969.5,
+      "candidate_count": 19917,
+      "positive_count": 4,
+      "positive_ranks": [
+        9969.5,
+        9969.5,
+        9969.5,
+        9969.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.00010030593309594263,
+      "AP": 0.00025076483273985656
+    },
+    {
+      "bug_key": "Time-12",
+      "first_rank": 9940.5,
+      "mean_rank": 9940.5,
+      "candidate_count": 19876,
+      "positive_count": 10,
+      "positive_ranks": [
+        9940.5,
+        9940.5,
+        9940.5,
+        9940.5,
+        9940.5,
+        9940.5,
+        9940.5,
+        9940.5,
+        9940.5,
+        9940.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.0001005985614405714,
+      "AP": 0.0005532920879231428
+    },
+    {
+      "bug_key": "Time-13",
+      "first_rank": 9939.0,
+      "mean_rank": 9939.0,
+      "candidate_count": 19869,
+      "positive_count": 5,
+      "positive_ranks": [
+        9939.0,
+        9939.0,
+        9939.0,
+        9939.0,
+        9939.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.00010061374383740819,
+      "AP": 0.0003018412315122246
+    },
+    {
+      "bug_key": "Time-14",
+      "first_rank": 9921.5,
+      "mean_rank": 9921.5,
+      "candidate_count": 19834,
+      "positive_count": 2,
+      "positive_ranks": [
+        9921.5,
+        9921.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.00010079121100640024,
+      "AP": 0.00015118681650960037
+    },
+    {
+      "bug_key": "Time-15",
+      "first_rank": 9919.0,
+      "mean_rank": 9919.0,
+      "candidate_count": 19832,
+      "positive_count": 2,
+      "positive_ranks": [
+        9919.0,
+        9919.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.00010081661457808247,
+      "AP": 0.0001512249218671237
+    },
+    {
+      "bug_key": "Time-16",
+      "first_rank": 9927.5,
+      "mean_rank": 9927.5,
+      "candidate_count": 19834,
+      "positive_count": 1,
+      "positive_ranks": [
+        9927.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.0001007302946361118,
+      "AP": 0.0001007302946361118
+    },
+    {
+      "bug_key": "Time-17",
+      "first_rank": 9909.0,
+      "mean_rank": 9909.0,
+      "candidate_count": 19813,
+      "positive_count": 5,
+      "positive_ranks": [
+        9909.0,
+        9909.0,
+        9909.0,
+        9909.0,
+        9909.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.00010091835704914725,
+      "AP": 0.00030275507114744176
+    },
+    {
+      "bug_key": "Time-18",
+      "first_rank": 9903.5,
+      "mean_rank": 9903.5,
+      "candidate_count": 19803,
+      "positive_count": 4,
+      "positive_ranks": [
+        9903.5,
+        9903.5,
+        9903.5,
+        9903.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.00010097440298884233,
+      "AP": 0.0002524360074721058
+    },
+    {
+      "bug_key": "Time-19",
+      "first_rank": 9907.0,
+      "mean_rank": 9907.0,
+      "candidate_count": 19792,
+      "positive_count": 1,
+      "positive_ranks": [
+        9907.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.0001009387301907742,
+      "AP": 0.0001009387301907742
+    },
+    {
+      "bug_key": "Time-2",
+      "first_rank": 10128.5,
+      "mean_rank": 10128.5,
+      "candidate_count": 20248,
+      "positive_count": 4,
+      "positive_ranks": [
+        10128.5,
+        10128.5,
+        10128.5,
+        10128.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 9.87313027595399e-05,
+      "AP": 0.0002468282568988498
+    },
+    {
+      "bug_key": "Time-20",
+      "first_rank": 9918.5,
+      "mean_rank": 9918.5,
+      "candidate_count": 19788,
+      "positive_count": 5,
+      "positive_ranks": [
+        9918.5,
+        9918.5,
+        9918.5,
+        9918.5,
+        9918.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.00010082169682915764,
+      "AP": 0.0003024650904874729
+    },
+    {
+      "bug_key": "Time-21",
+      "first_rank": 9895.5,
+      "mean_rank": 9895.5,
+      "candidate_count": 19781,
+      "positive_count": 9,
+      "positive_ranks": [
+        9895.5,
+        9895.5,
+        9895.5,
+        9895.5,
+        9895.5,
+        9895.5,
+        9895.5,
+        9895.5,
+        9895.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.00010105603557172452,
+      "AP": 0.0005052801778586227
+    },
+    {
+      "bug_key": "Time-22",
+      "first_rank": 9811.5,
+      "mean_rank": 9811.5,
+      "candidate_count": 19593,
+      "positive_count": 1,
+      "positive_ranks": [
+        9811.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.00010192121490088162,
+      "AP": 0.00010192121490088162
+    },
+    {
+      "bug_key": "Time-23",
+      "first_rank": 9798.0,
+      "mean_rank": 9798.0,
+      "candidate_count": 19590,
+      "positive_count": 10,
+      "positive_ranks": [
+        9798.0,
+        9798.0,
+        9798.0,
+        9798.0,
+        9798.0,
+        9798.0,
+        9798.0,
+        9798.0,
+        9798.0,
+        9798.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.00010206164523372117,
+      "AP": 0.0005613390487854664
+    },
+    {
+      "bug_key": "Time-24",
+      "first_rank": 9796.5,
+      "mean_rank": 9796.5,
+      "candidate_count": 19574,
+      "positive_count": 2,
+      "positive_ranks": [
+        9796.5,
+        9796.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.00010207727249527892,
+      "AP": 0.00015311590874291837
+    },
+    {
+      "bug_key": "Time-25",
+      "first_rank": 9770.5,
+      "mean_rank": 9770.5,
+      "candidate_count": 19537,
+      "positive_count": 2,
+      "positive_ranks": [
+        9770.5,
+        9770.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.00010234890742541323,
+      "AP": 0.00015352336113811984
+    },
+    {
+      "bug_key": "Time-26",
+      "first_rank": 9770.5,
+      "mean_rank": 9770.5,
+      "candidate_count": 19536,
+      "positive_count": 7,
+      "positive_ranks": [
+        9770.5,
+        9770.5,
+        9770.5,
+        9770.5,
+        9770.5,
+        9770.5,
+        9770.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.00010234890742541323,
+      "AP": 0.00040939562970165297
+    },
+    {
+      "bug_key": "Time-27",
+      "first_rank": 9709.0,
+      "mean_rank": 9709.0,
+      "candidate_count": 19414,
+      "positive_count": 4,
+      "positive_ranks": [
+        9709.0,
+        9709.0,
+        9709.0,
+        9709.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.00010299721907508497,
+      "AP": 0.0002574930476877124
+    },
+    {
+      "bug_key": "Time-3",
+      "first_rank": 10123.5,
+      "mean_rank": 10123.5,
+      "candidate_count": 20236,
+      "positive_count": 20,
+      "positive_ranks": [
+        10123.5,
+        10123.5,
+        10123.5,
+        10123.5,
+        10123.5,
+        10123.5,
+        10123.5,
+        10123.5,
+        10123.5,
+        10123.5,
+        10123.5,
+        10123.5,
+        10123.5,
+        10123.5,
+        10123.5,
+        10123.5,
+        10123.5,
+        10123.5,
+        10123.5,
+        10123.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 9.878006618264434e-05,
+      "AP": 0.0010371906949177656
+    },
+    {
+      "bug_key": "Time-4",
+      "first_rank": 10130.5,
+      "mean_rank": 10130.5,
+      "candidate_count": 20236,
+      "positive_count": 1,
+      "positive_ranks": [
+        10130.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 9.871181086817038e-05,
+      "AP": 9.871181086817038e-05
+    },
+    {
+      "bug_key": "Time-5",
+      "first_rank": 10088.0,
+      "mean_rank": 10088.0,
+      "candidate_count": 20154,
+      "positive_count": 6,
+      "positive_ranks": [
+        10088.0,
+        10088.0,
+        10088.0,
+        10088.0,
+        10088.0,
+        10088.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 9.912767644726408e-05,
+      "AP": 0.0003469468675654243
+    },
+    {
+      "bug_key": "Time-6",
+      "first_rank": 10050.0,
+      "mean_rank": 10050.0,
+      "candidate_count": 20093,
+      "positive_count": 6,
+      "positive_ranks": [
+        10050.0,
+        10050.0,
+        10050.0,
+        10050.0,
+        10050.0,
+        10050.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 9.950248756218905e-05,
+      "AP": 0.00034825870646766166
+    },
+    {
+      "bug_key": "Time-7",
+      "first_rank": 9997.0,
+      "mean_rank": 9997.0,
+      "candidate_count": 19979,
+      "positive_count": 3,
+      "positive_ranks": [
+        9997.0,
+        9997.0,
+        9997.0
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.00010003000900270081,
+      "AP": 0.00020006001800540162
+    },
+    {
+      "bug_key": "Time-8",
+      "first_rank": 9970.5,
+      "mean_rank": 9970.5,
+      "candidate_count": 19930,
+      "positive_count": 4,
+      "positive_ranks": [
+        9970.5,
+        9970.5,
+        9970.5,
+        9970.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.00010029587282483326,
+      "AP": 0.0002507396820620831
+    },
+    {
+      "bug_key": "Time-9",
+      "first_rank": 9965.5,
+      "mean_rank": 9965.5,
+      "candidate_count": 19926,
+      "positive_count": 6,
+      "positive_ranks": [
+        9965.5,
+        9965.5,
+        9965.5,
+        9965.5,
+        9965.5,
+        9965.5
+      ],
+      "top1": false,
+      "top3": false,
+      "top5": false,
+      "RR": 0.0001003461943705785,
+      "AP": 0.00035121168029702475
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "setting": "SLMFL-1.5B",
+  "granularity": "line",
+  "summary": {
+    "bugs": 395,
+    "Top1": 32,
+    "Top3": 39,
+    "Top5": 40
+  },
+  "per_fold": [
+    {
+      "fold": 0,
+      "bugs": 40,
+      "Top1": 5,
+      "Top3": 5,
+      "Top5": 5
+    },
+    {
+      "fold": 1,
+      "bugs": 40,
+      "Top1": 3,
+      "Top3": 4,
+      "Top5": 4
+    },
+    {
+      "fold": 2,
+      "bugs": 40,
+      "Top1": 3,
+      "Top3": 4,
+      "Top5": 5
+    },
+    {
+      "fold": 3,
+      "bugs": 40,
+      "Top1": 4,
+      "Top3": 5,
+      "Top5": 5
+    },
+    {
+      "fold": 4,
+      "bugs": 40,
+      "Top1": 3,
+      "Top3": 4,
+      "Top5": 4
+    },
+    {
+      "fold": 5,
+      "bugs": 39,
+      "Top1": 3,
+      "Top3": 4,
+      "Top5": 4
+    },
+    {
+      "fold": 6,
+      "bugs": 39,
+      "Top1": 3,
+      "Top3": 4,
+      "Top5": 4
+    },
+    {
+      "fold": 7,
+      "bugs": 39,
+      "Top1": 2,
+      "Top3": 3,
+      "Top5": 3
+    },
+    {
+      "fold": 8,
+      "bugs": 39,
+      "Top1": 2,
+      "Top3": 2,
+      "Top5": 2
+    },
+    {
+      "fold": 9,
+      "bugs": 39,
+      "Top1": 4,
+      "Top3": 4,
+      "Top5": 4
+    }
+  ]
+}

@@ -1,0 +1,396 @@
+﻿bug_key,first_rank,positive_ranks,top1,top3,top5,RR,AP
+Chart-1,1.0,[1.0],True,True,True,1.0,1.0
+Chart-10,1.0,[1.0],True,True,True,1.0,1.0
+Chart-11,1.0,[1.0],True,True,True,1.0,1.0
+Chart-12,2.0,[2.0],False,True,True,0.5,0.5
+Chart-13,2.0,[2.0],False,True,True,0.5,0.5
+Chart-14,1.0,"[1.0, 2.0, 7.0, 10.0]",True,True,True,1.0,0.7071428571428571
+Chart-15,1.0,"[1.0, 26.0]",True,True,True,1.0,0.5384615384615384
+Chart-16,1.0,"[1.0, 3.0]",True,True,True,1.0,0.8333333333333333
+Chart-17,4.0,[4.0],False,False,True,0.25,0.25
+Chart-18,1.0,"[1.0, 2.0, 3.0]",True,True,True,1.0,1.0
+Chart-19,1.0,"[1.0, 2.0]",True,True,True,1.0,1.0
+Chart-2,1.0,"[1.0, 2.0]",True,True,True,1.0,1.0
+Chart-20,2.0,[2.0],False,True,True,0.5,0.5
+Chart-21,1.0,"[1.0, 2.0]",True,True,True,1.0,1.0
+Chart-22,1.0,"[1.0, 2.0, 4.0, 5.0]",True,True,True,1.0,0.8875
+Chart-23,5.0,[5.0],False,False,True,0.2,0.2
+Chart-24,1.0,[1.0],True,True,True,1.0,1.0
+Chart-25,1.0,"[1.0, 2.0]",True,True,True,1.0,1.0
+Chart-26,1.0,[1.0],True,True,True,1.0,1.0
+Chart-3,1.0,[1.0],True,True,True,1.0,1.0
+Chart-4,1.0,[1.0],True,True,True,1.0,1.0
+Chart-5,1.0,[1.0],True,True,True,1.0,1.0
+Chart-6,6.0,[6.0],False,False,False,0.16666666666666666,0.16666666666666666
+Chart-7,1.0,[1.0],True,True,True,1.0,1.0
+Chart-8,6.0,[6.0],False,False,False,0.16666666666666666,0.16666666666666666
+Chart-9,1.0,[1.0],True,True,True,1.0,1.0
+Closure-1,2.0,[2.0],False,True,True,0.5,0.5
+Closure-10,9.0,[9.0],False,False,False,0.1111111111111111,0.1111111111111111
+Closure-100,2.0,"[2.0, 4.0]",False,True,True,0.5,0.5
+Closure-101,3.0,[3.0],False,True,True,0.3333333333333333,0.3333333333333333
+Closure-102,3.0,[3.0],False,True,True,0.3333333333333333,0.3333333333333333
+Closure-103,11.0,"[11.0, 36.0]",False,False,False,0.09090909090909091,0.07323232323232323
+Closure-104,1.0,[1.0],True,True,True,1.0,1.0
+Closure-105,1.0,[1.0],True,True,True,1.0,1.0
+Closure-106,5.0,"[5.0, 25.0]",False,False,True,0.2,0.14
+Closure-107,2.0,[2.0],False,True,True,0.5,0.5
+Closure-108,1.0,"[1.0, 4.0, 12.0, 20.0]",True,True,True,1.0,0.4875
+Closure-109,5.0,[5.0],False,False,True,0.2,0.2
+Closure-11,13.0,[13.0],False,False,False,0.07692307692307693,0.07692307692307693
+Closure-110,1.0,"[1.0, 108.0]",True,True,True,1.0,0.5092592592592593
+Closure-111,4.0,[4.0],False,False,True,0.25,0.25
+Closure-112,8.0,[8.0],False,False,False,0.125,0.125
+Closure-113,1.0,[1.0],True,True,True,1.0,1.0
+Closure-114,22.0,[22.0],False,False,False,0.045454545454545456,0.045454545454545456
+Closure-115,1.0,[1.0],True,True,True,1.0,1.0
+Closure-116,1.0,[1.0],True,True,True,1.0,1.0
+Closure-117,1.0,[1.0],True,True,True,1.0,1.0
+Closure-118,6.0,[6.0],False,False,False,0.16666666666666666,0.16666666666666666
+Closure-119,19.0,[19.0],False,False,False,0.05263157894736842,0.05263157894736842
+Closure-12,10.0,[10.0],False,False,False,0.1,0.1
+Closure-120,5.0,[5.0],False,False,True,0.2,0.2
+Closure-121,1.0,[1.0],True,True,True,1.0,1.0
+Closure-122,1.0,[1.0],True,True,True,1.0,1.0
+Closure-123,2.0,[2.0],False,True,True,0.5,0.5
+Closure-124,3.0,[3.0],False,True,True,0.3333333333333333,0.3333333333333333
+Closure-125,3.0,[3.0],False,True,True,0.3333333333333333,0.3333333333333333
+Closure-126,5.0,[5.0],False,False,True,0.2,0.2
+Closure-127,1.0,"[1.0, 2.0]",True,True,True,1.0,1.0
+Closure-128,1.0,[1.0],True,True,True,1.0,1.0
+Closure-129,1.0,[1.0],True,True,True,1.0,1.0
+Closure-13,2.0,[2.0],False,True,True,0.5,0.5
+Closure-130,2.0,[2.0],False,True,True,0.5,0.5
+Closure-131,2.0,[2.0],False,True,True,0.5,0.5
+Closure-132,1.0,[1.0],True,True,True,1.0,1.0
+Closure-133,15.0,[15.0],False,False,False,0.06666666666666667,0.06666666666666667
+Closure-14,2.0,[2.0],False,True,True,0.5,0.5
+Closure-15,8.0,[8.0],False,False,False,0.125,0.125
+Closure-16,1.0,"[1.0, 13.0, 14.0, 25.0]",True,True,True,1.0,0.38203296703296696
+Closure-17,1.0,[1.0],True,True,True,1.0,1.0
+Closure-18,6.0,[6.0],False,False,False,0.16666666666666666,0.16666666666666666
+Closure-19,1.0,[1.0],True,True,True,1.0,1.0
+Closure-2,2.0,[2.0],False,True,True,0.5,0.5
+Closure-20,1.0,[1.0],True,True,True,1.0,1.0
+Closure-21,2.0,[2.0],False,True,True,0.5,0.5
+Closure-22,1.0,[1.0],True,True,True,1.0,1.0
+Closure-23,1.0,[1.0],True,True,True,1.0,1.0
+Closure-24,3.0,[3.0],False,True,True,0.3333333333333333,0.3333333333333333
+Closure-25,1.0,[1.0],True,True,True,1.0,1.0
+Closure-26,8.0,"[8.0, 12.0, 18.0]",False,False,False,0.125,0.15277777777777776
+Closure-27,1.0,"[1.0, 4.0, 36.0]",True,True,True,1.0,0.5277777777777778
+Closure-28,4.0,[4.0],False,False,True,0.25,0.25
+Closure-29,4.0,[4.0],False,False,True,0.25,0.25
+Closure-3,6.0,"[6.0, 7.0]",False,False,False,0.16666666666666666,0.22619047619047616
+Closure-30,13.0,"[13.0, 14.0, 20.0, 22.0]",False,False,False,0.07692307692307693,0.13789960039960042
+Closure-31,6.0,[6.0],False,False,False,0.16666666666666666,0.16666666666666666
+Closure-32,2.0,[2.0],False,True,True,0.5,0.5
+Closure-33,1.0,[1.0],True,True,True,1.0,1.0
+Closure-34,3.0,"[3.0, 45.0, 62.0]",False,True,True,0.3333333333333333,0.14205495818399044
+Closure-35,1.0,[1.0],True,True,True,1.0,1.0
+Closure-36,2.0,[2.0],False,True,True,0.5,0.5
+Closure-37,11.0,"[11.0, 13.0]",False,False,False,0.09090909090909091,0.12237762237762238
+Closure-38,1.0,[1.0],True,True,True,1.0,1.0
+Closure-39,1.0,[1.0],True,True,True,1.0,1.0
+Closure-4,2.0,[2.0],False,True,True,0.5,0.5
+Closure-40,3.0,[3.0],False,True,True,0.3333333333333333,0.3333333333333333
+Closure-41,2.0,"[2.0, 4.0]",False,True,True,0.5,0.5
+Closure-42,20.0,[20.0],False,False,False,0.05,0.05
+Closure-43,12.0,"[12.0, 22.0, 67.0]",False,False,False,0.08333333333333333,0.07300618121513644
+Closure-44,4.0,[4.0],False,False,True,0.25,0.25
+Closure-45,2.0,"[2.0, 7.0]",False,True,True,0.5,0.39285714285714285
+Closure-46,3.0,"[3.0, 10.0]",False,True,True,0.3333333333333333,0.26666666666666666
+Closure-47,5.0,"[5.0, 7.0]",False,False,True,0.2,0.24285714285714285
+Closure-48,18.0,[18.0],False,False,False,0.05555555555555555,0.05555555555555555
+Closure-49,6.0,"[6.0, 10.0, 11.0]",False,False,False,0.16666666666666666,0.21313131313131314
+Closure-5,3.0,[3.0],False,True,True,0.3333333333333333,0.3333333333333333
+Closure-50,1.0,[1.0],True,True,True,1.0,1.0
+Closure-51,2.0,[2.0],False,True,True,0.5,0.5
+Closure-52,2.0,[2.0],False,True,True,0.5,0.5
+Closure-53,5.0,[5.0],False,False,True,0.2,0.2
+Closure-54,1.0,"[1.0, 55.0, 79.0]",True,True,True,1.0,0.35811277330264674
+Closure-55,13.0,[13.0],False,False,False,0.07692307692307693,0.07692307692307693
+Closure-56,1.0,[1.0],True,True,True,1.0,1.0
+Closure-57,1.0,[1.0],True,True,True,1.0,1.0
+Closure-58,1.0,[1.0],True,True,True,1.0,1.0
+Closure-59,7.0,[7.0],False,False,False,0.14285714285714285,0.14285714285714285
+Closure-6,1.0,"[1.0, 2.0]",True,True,True,1.0,1.0
+Closure-60,1.0,"[1.0, 58.0]",True,True,True,1.0,0.5172413793103449
+Closure-61,1.0,[1.0],True,True,True,1.0,1.0
+Closure-62,1.0,[1.0],True,True,True,1.0,1.0
+Closure-63,1.0,[1.0],True,True,True,1.0,1.0
+Closure-64,27.0,"[27.0, 33.0, 54.0]",False,False,False,0.037037037037037035,0.051066217732884396
+Closure-65,1.0,[1.0],True,True,True,1.0,1.0
+Closure-66,20.0,[20.0],False,False,False,0.05,0.05
+Closure-67,5.0,[5.0],False,False,True,0.2,0.2
+Closure-68,1.0,"[1.0, 3.0, 5.0]",True,True,True,1.0,0.7555555555555555
+Closure-69,2.0,[2.0],False,True,True,0.5,0.5
+Closure-7,1.0,[1.0],True,True,True,1.0,1.0
+Closure-70,7.0,[7.0],False,False,False,0.14285714285714285,0.14285714285714285
+Closure-71,1.0,[1.0],True,True,True,1.0,1.0
+Closure-72,5.0,"[5.0, 14.0]",False,False,True,0.2,0.17142857142857143
+Closure-73,1.0,[1.0],True,True,True,1.0,1.0
+Closure-74,3.0,"[3.0, 14.0]",False,True,True,0.3333333333333333,0.23809523809523808
+Closure-75,2.0,"[2.0, 6.0]",False,True,True,0.5,0.41666666666666663
+Closure-76,1.0,"[1.0, 2.0]",True,True,True,1.0,1.0
+Closure-77,1.0,[1.0],True,True,True,1.0,1.0
+Closure-78,2.0,[2.0],False,True,True,0.5,0.5
+Closure-79,5.0,"[5.0, 19.0]",False,False,True,0.2,0.15263157894736842
+Closure-8,1.0,"[1.0, 2.0]",True,True,True,1.0,1.0
+Closure-80,1.0,"[1.0, 4.0]",True,True,True,1.0,0.75
+Closure-81,2.0,[2.0],False,True,True,0.5,0.5
+Closure-82,5.0,[5.0],False,False,True,0.2,0.2
+Closure-83,2.0,[2.0],False,True,True,0.5,0.5
+Closure-84,8.0,"[8.0, 29.0, 71.0]",False,False,False,0.125,0.07873967945604662
+Closure-85,1.0,"[1.0, 2.0]",True,True,True,1.0,1.0
+Closure-86,1.0,[1.0],True,True,True,1.0,1.0
+Closure-87,3.0,[3.0],False,True,True,0.3333333333333333,0.3333333333333333
+Closure-88,1.0,[1.0],True,True,True,1.0,1.0
+Closure-89,9.0,"[9.0, 21.0]",False,False,False,0.1111111111111111,0.10317460317460317
+Closure-9,1.0,"[1.0, 9.0]",True,True,True,1.0,0.6111111111111112
+Closure-90,2.0,"[2.0, 16.0]",False,True,True,0.5,0.3125
+Closure-91,1.0,[1.0],True,True,True,1.0,1.0
+Closure-92,1.0,[1.0],True,True,True,1.0,1.0
+Closure-93,1.0,[1.0],True,True,True,1.0,1.0
+Closure-94,1.0,[1.0],True,True,True,1.0,1.0
+Closure-95,7.0,[7.0],False,False,False,0.14285714285714285,0.14285714285714285
+Closure-96,5.0,[5.0],False,False,True,0.2,0.2
+Closure-97,1.0,[1.0],True,True,True,1.0,1.0
+Closure-98,2.0,"[2.0, 23.0, 43.0]",False,True,True,0.5,0.21890798786653184
+Closure-99,1.0,[1.0],True,True,True,1.0,1.0
+Lang-1,1.0,[1.0],True,True,True,1.0,1.0
+Lang-10,2.0,[2.0],False,True,True,0.5,0.5
+Lang-11,1.0,[1.0],True,True,True,1.0,1.0
+Lang-12,1.0,[1.0],True,True,True,1.0,1.0
+Lang-13,2.0,"[2.0, 5.0, 9.0]",False,True,True,0.5,0.41111111111111115
+Lang-14,1.0,[1.0],True,True,True,1.0,1.0
+Lang-15,4.0,"[4.0, 9.0]",False,False,True,0.25,0.2361111111111111
+Lang-16,1.0,[1.0],True,True,True,1.0,1.0
+Lang-17,1.0,[1.0],True,True,True,1.0,1.0
+Lang-18,11.0,[11.0],False,False,False,0.09090909090909091,0.09090909090909091
+Lang-19,1.0,[1.0],True,True,True,1.0,1.0
+Lang-2,1.0,[1.0],True,True,True,1.0,1.0
+Lang-20,1.0,"[1.0, 3.0]",True,True,True,1.0,0.8333333333333333
+Lang-21,1.0,[1.0],True,True,True,1.0,1.0
+Lang-22,3.0,[3.0],False,True,True,0.3333333333333333,0.3333333333333333
+Lang-23,11.0,[11.0],False,False,False,0.09090909090909091,0.09090909090909091
+Lang-24,1.0,[1.0],True,True,True,1.0,1.0
+Lang-25,3.0,[3.0],False,True,True,0.3333333333333333,0.3333333333333333
+Lang-26,5.0,[5.0],False,False,True,0.2,0.2
+Lang-27,1.0,[1.0],True,True,True,1.0,1.0
+Lang-28,1.0,[1.0],True,True,True,1.0,1.0
+Lang-29,1.0,[1.0],True,True,True,1.0,1.0
+Lang-3,1.0,[1.0],True,True,True,1.0,1.0
+Lang-30,1.0,"[1.0, 2.0, 3.0, 4.0, 5.0, 8.0]",True,True,True,1.0,0.9583333333333334
+Lang-31,1.0,[1.0],True,True,True,1.0,1.0
+Lang-32,6.0,"[6.0, 7.0, 9.0, 11.0, 13.0]",False,False,False,0.16666666666666666,0.30679320679320676
+Lang-33,1.0,[1.0],True,True,True,1.0,1.0
+Lang-34,17.0,"[17.0, 35.0]",False,False,False,0.058823529411764705,0.05798319327731093
+Lang-35,1.0,"[1.0, 135.0]",True,True,True,1.0,0.5074074074074074
+Lang-36,1.0,"[1.0, 2.0]",True,True,True,1.0,1.0
+Lang-37,1.0,[1.0],True,True,True,1.0,1.0
+Lang-38,1.0,[1.0],True,True,True,1.0,1.0
+Lang-39,1.0,[1.0],True,True,True,1.0,1.0
+Lang-4,1.0,"[1.0, 2.0, 3.0]",True,True,True,1.0,1.0
+Lang-40,1.0,[1.0],True,True,True,1.0,1.0
+Lang-41,3.0,"[3.0, 4.0]",False,True,True,0.3333333333333333,0.41666666666666663
+Lang-42,2.0,[2.0],False,True,True,0.5,0.5
+Lang-43,1.0,[1.0],True,True,True,1.0,1.0
+Lang-44,1.0,[1.0],True,True,True,1.0,1.0
+Lang-45,1.0,[1.0],True,True,True,1.0,1.0
+Lang-46,1.0,"[1.0, 2.0, 3.0, 20.0, 21.0, 22.0]",True,True,True,1.0,0.6184704184704185
+Lang-47,1.0,"[1.0, 2.0]",True,True,True,1.0,1.0
+Lang-48,1.0,[1.0],True,True,True,1.0,1.0
+Lang-49,1.0,[1.0],True,True,True,1.0,1.0
+Lang-5,1.0,[1.0],True,True,True,1.0,1.0
+Lang-50,1.0,"[1.0, 3.0]",True,True,True,1.0,0.8333333333333333
+Lang-51,1.0,[1.0],True,True,True,1.0,1.0
+Lang-52,3.0,[3.0],False,True,True,0.3333333333333333,0.3333333333333333
+Lang-53,1.0,[1.0],True,True,True,1.0,1.0
+Lang-54,1.0,[1.0],True,True,True,1.0,1.0
+Lang-55,2.0,[2.0],False,True,True,0.5,0.5
+Lang-56,19.0,[19.0],False,False,False,0.05263157894736842,0.05263157894736842
+Lang-57,1.0,[1.0],True,True,True,1.0,1.0
+Lang-58,1.0,[1.0],True,True,True,1.0,1.0
+Lang-59,1.0,[1.0],True,True,True,1.0,1.0
+Lang-6,1.0,[1.0],True,True,True,1.0,1.0
+Lang-60,1.0,"[1.0, 15.0]",True,True,True,1.0,0.5666666666666667
+Lang-61,3.0,[3.0],False,True,True,0.3333333333333333,0.3333333333333333
+Lang-62,1.0,"[1.0, 9.0]",True,True,True,1.0,0.6111111111111112
+Lang-63,1.0,"[1.0, 2.0]",True,True,True,1.0,1.0
+Lang-64,1.0,"[1.0, 5.0]",True,True,True,1.0,0.7
+Lang-65,1.0,[1.0],True,True,True,1.0,1.0
+Lang-7,1.0,"[1.0, 4.0]",True,True,True,1.0,0.75
+Lang-8,7.0,"[7.0, 12.0, 69.0]",False,False,False,0.14285714285714285,0.11766735679779157
+Lang-9,13.0,[13.0],False,False,False,0.07692307692307693,0.07692307692307693
+Math-1,1.0,"[1.0, 2.0]",True,True,True,1.0,1.0
+Math-10,2.0,[2.0],False,True,True,0.5,0.5
+Math-100,1.0,"[1.0, 10.0]",True,True,True,1.0,0.6
+Math-101,2.0,[2.0],False,True,True,0.5,0.5
+Math-102,1.0,[1.0],True,True,True,1.0,1.0
+Math-103,1.0,[1.0],True,True,True,1.0,1.0
+Math-104,6.0,[6.0],False,False,False,0.16666666666666666,0.16666666666666666
+Math-105,2.0,[2.0],False,True,True,0.5,0.5
+Math-106,1.0,[1.0],True,True,True,1.0,1.0
+Math-11,2.0,[2.0],False,True,True,0.5,0.5
+Math-12,7.0,[7.0],False,False,False,0.14285714285714285,0.14285714285714285
+Math-13,1.0,[1.0],True,True,True,1.0,1.0
+Math-14,1.0,"[1.0, 5.0]",True,True,True,1.0,0.7
+Math-15,1.0,"[1.0, 54.0]",True,True,True,1.0,0.5185185185185185
+Math-16,2.0,"[2.0, 16.0, 65.0]",False,True,True,0.5,0.22371794871794873
+Math-17,17.0,[17.0],False,False,False,0.058823529411764705,0.058823529411764705
+Math-18,3.0,"[3.0, 5.0, 50.0]",False,True,True,0.3333333333333333,0.2644444444444445
+Math-19,5.0,[5.0],False,False,True,0.2,0.2
+Math-2,2.0,[2.0],False,True,True,0.5,0.5
+Math-20,40.0,[40.0],False,False,False,0.025,0.025
+Math-21,1.0,[1.0],True,True,True,1.0,1.0
+Math-22,3.0,"[3.0, 4.0]",False,True,True,0.3333333333333333,0.41666666666666663
+Math-23,1.0,[1.0],True,True,True,1.0,1.0
+Math-24,1.0,[1.0],True,True,True,1.0,1.0
+Math-25,2.0,[2.0],False,True,True,0.5,0.5
+Math-26,1.0,[1.0],True,True,True,1.0,1.0
+Math-27,2.0,[2.0],False,True,True,0.5,0.5
+Math-28,1.0,[1.0],True,True,True,1.0,1.0
+Math-29,1.0,"[1.0, 2.0]",True,True,True,1.0,1.0
+Math-3,1.0,[1.0],True,True,True,1.0,1.0
+Math-30,3.0,[3.0],False,True,True,0.3333333333333333,0.3333333333333333
+Math-31,1.0,[1.0],True,True,True,1.0,1.0
+Math-32,1.0,[1.0],True,True,True,1.0,1.0
+Math-33,3.0,[3.0],False,True,True,0.3333333333333333,0.3333333333333333
+Math-34,3.0,[3.0],False,True,True,0.3333333333333333,0.3333333333333333
+Math-35,2.0,"[2.0, 3.0]",False,True,True,0.5,0.5833333333333333
+Math-36,1.0,"[1.0, 3.0]",True,True,True,1.0,0.8333333333333333
+Math-37,1.0,"[1.0, 2.0]",True,True,True,1.0,1.0
+Math-38,1.0,[1.0],True,True,True,1.0,1.0
+Math-39,1.0,[1.0],True,True,True,1.0,1.0
+Math-4,1.0,"[1.0, 2.0]",True,True,True,1.0,1.0
+Math-40,1.0,[1.0],True,True,True,1.0,1.0
+Math-41,1.0,[1.0],True,True,True,1.0,1.0
+Math-42,4.0,[4.0],False,False,True,0.25,0.25
+Math-43,4.0,[4.0],False,False,True,0.25,0.25
+Math-44,1.0,[1.0],True,True,True,1.0,1.0
+Math-45,1.0,[1.0],True,True,True,1.0,1.0
+Math-46,1.0,"[1.0, 30.0]",True,True,True,1.0,0.5333333333333333
+Math-47,1.0,"[1.0, 10.0, 21.0, 23.0]",True,True,True,1.0,0.37919254658385093
+Math-48,1.0,[1.0],True,True,True,1.0,1.0
+Math-49,1.0,"[1.0, 31.0, 42.0, 44.0]",True,True,True,1.0,0.30671344784248006
+Math-5,3.0,[3.0],False,True,True,0.3333333333333333,0.3333333333333333
+Math-50,1.0,[1.0],True,True,True,1.0,1.0
+Math-51,1.0,[1.0],True,True,True,1.0,1.0
+Math-52,1.0,[1.0],True,True,True,1.0,1.0
+Math-53,3.0,[3.0],False,True,True,0.3333333333333333,0.3333333333333333
+Math-54,7.0,"[7.0, 40.0]",False,False,False,0.14285714285714285,0.09642857142857142
+Math-55,1.0,[1.0],True,True,True,1.0,1.0
+Math-56,1.0,[1.0],True,True,True,1.0,1.0
+Math-57,1.0,[1.0],True,True,True,1.0,1.0
+Math-58,7.0,[7.0],False,False,False,0.14285714285714285,0.14285714285714285
+Math-59,1.0,[1.0],True,True,True,1.0,1.0
+Math-6,1.0,"[1.0, 27.0, 39.0, 53.0, 58.0, 65.0, 70.0]",True,True,True,1.0,0.2149976339956821
+Math-60,1.0,[1.0],True,True,True,1.0,1.0
+Math-61,1.0,[1.0],True,True,True,1.0,1.0
+Math-62,1.0,"[1.0, 2.0]",True,True,True,1.0,1.0
+Math-63,1.0,[1.0],True,True,True,1.0,1.0
+Math-64,3.0,[3.0],False,True,True,0.3333333333333333,0.3333333333333333
+Math-65,1.0,"[1.0, 6.0]",True,True,True,1.0,0.6666666666666666
+Math-66,1.0,"[1.0, 2.0, 3.0, 5.0, 6.0]",True,True,True,1.0,0.9266666666666665
+Math-67,8.0,"[8.0, 14.0]",False,False,False,0.125,0.13392857142857142
+Math-68,5.0,"[5.0, 10.0]",False,False,True,0.2,0.2
+Math-69,1.0,[1.0],True,True,True,1.0,1.0
+Math-7,1.0,[1.0],True,True,True,1.0,1.0
+Math-70,1.0,[1.0],True,True,True,1.0,1.0
+Math-71,1.0,"[1.0, 2.0]",True,True,True,1.0,1.0
+Math-72,1.0,[1.0],True,True,True,1.0,1.0
+Math-73,1.0,[1.0],True,True,True,1.0,1.0
+Math-74,1.0,[1.0],True,True,True,1.0,1.0
+Math-75,1.0,[1.0],True,True,True,1.0,1.0
+Math-76,1.0,"[1.0, 3.0]",True,True,True,1.0,0.8333333333333333
+Math-77,1.0,"[1.0, 2.0]",True,True,True,1.0,1.0
+Math-78,1.0,[1.0],True,True,True,1.0,1.0
+Math-79,1.0,[1.0],True,True,True,1.0,1.0
+Math-8,1.0,[1.0],True,True,True,1.0,1.0
+Math-80,1.0,[1.0],True,True,True,1.0,1.0
+Math-81,1.0,"[1.0, 10.0, 12.0]",True,True,True,1.0,0.48333333333333334
+Math-82,1.0,[1.0],True,True,True,1.0,1.0
+Math-83,1.0,"[1.0, 3.0]",True,True,True,1.0,0.8333333333333333
+Math-84,2.0,[2.0],False,True,True,0.5,0.5
+Math-85,1.0,[1.0],True,True,True,1.0,1.0
+Math-86,1.0,[1.0],True,True,True,1.0,1.0
+Math-87,2.0,[2.0],False,True,True,0.5,0.5
+Math-88,1.0,[1.0],True,True,True,1.0,1.0
+Math-89,1.0,[1.0],True,True,True,1.0,1.0
+Math-9,1.0,[1.0],True,True,True,1.0,1.0
+Math-90,1.0,[1.0],True,True,True,1.0,1.0
+Math-91,1.0,[1.0],True,True,True,1.0,1.0
+Math-92,2.0,"[2.0, 3.0, 5.0]",False,True,True,0.5,0.5888888888888889
+Math-93,1.0,"[1.0, 2.0, 3.0]",True,True,True,1.0,1.0
+Math-94,1.0,[1.0],True,True,True,1.0,1.0
+Math-95,3.0,[3.0],False,True,True,0.3333333333333333,0.3333333333333333
+Math-96,1.0,[1.0],True,True,True,1.0,1.0
+Math-97,2.0,[2.0],False,True,True,0.5,0.5
+Math-98,1.0,"[1.0, 2.0]",True,True,True,1.0,1.0
+Math-99,1.0,"[1.0, 2.0]",True,True,True,1.0,1.0
+Mockito-1,1.0,[1.0],True,True,True,1.0,1.0
+Mockito-10,1.0,"[1.0, 3.0, 5.0, 6.0]",True,True,True,1.0,0.7333333333333333
+Mockito-11,1.0,"[1.0, 10.0]",True,True,True,1.0,0.6
+Mockito-12,1.0,[1.0],True,True,True,1.0,1.0
+Mockito-13,1.0,[1.0],True,True,True,1.0,1.0
+Mockito-14,3.0,"[3.0, 8.0, 25.0]",False,True,True,0.3333333333333333,0.23444444444444443
+Mockito-15,1.0,[1.0],True,True,True,1.0,1.0
+Mockito-16,3.0,"[3.0, 7.0, 8.0, 32.0]",False,True,True,0.3333333333333333,0.27976190476190477
+Mockito-17,2.0,"[2.0, 3.0, 10.0, 13.0, 19.0]",False,True,True,0.5,0.40750337381916324
+Mockito-18,1.0,[1.0],True,True,True,1.0,1.0
+Mockito-19,1.0,"[1.0, 2.0, 3.0, 4.0, 16.0]",True,True,True,1.0,0.8625
+Mockito-2,1.0,"[1.0, 2.0]",True,True,True,1.0,1.0
+Mockito-20,2.0,[2.0],False,True,True,0.5,0.5
+Mockito-21,2.0,"[2.0, 3.0, 5.0]",False,True,True,0.5,0.5888888888888889
+Mockito-22,3.0,[3.0],False,True,True,0.3333333333333333,0.3333333333333333
+Mockito-23,1.0,"[1.0, 2.0, 3.0, 5.0, 6.0, 8.0]",True,True,True,1.0,0.8972222222222221
+Mockito-24,1.0,[1.0],True,True,True,1.0,1.0
+Mockito-25,1.0,"[1.0, 2.0, 3.0, 5.0]",True,True,True,1.0,0.95
+Mockito-26,2.0,[2.0],False,True,True,0.5,0.5
+Mockito-27,1.0,[1.0],True,True,True,1.0,1.0
+Mockito-28,2.0,[2.0],False,True,True,0.5,0.5
+Mockito-29,1.0,[1.0],True,True,True,1.0,1.0
+Mockito-3,1.0,"[1.0, 10.0]",True,True,True,1.0,0.6
+Mockito-30,2.0,"[2.0, 5.0]",False,True,True,0.5,0.45
+Mockito-31,3.0,[3.0],False,True,True,0.3333333333333333,0.3333333333333333
+Mockito-32,1.0,"[1.0, 4.0]",True,True,True,1.0,0.75
+Mockito-33,3.0,[3.0],False,True,True,0.3333333333333333,0.3333333333333333
+Mockito-34,1.0,[1.0],True,True,True,1.0,1.0
+Mockito-35,1.0,"[1.0, 2.0, 3.0]",True,True,True,1.0,1.0
+Mockito-36,1.0,"[1.0, 18.0]",True,True,True,1.0,0.5555555555555556
+Mockito-37,1.0,"[1.0, 5.0]",True,True,True,1.0,0.7
+Mockito-38,2.0,[2.0],False,True,True,0.5,0.5
+Mockito-4,2.0,"[2.0, 3.0, 5.0]",False,True,True,0.5,0.5888888888888889
+Mockito-5,3.0,[3.0],False,True,True,0.3333333333333333,0.3333333333333333
+Mockito-6,1.0,"[1.0, 2.0, 3.0, 4.0, 5.0, 6.0, 7.0, 8.0, 9.0, 10.0, 11.0, 12.0, 14.0, 15.0, 22.0, 43.0, 46.0, 48.0, 49.0, 52.0]",True,True,True,1.0,0.8216375835513132
+Mockito-7,9.0,[9.0],False,False,False,0.1111111111111111,0.1111111111111111
+Mockito-8,2.0,[2.0],False,True,True,0.5,0.5
+Mockito-9,1.0,[1.0],True,True,True,1.0,1.0
+Time-1,1.0,"[1.0, 2.0]",True,True,True,1.0,1.0
+Time-10,1.0,"[1.0, 15.0]",True,True,True,1.0,0.5666666666666667
+Time-11,2.0,[2.0],False,True,True,0.5,0.5
+Time-12,3.0,"[3.0, 5.0, 9.0, 11.0]",False,True,True,0.3333333333333333,0.35757575757575755
+Time-13,1.0,"[1.0, 2.0]",True,True,True,1.0,1.0
+Time-14,1.0,[1.0],True,True,True,1.0,1.0
+Time-15,1.0,[1.0],True,True,True,1.0,1.0
+Time-16,1.0,[1.0],True,True,True,1.0,1.0
+Time-17,1.0,[1.0],True,True,True,1.0,1.0
+Time-18,6.0,[6.0],False,False,False,0.16666666666666666,0.16666666666666666
+Time-19,3.0,[3.0],False,True,True,0.3333333333333333,0.3333333333333333
+Time-2,1.0,"[1.0, 3.0, 4.0]",True,True,True,1.0,0.8055555555555555
+Time-20,16.0,[16.0],False,False,False,0.0625,0.0625
+Time-21,1.0,[1.0],True,True,True,1.0,1.0
+Time-22,1.0,[1.0],True,True,True,1.0,1.0
+Time-23,12.0,[12.0],False,False,False,0.08333333333333333,0.08333333333333333
+Time-24,3.0,[3.0],False,True,True,0.3333333333333333,0.3333333333333333
+Time-25,3.0,[3.0],False,True,True,0.3333333333333333,0.3333333333333333
+Time-26,1.0,"[1.0, 12.0, 17.0, 18.0, 23.0, 26.0, 27.0]",True,True,True,1.0,0.3246827530714999
+Time-27,9.0,[9.0],False,False,False,0.1111111111111111,0.1111111111111111
+Time-3,1.0,"[1.0, 2.0, 3.0, 4.0, 5.0, 6.0, 26.0, 29.0, 34.0, 38.0]",True,True,True,1.0,0.707295661528607
+Time-4,1.0,[1.0],True,True,True,1.0,1.0
+Time-5,1.0,[1.0],True,True,True,1.0,1.0
+Time-6,1.0,"[1.0, 8.0, 32.0]",True,True,True,1.0,0.4479166666666667
+Time-7,1.0,[1.0],True,True,True,1.0,1.0
+Time-8,5.0,[5.0],False,False,True,0.2,0.2
+Time-9,5.0,"[5.0, 24.0]",False,False,True,0.2,0.14166666666666666

@@ -1,0 +1,53 @@
+{
+  "expected_bugs": 395,
+  "processed_bugs": 395,
+  "complete": true,
+  "missing_bug_keys": [],
+  "tie_policy": "average_rank",
+  "unreturned_candidates": {
+    "line": "ranked_with_fail_coverage_and_tool_view_auxiliary",
+    "method": "official_native_method_rank_then_missing_candidates_bottom_tie"
+  },
+  "line_auxiliary_scoring": true,
+  "method_policy": "exclude_virtual_candidates_and_targets_v1",
+  "inference_granularity": "method",
+  "line": {
+    "evaluated_bugs": 0,
+    "mfr": null,
+    "mar": null,
+    "top1_count": null,
+    "top3_count": null,
+    "top5_count": null,
+    "top10_count": null,
+    "top30_count": null,
+    "top50_count": null,
+    "status": "not_run"
+  },
+  "method": {
+    "evaluated_bugs": 386,
+    "mfr": 179.92746113989637,
+    "mar": 268.76645077720207,
+    "top1_count": 123,
+    "top3_count": 171,
+    "top5_count": 186,
+    "top10_count": 195,
+    "top30_count": 215,
+    "top50_count": 228,
+    "status": "evaluated"
+  },
+  "method_not_applicable_bug_keys": [
+    "Chart-23",
+    "Closure-28",
+    "Lang-23",
+    "Lang-25",
+    "Lang-56",
+    "Math-104",
+    "Math-12",
+    "Mockito-26",
+    "Time-11"
+  ],
+  "run_identity": "a793c356beb5176146767e99231b290f6b7b105c5a081898360b3683650e7399",
+  "algorithm": "AutoFL7B",
+  "model": "Qwen/Qwen2.5-7B-Instruct-1M",
+  "evaluation_scope": "full_395"
+}

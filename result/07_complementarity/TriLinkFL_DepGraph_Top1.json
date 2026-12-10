@@ -1,0 +1,3719 @@
+{
+  "budget": 1,
+  "summary": {
+    "TriLinkFL_only": 38,
+    "DepGraph_only": 46,
+    "both": 137,
+    "union": 221,
+    "neither": 165
+  },
+  "hit_bug_sets": {
+    "TriLinkFL_only": [
+      "Chart-15",
+      "Closure-1",
+      "Closure-116",
+      "Closure-127",
+      "Closure-16",
+      "Closure-17",
+      "Closure-24",
+      "Closure-27",
+      "Closure-35",
+      "Closure-38",
+      "Closure-40",
+      "Closure-45",
+      "Closure-6",
+      "Closure-7",
+      "Closure-77",
+      "Closure-88",
+      "Lang-13",
+      "Lang-38",
+      "Lang-43",
+      "Lang-50",
+      "Lang-60",
+      "Math-14",
+      "Math-37",
+      "Math-39",
+      "Math-4",
+      "Math-62",
+      "Math-63",
+      "Math-65",
+      "Math-70",
+      "Math-75",
+      "Math-77",
+      "Math-80",
+      "Math-9",
+      "Mockito-23",
+      "Time-1",
+      "Time-10",
+      "Time-16",
+      "Time-2"
+    ],
+    "DepGraph_only": [
+      "Chart-12",
+      "Chart-13",
+      "Chart-17",
+      "Chart-2",
+      "Chart-21",
+      "Closure-123",
+      "Closure-126",
+      "Closure-21",
+      "Closure-3",
+      "Closure-53",
+      "Closure-74",
+      "Lang-1",
+      "Lang-18",
+      "Lang-52",
+      "Lang-61",
+      "Math-101",
+      "Math-103",
+      "Math-15",
+      "Math-16",
+      "Math-19",
+      "Math-25",
+      "Math-27",
+      "Math-30",
+      "Math-33",
+      "Math-38",
+      "Math-5",
+      "Math-54",
+      "Math-57",
+      "Math-60",
+      "Math-66",
+      "Math-68",
+      "Math-71",
+      "Math-78",
+      "Math-84",
+      "Math-92",
+      "Math-95",
+      "Mockito-10",
+      "Mockito-18",
+      "Mockito-19",
+      "Mockito-24",
+      "Mockito-25",
+      "Mockito-37",
+      "Mockito-4",
+      "Mockito-6",
+      "Time-12",
+      "Time-8"
+    ],
+    "both": [
+      "Chart-10",
+      "Chart-11",
+      "Chart-14",
+      "Chart-16",
+      "Chart-18",
+      "Chart-19",
+      "Chart-22",
+      "Chart-24",
+      "Chart-25",
+      "Chart-3",
+      "Chart-5",
+      "Chart-7",
+      "Chart-9",
+      "Closure-104",
+      "Closure-105",
+      "Closure-108",
+      "Closure-110",
+      "Closure-113",
+      "Closure-121",
+      "Closure-122",
+      "Closure-128",
+      "Closure-132",
+      "Closure-20",
+      "Closure-22",
+      "Closure-23",
+      "Closure-25",
+      "Closure-39",
+      "Closure-50",
+      "Closure-57",
+      "Closure-58",
+      "Closure-62",
+      "Closure-63",
+      "Closure-68",
+      "Closure-71",
+      "Closure-75",
+      "Closure-76",
+      "Closure-78",
+      "Closure-8",
+      "Closure-80",
+      "Closure-85",
+      "Closure-9",
+      "Closure-91",
+      "Closure-92",
+      "Closure-93",
+      "Closure-94",
+      "Closure-97",
+      "Closure-99",
+      "Lang-11",
+      "Lang-12",
+      "Lang-14",
+      "Lang-16",
+      "Lang-19",
+      "Lang-2",
+      "Lang-20",
+      "Lang-21",
+      "Lang-24",
+      "Lang-27",
+      "Lang-28",
+      "Lang-29",
+      "Lang-3",
+      "Lang-30",
+      "Lang-31",
+      "Lang-33",
+      "Lang-35",
+      "Lang-36",
+      "Lang-37",
+      "Lang-39",
+      "Lang-4",
+      "Lang-40",
+      "Lang-44",
+      "Lang-45",
+      "Lang-46",
+      "Lang-47",
+      "Lang-48",
+      "Lang-49",
+      "Lang-5",
+      "Lang-51",
+      "Lang-53",
+      "Lang-54",
+      "Lang-57",
+      "Lang-58",
+      "Lang-59",
+      "Lang-62",
+      "Lang-63",
+      "Lang-64",
+      "Lang-65",
+      "Lang-7",
+      "Math-1",
+      "Math-100",
+      "Math-102",
+      "Math-106",
+      "Math-21",
+      "Math-23",
+      "Math-24",
+      "Math-26",
+      "Math-28",
+      "Math-29",
+      "Math-3",
+      "Math-36",
+      "Math-40",
+      "Math-41",
+      "Math-45",
+      "Math-46",
+      "Math-47",
+      "Math-48",
+      "Math-49",
+      "Math-50",
+      "Math-51",
+      "Math-52",
+      "Math-55",
+      "Math-56",
+      "Math-59",
+      "Math-6",
+      "Math-61",
+      "Math-69",
+      "Math-72",
+      "Math-73",
+      "Math-76",
+      "Math-8",
+      "Math-81",
+      "Math-82",
+      "Math-86",
+      "Math-89",
+      "Math-90",
+      "Math-91",
+      "Math-93",
+      "Math-94",
+      "Math-98",
+      "Math-99",
+      "Mockito-11",
+      "Mockito-12",
+      "Mockito-21",
+      "Mockito-27",
+      "Mockito-3",
+      "Time-15",
+      "Time-17",
+      "Time-4"
+    ],
+    "union": [
+      "Chart-10",
+      "Chart-11",
+      "Chart-12",
+      "Chart-13",
+      "Chart-14",
+      "Chart-15",
+      "Chart-16",
+      "Chart-17",
+      "Chart-18",
+      "Chart-19",
+      "Chart-2",
+      "Chart-21",
+      "Chart-22",
+      "Chart-24",
+      "Chart-25",
+      "Chart-3",
+      "Chart-5",
+      "Chart-7",
+      "Chart-9",
+      "Closure-1",
+      "Closure-104",
+      "Closure-105",
+      "Closure-108",
+      "Closure-110",
+      "Closure-113",
+      "Closure-116",
+      "Closure-121",
+      "Closure-122",
+      "Closure-123",
+      "Closure-126",
+      "Closure-127",
+      "Closure-128",
+      "Closure-132",
+      "Closure-16",
+      "Closure-17",
+      "Closure-20",
+      "Closure-21",
+      "Closure-22",
+      "Closure-23",
+      "Closure-24",
+      "Closure-25",
+      "Closure-27",
+      "Closure-3",
+      "Closure-35",
+      "Closure-38",
+      "Closure-39",
+      "Closure-40",
+      "Closure-45",
+      "Closure-50",
+      "Closure-53",
+      "Closure-57",
+      "Closure-58",
+      "Closure-6",
+      "Closure-62",
+      "Closure-63",
+      "Closure-68",
+      "Closure-7",
+      "Closure-71",
+      "Closure-74",
+      "Closure-75",
+      "Closure-76",
+      "Closure-77",
+      "Closure-78",
+      "Closure-8",
+      "Closure-80",
+      "Closure-85",
+      "Closure-88",
+      "Closure-9",
+      "Closure-91",
+      "Closure-92",
+      "Closure-93",
+      "Closure-94",
+      "Closure-97",
+      "Closure-99",
+      "Lang-1",
+      "Lang-11",
+      "Lang-12",
+      "Lang-13",
+      "Lang-14",
+      "Lang-16",
+      "Lang-18",
+      "Lang-19",
+      "Lang-2",
+      "Lang-20",
+      "Lang-21",
+      "Lang-24",
+      "Lang-27",
+      "Lang-28",
+      "Lang-29",
+      "Lang-3",
+      "Lang-30",
+      "Lang-31",
+      "Lang-33",
+      "Lang-35",
+      "Lang-36",
+      "Lang-37",
+      "Lang-38",
+      "Lang-39",
+      "Lang-4",
+      "Lang-40",
+      "Lang-43",
+      "Lang-44",
+      "Lang-45",
+      "Lang-46",
+      "Lang-47",
+      "Lang-48",
+      "Lang-49",
+      "Lang-5",
+      "Lang-50",
+      "Lang-51",
+      "Lang-52",
+      "Lang-53",
+      "Lang-54",
+      "Lang-57",
+      "Lang-58",
+      "Lang-59",
+      "Lang-60",
+      "Lang-61",
+      "Lang-62",
+      "Lang-63",
+      "Lang-64",
+      "Lang-65",
+      "Lang-7",
+      "Math-1",
+      "Math-100",
+      "Math-101",
+      "Math-102",
+      "Math-103",
+      "Math-106",
+      "Math-14",
+      "Math-15",
+      "Math-16",
+      "Math-19",
+      "Math-21",
+      "Math-23",
+      "Math-24",
+      "Math-25",
+      "Math-26",
+      "Math-27",
+      "Math-28",
+      "Math-29",
+      "Math-3",
+      "Math-30",
+      "Math-33",
+      "Math-36",
+      "Math-37",
+      "Math-38",
+      "Math-39",
+      "Math-4",
+      "Math-40",
+      "Math-41",
+      "Math-45",
+      "Math-46",
+      "Math-47",
+      "Math-48",
+      "Math-49",
+      "Math-5",
+      "Math-50",
+      "Math-51",
+      "Math-52",
+      "Math-54",
+      "Math-55",
+      "Math-56",
+      "Math-57",
+      "Math-59",
+      "Math-6",
+      "Math-60",
+      "Math-61",
+      "Math-62",
+      "Math-63",
+      "Math-65",
+      "Math-66",
+      "Math-68",
+      "Math-69",
+      "Math-70",
+      "Math-71",
+      "Math-72",
+      "Math-73",
+      "Math-75",
+      "Math-76",
+      "Math-77",
+      "Math-78",
+      "Math-8",
+      "Math-80",
+      "Math-81",
+      "Math-82",
+      "Math-84",
+      "Math-86",
+      "Math-89",
+      "Math-9",
+      "Math-90",
+      "Math-91",
+      "Math-92",
+      "Math-93",
+      "Math-94",
+      "Math-95",
+      "Math-98",
+      "Math-99",
+      "Mockito-10",
+      "Mockito-11",
+      "Mockito-12",
+      "Mockito-18",
+      "Mockito-19",
+      "Mockito-21",
+      "Mockito-23",
+      "Mockito-24",
+      "Mockito-25",
+      "Mockito-27",
+      "Mockito-3",
+      "Mockito-37",
+      "Mockito-4",
+      "Mockito-6",
+      "Time-1",
+      "Time-10",
+      "Time-12",
+      "Time-15",
+      "Time-16",
+      "Time-17",
+      "Time-2",
+      "Time-4",
+      "Time-8"
+    ],
+    "neither": [
+      "Chart-1",
+      "Chart-20",
+      "Chart-26",
+      "Chart-4",
+      "Chart-6",
+      "Chart-8",
+      "Closure-10",
+      "Closure-100",
+      "Closure-101",
+      "Closure-102",
+      "Closure-103",
+      "Closure-106",
+      "Closure-107",
+      "Closure-109",
+      "Closure-11",
+      "Closure-111",
+      "Closure-112",
+      "Closure-114",
+      "Closure-115",
+      "Closure-117",
+      "Closure-118",
+      "Closure-119",
+      "Closure-12",
+      "Closure-120",
+      "Closure-124",
+      "Closure-125",
+      "Closure-129",
+      "Closure-13",
+      "Closure-130",
+      "Closure-131",
+      "Closure-133",
+      "Closure-14",
+      "Closure-15",
+      "Closure-18",
+      "Closure-19",
+      "Closure-2",
+      "Closure-26",
+      "Closure-29",
+      "Closure-30",
+      "Closure-31",
+      "Closure-32",
+      "Closure-33",
+      "Closure-34",
+      "Closure-36",
+      "Closure-37",
+      "Closure-4",
+      "Closure-41",
+      "Closure-42",
+      "Closure-43",
+      "Closure-44",
+      "Closure-46",
+      "Closure-47",
+      "Closure-48",
+      "Closure-49",
+      "Closure-5",
+      "Closure-51",
+      "Closure-52",
+      "Closure-54",
+      "Closure-55",
+      "Closure-56",
+      "Closure-59",
+      "Closure-60",
+      "Closure-61",
+      "Closure-64",
+      "Closure-65",
+      "Closure-66",
+      "Closure-67",
+      "Closure-69",
+      "Closure-70",
+      "Closure-72",
+      "Closure-73",
+      "Closure-79",
+      "Closure-81",
+      "Closure-82",
+      "Closure-83",
+      "Closure-84",
+      "Closure-86",
+      "Closure-87",
+      "Closure-89",
+      "Closure-90",
+      "Closure-95",
+      "Closure-96",
+      "Closure-98",
+      "Lang-10",
+      "Lang-15",
+      "Lang-17",
+      "Lang-22",
+      "Lang-26",
+      "Lang-32",
+      "Lang-34",
+      "Lang-41",
+      "Lang-42",
+      "Lang-55",
+      "Lang-6",
+      "Lang-8",
+      "Lang-9",
+      "Math-10",
+      "Math-105",
+      "Math-11",
+      "Math-13",
+      "Math-17",
+      "Math-18",
+      "Math-2",
+      "Math-20",
+      "Math-22",
+      "Math-31",
+      "Math-32",
+      "Math-34",
+      "Math-35",
+      "Math-42",
+      "Math-43",
+      "Math-44",
+      "Math-53",
+      "Math-58",
+      "Math-64",
+      "Math-67",
+      "Math-7",
+      "Math-74",
+      "Math-79",
+      "Math-83",
+      "Math-85",
+      "Math-87",
+      "Math-88",
+      "Math-96",
+      "Math-97",
+      "Mockito-1",
+      "Mockito-13",
+      "Mockito-14",
+      "Mockito-15",
+      "Mockito-16",
+      "Mockito-17",
+      "Mockito-2",
+      "Mockito-20",
+      "Mockito-22",
+      "Mockito-28",
+      "Mockito-29",
+      "Mockito-30",
+      "Mockito-31",
+      "Mockito-32",
+      "Mockito-33",
+      "Mockito-34",
+      "Mockito-35",
+      "Mockito-36",
+      "Mockito-38",
+      "Mockito-5",
+      "Mockito-7",
+      "Mockito-8",
+      "Mockito-9",
+      "Time-13",
+      "Time-14",
+      "Time-18",
+      "Time-19",
+      "Time-20",
+      "Time-21",
+      "Time-22",
+      "Time-23",
+      "Time-24",
+      "Time-25",
+      "Time-26",
+      "Time-27",
+      "Time-3",
+      "Time-5",
+      "Time-6",
+      "Time-7",
+      "Time-9"
+    ]
+  },
+  "per_bug": [
+    {
+      "bug_key": "Chart-1",
+      "TriLinkFL_first_rank": 3.0,
+      "DepGraph_first_rank": 2.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Chart-10",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Chart-11",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Chart-12",
+      "TriLinkFL_first_rank": 3.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": true,
+      "category": "DepGraph_only"
+    },
+    {
+      "bug_key": "Chart-13",
+      "TriLinkFL_first_rank": 3.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": true,
+      "category": "DepGraph_only"
+    },
+    {
+      "bug_key": "Chart-14",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Chart-15",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 3.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": false,
+      "category": "TriLinkFL_only"
+    },
+    {
+      "bug_key": "Chart-16",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Chart-17",
+      "TriLinkFL_first_rank": 6.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": true,
+      "category": "DepGraph_only"
+    },
+    {
+      "bug_key": "Chart-18",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Chart-19",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Chart-2",
+      "TriLinkFL_first_rank": 15.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": true,
+      "category": "DepGraph_only"
+    },
+    {
+      "bug_key": "Chart-20",
+      "TriLinkFL_first_rank": 5.0,
+      "DepGraph_first_rank": 4.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Chart-21",
+      "TriLinkFL_first_rank": 2.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": true,
+      "category": "DepGraph_only"
+    },
+    {
+      "bug_key": "Chart-22",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Chart-24",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Chart-25",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Chart-26",
+      "TriLinkFL_first_rank": 34.0,
+      "DepGraph_first_rank": 49.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Chart-3",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Chart-4",
+      "TriLinkFL_first_rank": 10.0,
+      "DepGraph_first_rank": 15.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Chart-5",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Chart-6",
+      "TriLinkFL_first_rank": 12.0,
+      "DepGraph_first_rank": 3.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Chart-7",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Chart-8",
+      "TriLinkFL_first_rank": 4.0,
+      "DepGraph_first_rank": 5.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Chart-9",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Closure-1",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 14.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": false,
+      "category": "TriLinkFL_only"
+    },
+    {
+      "bug_key": "Closure-10",
+      "TriLinkFL_first_rank": 20.0,
+      "DepGraph_first_rank": 17.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Closure-100",
+      "TriLinkFL_first_rank": 2.0,
+      "DepGraph_first_rank": 2.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Closure-101",
+      "TriLinkFL_first_rank": 41.0,
+      "DepGraph_first_rank": 3.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Closure-102",
+      "TriLinkFL_first_rank": 631.0,
+      "DepGraph_first_rank": 177.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Closure-103",
+      "TriLinkFL_first_rank": 11.0,
+      "DepGraph_first_rank": 49.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Closure-104",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Closure-105",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Closure-106",
+      "TriLinkFL_first_rank": 22.0,
+      "DepGraph_first_rank": 31.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Closure-107",
+      "TriLinkFL_first_rank": 46.0,
+      "DepGraph_first_rank": 4.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Closure-108",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Closure-109",
+      "TriLinkFL_first_rank": 7.0,
+      "DepGraph_first_rank": 33.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Closure-11",
+      "TriLinkFL_first_rank": 61.0,
+      "DepGraph_first_rank": 19.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Closure-110",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Closure-111",
+      "TriLinkFL_first_rank": 146.0,
+      "DepGraph_first_rank": 1055.5,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Closure-112",
+      "TriLinkFL_first_rank": 12.0,
+      "DepGraph_first_rank": 5.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Closure-113",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Closure-114",
+      "TriLinkFL_first_rank": 83.0,
+      "DepGraph_first_rank": 22.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Closure-115",
+      "TriLinkFL_first_rank": 7.0,
+      "DepGraph_first_rank": 5.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Closure-116",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 5.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": false,
+      "category": "TriLinkFL_only"
+    },
+    {
+      "bug_key": "Closure-117",
+      "TriLinkFL_first_rank": 4.0,
+      "DepGraph_first_rank": 19.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Closure-118",
+      "TriLinkFL_first_rank": 13.0,
+      "DepGraph_first_rank": 1089.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Closure-119",
+      "TriLinkFL_first_rank": 88.0,
+      "DepGraph_first_rank": 11.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Closure-12",
+      "TriLinkFL_first_rank": 567.0,
+      "DepGraph_first_rank": 54.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Closure-120",
+      "TriLinkFL_first_rank": 35.0,
+      "DepGraph_first_rank": 118.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Closure-121",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Closure-122",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Closure-123",
+      "TriLinkFL_first_rank": 4.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": true,
+      "category": "DepGraph_only"
+    },
+    {
+      "bug_key": "Closure-124",
+      "TriLinkFL_first_rank": 2.0,
+      "DepGraph_first_rank": 2.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Closure-125",
+      "TriLinkFL_first_rank": 5.0,
+      "DepGraph_first_rank": 14.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Closure-126",
+      "TriLinkFL_first_rank": 9.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": true,
+      "category": "DepGraph_only"
+    },
+    {
+      "bug_key": "Closure-127",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 2.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": false,
+      "category": "TriLinkFL_only"
+    },
+    {
+      "bug_key": "Closure-128",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Closure-129",
+      "TriLinkFL_first_rank": 191.0,
+      "DepGraph_first_rank": 3490.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Closure-13",
+      "TriLinkFL_first_rank": 174.0,
+      "DepGraph_first_rank": 113.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Closure-130",
+      "TriLinkFL_first_rank": 3.0,
+      "DepGraph_first_rank": 2.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Closure-131",
+      "TriLinkFL_first_rank": 305.0,
+      "DepGraph_first_rank": 44.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Closure-132",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Closure-133",
+      "TriLinkFL_first_rank": 30.0,
+      "DepGraph_first_rank": 15.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Closure-14",
+      "TriLinkFL_first_rank": 10.0,
+      "DepGraph_first_rank": 7.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Closure-15",
+      "TriLinkFL_first_rank": 20.0,
+      "DepGraph_first_rank": 63.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Closure-16",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 2.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": false,
+      "category": "TriLinkFL_only"
+    },
+    {
+      "bug_key": "Closure-17",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 95.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": false,
+      "category": "TriLinkFL_only"
+    },
+    {
+      "bug_key": "Closure-18",
+      "TriLinkFL_first_rank": 29.0,
+      "DepGraph_first_rank": 166.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Closure-19",
+      "TriLinkFL_first_rank": 4.0,
+      "DepGraph_first_rank": 95.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Closure-2",
+      "TriLinkFL_first_rank": 4.0,
+      "DepGraph_first_rank": 11.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Closure-20",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Closure-21",
+      "TriLinkFL_first_rank": 2.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": true,
+      "category": "DepGraph_only"
+    },
+    {
+      "bug_key": "Closure-22",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Closure-23",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Closure-24",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 2.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": false,
+      "category": "TriLinkFL_only"
+    },
+    {
+      "bug_key": "Closure-25",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Closure-26",
+      "TriLinkFL_first_rank": 26.0,
+      "DepGraph_first_rank": 38.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Closure-27",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 2.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": false,
+      "category": "TriLinkFL_only"
+    },
+    {
+      "bug_key": "Closure-29",
+      "TriLinkFL_first_rank": 4.0,
+      "DepGraph_first_rank": 5.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Closure-3",
+      "TriLinkFL_first_rank": 44.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": true,
+      "category": "DepGraph_only"
+    },
+    {
+      "bug_key": "Closure-30",
+      "TriLinkFL_first_rank": 12.0,
+      "DepGraph_first_rank": 36.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Closure-31",
+      "TriLinkFL_first_rank": 54.0,
+      "DepGraph_first_rank": 140.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Closure-32",
+      "TriLinkFL_first_rank": 3.0,
+      "DepGraph_first_rank": 2.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Closure-33",
+      "TriLinkFL_first_rank": 9.0,
+      "DepGraph_first_rank": 8.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Closure-34",
+      "TriLinkFL_first_rank": 7.0,
+      "DepGraph_first_rank": 2.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Closure-35",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 8.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": false,
+      "category": "TriLinkFL_only"
+    },
+    {
+      "bug_key": "Closure-36",
+      "TriLinkFL_first_rank": 25.0,
+      "DepGraph_first_rank": 50.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Closure-37",
+      "TriLinkFL_first_rank": 52.0,
+      "DepGraph_first_rank": 733.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Closure-38",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 7.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": false,
+      "category": "TriLinkFL_only"
+    },
+    {
+      "bug_key": "Closure-39",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Closure-4",
+      "TriLinkFL_first_rank": 271.0,
+      "DepGraph_first_rank": 119.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Closure-40",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 16.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": false,
+      "category": "TriLinkFL_only"
+    },
+    {
+      "bug_key": "Closure-41",
+      "TriLinkFL_first_rank": 3.0,
+      "DepGraph_first_rank": 12.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Closure-42",
+      "TriLinkFL_first_rank": 134.0,
+      "DepGraph_first_rank": 33.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Closure-43",
+      "TriLinkFL_first_rank": 55.0,
+      "DepGraph_first_rank": 1055.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Closure-44",
+      "TriLinkFL_first_rank": 49.0,
+      "DepGraph_first_rank": 34.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Closure-45",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 4.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": false,
+      "category": "TriLinkFL_only"
+    },
+    {
+      "bug_key": "Closure-46",
+      "TriLinkFL_first_rank": 3.0,
+      "DepGraph_first_rank": 3.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Closure-47",
+      "TriLinkFL_first_rank": 18.0,
+      "DepGraph_first_rank": 37.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Closure-48",
+      "TriLinkFL_first_rank": 95.0,
+      "DepGraph_first_rank": 3352.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Closure-49",
+      "TriLinkFL_first_rank": 94.0,
+      "DepGraph_first_rank": 44.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Closure-5",
+      "TriLinkFL_first_rank": 3.0,
+      "DepGraph_first_rank": 3.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Closure-50",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Closure-51",
+      "TriLinkFL_first_rank": 23.0,
+      "DepGraph_first_rank": 12.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Closure-52",
+      "TriLinkFL_first_rank": 2.0,
+      "DepGraph_first_rank": 2.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Closure-53",
+      "TriLinkFL_first_rank": 5.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": true,
+      "category": "DepGraph_only"
+    },
+    {
+      "bug_key": "Closure-54",
+      "TriLinkFL_first_rank": 7.0,
+      "DepGraph_first_rank": 19.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Closure-55",
+      "TriLinkFL_first_rank": 14.0,
+      "DepGraph_first_rank": 16.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Closure-56",
+      "TriLinkFL_first_rank": 6.0,
+      "DepGraph_first_rank": 2.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Closure-57",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Closure-58",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Closure-59",
+      "TriLinkFL_first_rank": 66.0,
+      "DepGraph_first_rank": 236.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Closure-6",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 29.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": false,
+      "category": "TriLinkFL_only"
+    },
+    {
+      "bug_key": "Closure-60",
+      "TriLinkFL_first_rank": 22.0,
+      "DepGraph_first_rank": 3.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Closure-61",
+      "TriLinkFL_first_rank": 5.0,
+      "DepGraph_first_rank": 19.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Closure-62",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Closure-63",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Closure-64",
+      "TriLinkFL_first_rank": 171.0,
+      "DepGraph_first_rank": 12.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Closure-65",
+      "TriLinkFL_first_rank": 3.0,
+      "DepGraph_first_rank": 5.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Closure-66",
+      "TriLinkFL_first_rank": 331.0,
+      "DepGraph_first_rank": 16.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Closure-67",
+      "TriLinkFL_first_rank": 5.0,
+      "DepGraph_first_rank": 7.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Closure-68",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Closure-69",
+      "TriLinkFL_first_rank": 5.0,
+      "DepGraph_first_rank": 21.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Closure-7",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 12.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": false,
+      "category": "TriLinkFL_only"
+    },
+    {
+      "bug_key": "Closure-70",
+      "TriLinkFL_first_rank": 27.0,
+      "DepGraph_first_rank": 696.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Closure-71",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Closure-72",
+      "TriLinkFL_first_rank": 271.0,
+      "DepGraph_first_rank": 172.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Closure-73",
+      "TriLinkFL_first_rank": 8.0,
+      "DepGraph_first_rank": 3.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Closure-74",
+      "TriLinkFL_first_rank": 3.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": true,
+      "category": "DepGraph_only"
+    },
+    {
+      "bug_key": "Closure-75",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Closure-76",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Closure-77",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 4.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": false,
+      "category": "TriLinkFL_only"
+    },
+    {
+      "bug_key": "Closure-78",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Closure-79",
+      "TriLinkFL_first_rank": 8.0,
+      "DepGraph_first_rank": 7.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Closure-8",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Closure-80",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Closure-81",
+      "TriLinkFL_first_rank": 8.0,
+      "DepGraph_first_rank": 75.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Closure-82",
+      "TriLinkFL_first_rank": 373.0,
+      "DepGraph_first_rank": 271.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Closure-83",
+      "TriLinkFL_first_rank": 17.0,
+      "DepGraph_first_rank": 248.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Closure-84",
+      "TriLinkFL_first_rank": 12.0,
+      "DepGraph_first_rank": 671.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Closure-85",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Closure-86",
+      "TriLinkFL_first_rank": 11.0,
+      "DepGraph_first_rank": 13.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Closure-87",
+      "TriLinkFL_first_rank": 3.0,
+      "DepGraph_first_rank": 5.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Closure-88",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 4.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": false,
+      "category": "TriLinkFL_only"
+    },
+    {
+      "bug_key": "Closure-89",
+      "TriLinkFL_first_rank": 9.0,
+      "DepGraph_first_rank": 5.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Closure-9",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Closure-90",
+      "TriLinkFL_first_rank": 4.0,
+      "DepGraph_first_rank": 18.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Closure-91",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Closure-92",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Closure-93",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Closure-94",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Closure-95",
+      "TriLinkFL_first_rank": 53.0,
+      "DepGraph_first_rank": 33.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Closure-96",
+      "TriLinkFL_first_rank": 27.0,
+      "DepGraph_first_rank": 2.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Closure-97",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Closure-98",
+      "TriLinkFL_first_rank": 12.0,
+      "DepGraph_first_rank": 26.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Closure-99",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Lang-1",
+      "TriLinkFL_first_rank": 2.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": true,
+      "category": "DepGraph_only"
+    },
+    {
+      "bug_key": "Lang-10",
+      "TriLinkFL_first_rank": 7.0,
+      "DepGraph_first_rank": 15.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Lang-11",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Lang-12",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Lang-13",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 5.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": false,
+      "category": "TriLinkFL_only"
+    },
+    {
+      "bug_key": "Lang-14",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Lang-15",
+      "TriLinkFL_first_rank": 7.0,
+      "DepGraph_first_rank": 2.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Lang-16",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Lang-17",
+      "TriLinkFL_first_rank": 4.0,
+      "DepGraph_first_rank": 396.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Lang-18",
+      "TriLinkFL_first_rank": 7.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": true,
+      "category": "DepGraph_only"
+    },
+    {
+      "bug_key": "Lang-19",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Lang-2",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Lang-20",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Lang-21",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Lang-22",
+      "TriLinkFL_first_rank": 3.0,
+      "DepGraph_first_rank": 3.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Lang-24",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Lang-26",
+      "TriLinkFL_first_rank": 5.0,
+      "DepGraph_first_rank": 5.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Lang-27",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Lang-28",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Lang-29",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Lang-3",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Lang-30",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Lang-31",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Lang-32",
+      "TriLinkFL_first_rank": 9.0,
+      "DepGraph_first_rank": 7.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Lang-33",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Lang-34",
+      "TriLinkFL_first_rank": 25.0,
+      "DepGraph_first_rank": 45.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Lang-35",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Lang-36",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Lang-37",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Lang-38",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 3.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": false,
+      "category": "TriLinkFL_only"
+    },
+    {
+      "bug_key": "Lang-39",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Lang-4",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Lang-40",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Lang-41",
+      "TriLinkFL_first_rank": 2.0,
+      "DepGraph_first_rank": 2.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Lang-42",
+      "TriLinkFL_first_rank": 3.0,
+      "DepGraph_first_rank": 2.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Lang-43",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 2.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": false,
+      "category": "TriLinkFL_only"
+    },
+    {
+      "bug_key": "Lang-44",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Lang-45",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Lang-46",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Lang-47",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Lang-48",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Lang-49",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Lang-5",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Lang-50",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 2.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": false,
+      "category": "TriLinkFL_only"
+    },
+    {
+      "bug_key": "Lang-51",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Lang-52",
+      "TriLinkFL_first_rank": 3.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": true,
+      "category": "DepGraph_only"
+    },
+    {
+      "bug_key": "Lang-53",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Lang-54",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Lang-55",
+      "TriLinkFL_first_rank": 2.0,
+      "DepGraph_first_rank": 3.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Lang-57",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Lang-58",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Lang-59",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Lang-6",
+      "TriLinkFL_first_rank": 5.0,
+      "DepGraph_first_rank": 5.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Lang-60",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 2.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": false,
+      "category": "TriLinkFL_only"
+    },
+    {
+      "bug_key": "Lang-61",
+      "TriLinkFL_first_rank": 3.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": true,
+      "category": "DepGraph_only"
+    },
+    {
+      "bug_key": "Lang-62",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Lang-63",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Lang-64",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Lang-65",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Lang-7",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Lang-8",
+      "TriLinkFL_first_rank": 9.0,
+      "DepGraph_first_rank": 7.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Lang-9",
+      "TriLinkFL_first_rank": 14.0,
+      "DepGraph_first_rank": 7.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Math-1",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Math-10",
+      "TriLinkFL_first_rank": 2.0,
+      "DepGraph_first_rank": 4.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Math-100",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Math-101",
+      "TriLinkFL_first_rank": 2.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": true,
+      "category": "DepGraph_only"
+    },
+    {
+      "bug_key": "Math-102",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Math-103",
+      "TriLinkFL_first_rank": 3.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": true,
+      "category": "DepGraph_only"
+    },
+    {
+      "bug_key": "Math-105",
+      "TriLinkFL_first_rank": 2.0,
+      "DepGraph_first_rank": 2.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Math-106",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Math-11",
+      "TriLinkFL_first_rank": 8.0,
+      "DepGraph_first_rank": 3.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Math-13",
+      "TriLinkFL_first_rank": 3.0,
+      "DepGraph_first_rank": 1037.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Math-14",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 59.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": false,
+      "category": "TriLinkFL_only"
+    },
+    {
+      "bug_key": "Math-15",
+      "TriLinkFL_first_rank": 22.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": true,
+      "category": "DepGraph_only"
+    },
+    {
+      "bug_key": "Math-16",
+      "TriLinkFL_first_rank": 6.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": true,
+      "category": "DepGraph_only"
+    },
+    {
+      "bug_key": "Math-17",
+      "TriLinkFL_first_rank": 43.0,
+      "DepGraph_first_rank": 17.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Math-18",
+      "TriLinkFL_first_rank": 4.0,
+      "DepGraph_first_rank": 6.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Math-19",
+      "TriLinkFL_first_rank": 8.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": true,
+      "category": "DepGraph_only"
+    },
+    {
+      "bug_key": "Math-2",
+      "TriLinkFL_first_rank": 3.0,
+      "DepGraph_first_rank": 8.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Math-20",
+      "TriLinkFL_first_rank": 67.0,
+      "DepGraph_first_rank": 49.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Math-21",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Math-22",
+      "TriLinkFL_first_rank": 3.0,
+      "DepGraph_first_rank": 2.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Math-23",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Math-24",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Math-25",
+      "TriLinkFL_first_rank": 2.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": true,
+      "category": "DepGraph_only"
+    },
+    {
+      "bug_key": "Math-26",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Math-27",
+      "TriLinkFL_first_rank": 2.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": true,
+      "category": "DepGraph_only"
+    },
+    {
+      "bug_key": "Math-28",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Math-29",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Math-3",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Math-30",
+      "TriLinkFL_first_rank": 3.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": true,
+      "category": "DepGraph_only"
+    },
+    {
+      "bug_key": "Math-31",
+      "TriLinkFL_first_rank": 22.0,
+      "DepGraph_first_rank": 10.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Math-32",
+      "TriLinkFL_first_rank": 10.0,
+      "DepGraph_first_rank": 2.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Math-33",
+      "TriLinkFL_first_rank": 5.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": true,
+      "category": "DepGraph_only"
+    },
+    {
+      "bug_key": "Math-34",
+      "TriLinkFL_first_rank": 6.0,
+      "DepGraph_first_rank": 3.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Math-35",
+      "TriLinkFL_first_rank": 3.0,
+      "DepGraph_first_rank": 3.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Math-36",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Math-37",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 3.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": false,
+      "category": "TriLinkFL_only"
+    },
+    {
+      "bug_key": "Math-38",
+      "TriLinkFL_first_rank": 3.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": true,
+      "category": "DepGraph_only"
+    },
+    {
+      "bug_key": "Math-39",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 2.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": false,
+      "category": "TriLinkFL_only"
+    },
+    {
+      "bug_key": "Math-4",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 2.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": false,
+      "category": "TriLinkFL_only"
+    },
+    {
+      "bug_key": "Math-40",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Math-41",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Math-42",
+      "TriLinkFL_first_rank": 6.0,
+      "DepGraph_first_rank": 3.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Math-43",
+      "TriLinkFL_first_rank": 17.0,
+      "DepGraph_first_rank": 3.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Math-44",
+      "TriLinkFL_first_rank": 3.0,
+      "DepGraph_first_rank": 19.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Math-45",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Math-46",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Math-47",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Math-48",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Math-49",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Math-5",
+      "TriLinkFL_first_rank": 2.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": true,
+      "category": "DepGraph_only"
+    },
+    {
+      "bug_key": "Math-50",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Math-51",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Math-52",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Math-53",
+      "TriLinkFL_first_rank": 3.0,
+      "DepGraph_first_rank": 2.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Math-54",
+      "TriLinkFL_first_rank": 10.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": true,
+      "category": "DepGraph_only"
+    },
+    {
+      "bug_key": "Math-55",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Math-56",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Math-57",
+      "TriLinkFL_first_rank": 2.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": true,
+      "category": "DepGraph_only"
+    },
+    {
+      "bug_key": "Math-58",
+      "TriLinkFL_first_rank": 8.0,
+      "DepGraph_first_rank": 3.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Math-59",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Math-6",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Math-60",
+      "TriLinkFL_first_rank": 4.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": true,
+      "category": "DepGraph_only"
+    },
+    {
+      "bug_key": "Math-61",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Math-62",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 3.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": false,
+      "category": "TriLinkFL_only"
+    },
+    {
+      "bug_key": "Math-63",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 2.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": false,
+      "category": "TriLinkFL_only"
+    },
+    {
+      "bug_key": "Math-64",
+      "TriLinkFL_first_rank": 4.0,
+      "DepGraph_first_rank": 2.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Math-65",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 3.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": false,
+      "category": "TriLinkFL_only"
+    },
+    {
+      "bug_key": "Math-66",
+      "TriLinkFL_first_rank": 14.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": true,
+      "category": "DepGraph_only"
+    },
+    {
+      "bug_key": "Math-67",
+      "TriLinkFL_first_rank": 9.0,
+      "DepGraph_first_rank": 5.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Math-68",
+      "TriLinkFL_first_rank": 3.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": true,
+      "category": "DepGraph_only"
+    },
+    {
+      "bug_key": "Math-69",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Math-7",
+      "TriLinkFL_first_rank": 2.0,
+      "DepGraph_first_rank": 22.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Math-70",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 2.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": false,
+      "category": "TriLinkFL_only"
+    },
+    {
+      "bug_key": "Math-71",
+      "TriLinkFL_first_rank": 2.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": true,
+      "category": "DepGraph_only"
+    },
+    {
+      "bug_key": "Math-72",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Math-73",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Math-74",
+      "TriLinkFL_first_rank": 21.0,
+      "DepGraph_first_rank": 2.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Math-75",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 7.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": false,
+      "category": "TriLinkFL_only"
+    },
+    {
+      "bug_key": "Math-76",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Math-77",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 2.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": false,
+      "category": "TriLinkFL_only"
+    },
+    {
+      "bug_key": "Math-78",
+      "TriLinkFL_first_rank": 3.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": true,
+      "category": "DepGraph_only"
+    },
+    {
+      "bug_key": "Math-79",
+      "TriLinkFL_first_rank": 5.0,
+      "DepGraph_first_rank": 10.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Math-8",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Math-80",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 4.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": false,
+      "category": "TriLinkFL_only"
+    },
+    {
+      "bug_key": "Math-81",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Math-82",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Math-83",
+      "TriLinkFL_first_rank": 2.0,
+      "DepGraph_first_rank": 2.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Math-84",
+      "TriLinkFL_first_rank": 2.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": true,
+      "category": "DepGraph_only"
+    },
+    {
+      "bug_key": "Math-85",
+      "TriLinkFL_first_rank": 7.0,
+      "DepGraph_first_rank": 43.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Math-86",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Math-87",
+      "TriLinkFL_first_rank": 6.0,
+      "DepGraph_first_rank": 9.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Math-88",
+      "TriLinkFL_first_rank": 2.0,
+      "DepGraph_first_rank": 3.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Math-89",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Math-9",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 3.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": false,
+      "category": "TriLinkFL_only"
+    },
+    {
+      "bug_key": "Math-90",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Math-91",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Math-92",
+      "TriLinkFL_first_rank": 2.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": true,
+      "category": "DepGraph_only"
+    },
+    {
+      "bug_key": "Math-93",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Math-94",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Math-95",
+      "TriLinkFL_first_rank": 5.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": true,
+      "category": "DepGraph_only"
+    },
+    {
+      "bug_key": "Math-96",
+      "TriLinkFL_first_rank": 2.0,
+      "DepGraph_first_rank": 24.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Math-97",
+      "TriLinkFL_first_rank": 2.0,
+      "DepGraph_first_rank": 2.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Math-98",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Math-99",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Mockito-1",
+      "TriLinkFL_first_rank": 3.0,
+      "DepGraph_first_rank": 24.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Mockito-10",
+      "TriLinkFL_first_rank": 2.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": true,
+      "category": "DepGraph_only"
+    },
+    {
+      "bug_key": "Mockito-11",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Mockito-12",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Mockito-13",
+      "TriLinkFL_first_rank": 4.0,
+      "DepGraph_first_rank": 59.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Mockito-14",
+      "TriLinkFL_first_rank": 22.0,
+      "DepGraph_first_rank": 34.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Mockito-15",
+      "TriLinkFL_first_rank": 5.0,
+      "DepGraph_first_rank": 111.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Mockito-16",
+      "TriLinkFL_first_rank": 35.0,
+      "DepGraph_first_rank": 136.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Mockito-17",
+      "TriLinkFL_first_rank": 13.0,
+      "DepGraph_first_rank": 2.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Mockito-18",
+      "TriLinkFL_first_rank": 2.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": true,
+      "category": "DepGraph_only"
+    },
+    {
+      "bug_key": "Mockito-19",
+      "TriLinkFL_first_rank": 2.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": true,
+      "category": "DepGraph_only"
+    },
+    {
+      "bug_key": "Mockito-2",
+      "TriLinkFL_first_rank": 18.0,
+      "DepGraph_first_rank": 6.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Mockito-20",
+      "TriLinkFL_first_rank": 50.0,
+      "DepGraph_first_rank": 42.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Mockito-21",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Mockito-22",
+      "TriLinkFL_first_rank": 2.0,
+      "DepGraph_first_rank": 3.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Mockito-23",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 26.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": false,
+      "category": "TriLinkFL_only"
+    },
+    {
+      "bug_key": "Mockito-24",
+      "TriLinkFL_first_rank": 5.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": true,
+      "category": "DepGraph_only"
+    },
+    {
+      "bug_key": "Mockito-25",
+      "TriLinkFL_first_rank": 2.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": true,
+      "category": "DepGraph_only"
+    },
+    {
+      "bug_key": "Mockito-27",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Mockito-28",
+      "TriLinkFL_first_rank": 12.0,
+      "DepGraph_first_rank": 280.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Mockito-29",
+      "TriLinkFL_first_rank": 7.0,
+      "DepGraph_first_rank": 81.5,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Mockito-3",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Mockito-30",
+      "TriLinkFL_first_rank": 4.0,
+      "DepGraph_first_rank": 25.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Mockito-31",
+      "TriLinkFL_first_rank": 5.0,
+      "DepGraph_first_rank": 30.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Mockito-32",
+      "TriLinkFL_first_rank": 28.0,
+      "DepGraph_first_rank": 26.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Mockito-33",
+      "TriLinkFL_first_rank": 62.0,
+      "DepGraph_first_rank": 719.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Mockito-34",
+      "TriLinkFL_first_rank": 5.0,
+      "DepGraph_first_rank": 5.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Mockito-35",
+      "TriLinkFL_first_rank": 2.0,
+      "DepGraph_first_rank": 2.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Mockito-36",
+      "TriLinkFL_first_rank": 8.0,
+      "DepGraph_first_rank": 3.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Mockito-37",
+      "TriLinkFL_first_rank": 4.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": true,
+      "category": "DepGraph_only"
+    },
+    {
+      "bug_key": "Mockito-38",
+      "TriLinkFL_first_rank": 13.0,
+      "DepGraph_first_rank": 2.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Mockito-4",
+      "TriLinkFL_first_rank": 14.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": true,
+      "category": "DepGraph_only"
+    },
+    {
+      "bug_key": "Mockito-5",
+      "TriLinkFL_first_rank": 406.0,
+      "DepGraph_first_rank": 543.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Mockito-6",
+      "TriLinkFL_first_rank": 4.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": true,
+      "category": "DepGraph_only"
+    },
+    {
+      "bug_key": "Mockito-7",
+      "TriLinkFL_first_rank": 22.0,
+      "DepGraph_first_rank": 307.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Mockito-8",
+      "TriLinkFL_first_rank": 3.0,
+      "DepGraph_first_rank": 2.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Mockito-9",
+      "TriLinkFL_first_rank": 46.0,
+      "DepGraph_first_rank": 50.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Time-1",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 518.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": false,
+      "category": "TriLinkFL_only"
+    },
+    {
+      "bug_key": "Time-10",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 125.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": false,
+      "category": "TriLinkFL_only"
+    },
+    {
+      "bug_key": "Time-12",
+      "TriLinkFL_first_rank": 3.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": true,
+      "category": "DepGraph_only"
+    },
+    {
+      "bug_key": "Time-13",
+      "TriLinkFL_first_rank": 22.0,
+      "DepGraph_first_rank": 3.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Time-14",
+      "TriLinkFL_first_rank": 11.0,
+      "DepGraph_first_rank": 49.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Time-15",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Time-16",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 9.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": false,
+      "category": "TriLinkFL_only"
+    },
+    {
+      "bug_key": "Time-17",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Time-18",
+      "TriLinkFL_first_rank": 574.0,
+      "DepGraph_first_rank": 11.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Time-19",
+      "TriLinkFL_first_rank": 16.0,
+      "DepGraph_first_rank": 23.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Time-2",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 3.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": false,
+      "category": "TriLinkFL_only"
+    },
+    {
+      "bug_key": "Time-20",
+      "TriLinkFL_first_rank": 83.0,
+      "DepGraph_first_rank": 20.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Time-21",
+      "TriLinkFL_first_rank": 4.0,
+      "DepGraph_first_rank": 4.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Time-22",
+      "TriLinkFL_first_rank": 323.0,
+      "DepGraph_first_rank": 198.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Time-23",
+      "TriLinkFL_first_rank": 44.0,
+      "DepGraph_first_rank": 19.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Time-24",
+      "TriLinkFL_first_rank": 86.0,
+      "DepGraph_first_rank": 61.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Time-25",
+      "TriLinkFL_first_rank": 4.0,
+      "DepGraph_first_rank": 7.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Time-26",
+      "TriLinkFL_first_rank": 35.0,
+      "DepGraph_first_rank": 2438.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Time-27",
+      "TriLinkFL_first_rank": 80.0,
+      "DepGraph_first_rank": 26.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Time-3",
+      "TriLinkFL_first_rank": 10.0,
+      "DepGraph_first_rank": 45.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Time-4",
+      "TriLinkFL_first_rank": 1.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": true,
+      "DepGraph_hit": true,
+      "category": "both"
+    },
+    {
+      "bug_key": "Time-5",
+      "TriLinkFL_first_rank": 2.0,
+      "DepGraph_first_rank": 4.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Time-6",
+      "TriLinkFL_first_rank": 3.0,
+      "DepGraph_first_rank": 20.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Time-7",
+      "TriLinkFL_first_rank": 17.0,
+      "DepGraph_first_rank": 24.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    },
+    {
+      "bug_key": "Time-8",
+      "TriLinkFL_first_rank": 11.0,
+      "DepGraph_first_rank": 1.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": true,
+      "category": "DepGraph_only"
+    },
+    {
+      "bug_key": "Time-9",
+      "TriLinkFL_first_rank": 24.0,
+      "DepGraph_first_rank": 3.0,
+      "TriLinkFL_hit": false,
+      "DepGraph_hit": false,
+      "category": "neither"
+    }
+  ]
+}
